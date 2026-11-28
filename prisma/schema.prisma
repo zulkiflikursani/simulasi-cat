@@ -7,6 +7,12 @@ generator client {
 
 datasource db {
   provider = "mysql"
+  // Koneksi MySQL dibaca dari environment variable DATABASE_URL.
+  // - Lokal: isi di file `.env` (contoh lengkap ada di `.env.example`).
+  // - Saat upload/deploy: set DATABASE_URL yang sama di panel hosting
+  //   (format mysql://USER:PASSWORD@HOST:3306/NAMA_DB), lalu jalankan
+  //   `npx prisma migrate deploy` agar tabel dibuat/diperbarui.
+  //   Jangan menjalankan `prisma migrate reset` di server: data akan terhapus.
   url      = env("DATABASE_URL")
 }
 
@@ -186,6 +192,8 @@ model QuestionVersion {
   content_hash      String
   image_url         String?
   image_alt_text    String?  @db.Text // deskripsi aksesibilitas gambar
+  fast_track        Json?    // cara cepat: langkah, rumus, eliminasi, jebakan, cek 10 detik
+  option_rationales Json?    // alasan tiap opsi (terutama skor TKP)
   is_immutable      Boolean     @default(false) // true jika sudah digunakan oleh attempt
 
   options           QuestionOption[] @relation("QuestionOptions")

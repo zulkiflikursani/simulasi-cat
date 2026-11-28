@@ -75,9 +75,15 @@ export default function RegisterPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-stone-50 px-4">
       <div className="max-w-md w-full">
+        <Link href="/" className="mx-auto mb-6 flex w-fit items-center gap-2.5">
+          <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-brand-500 via-brand-500 to-sky-800 text-[9px] font-black text-white">
+            CAT
+          </span>
+          <span className="text-base font-extrabold tracking-tight text-stone-900">CAT CPNS</span>
+        </Link>
         <div className="card mx-auto">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-semibold tracking-tight text-stone-900">
+            <h2 className="text-2xl font-extrabold tracking-tight text-stone-900">
               {step === 1 ? 'Buat akun baru' : verified ? 'Email terverifikasi' : 'Verifikasi email'}
             </h2>
             <p className="text-stone-500 text-sm mt-2">
@@ -90,7 +96,7 @@ export default function RegisterPage() {
           </div>
 
           {error && (
-            <div role="alert" className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+            <div role="alert" className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
               {error}
             </div>
           )}
@@ -181,12 +187,12 @@ export default function RegisterPage() {
           <p className="text-center text-sm text-stone-500 mt-6">
             {verified ? (
               <>
-                Kembali ke <Link href="/" className="text-amber-600 hover:text-amber-700 font-medium">Beranda</Link>
+                Kembali ke <Link href="/" className="text-accent-700 hover:text-accent-900 font-medium">Beranda</Link>
               </>
             ) : (
               <>
                 Sudah punya akun?{' '}
-                <Link href="/auth/login" className="text-amber-600 hover:text-amber-700 font-medium">
+                <Link href="/auth/login" className="text-brand-600 hover:text-brand-700 font-medium">
                   Masuk
                 </Link>
               </>

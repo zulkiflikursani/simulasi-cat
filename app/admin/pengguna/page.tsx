@@ -141,7 +141,7 @@ export default function AdminPenggunaPage() {
                 order.status === 'SUCCESS'
                   ? 'badge-emerald'
                   : order.status === 'PENDING'
-                    ? 'badge-amber'
+                    ? 'badge-brand'
                     : 'badge-stone'
               }`}
             >
@@ -155,7 +155,7 @@ export default function AdminPenggunaPage() {
                   setVerifyReason('')
                 }}
                 disabled={busy !== null}
-                className="font-medium text-indigo-700 hover:text-indigo-800 disabled:opacity-50"
+                className="font-medium text-accent-700 hover:text-accent-700 disabled:opacity-50"
               >
                 Verifikasi
               </button>
@@ -163,7 +163,7 @@ export default function AdminPenggunaPage() {
           </div>
         ))}
         {verifying?.userId === user.id && (
-          <div className="rounded-lg border border-indigo-200 bg-indigo-50/60 p-2.5 space-y-2">
+          <div className="rounded-lg border border-accent-200 bg-accent-50/60 p-2.5 space-y-2">
             <p className="label text-xs">Alasan verifikasi (wajib, minimal 5 karakter)</p>
             <input
               aria-label={`Alasan verifikasi ${user.email}`}
@@ -203,7 +203,7 @@ export default function AdminPenggunaPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-stone-900">Pengguna</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight text-stone-900">Pengguna</h1>
         <p className="text-sm text-stone-500 mt-1">
           {total} akun. Blokir akun bermasalah, beri role ADMIN, atau verifikasi pembayaran manual.
         </p>
@@ -260,7 +260,7 @@ export default function AdminPenggunaPage() {
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2 text-xs">
-                <span className={`badge ${user.role === 'ADMIN' ? 'badge-amber' : 'badge-stone'}`}>
+                <span className={`badge ${user.role === 'ADMIN' ? 'badge-brand' : 'badge-stone'}`}>
                   {user.role}
                 </span>
                 <span className={`badge ${user.status === 'ACTIVE' ? 'badge-emerald' : 'badge-stone'}`}>
@@ -291,7 +291,7 @@ export default function AdminPenggunaPage() {
                   <button
                     onClick={() => patch(user, { role: 'ADMIN' })}
                     disabled={busy === user.id}
-                    className="font-medium text-amber-700 hover:text-amber-800"
+                    className="font-medium text-brand-700 hover:text-brand-800"
                   >
                     Jadikan admin
                   </button>
@@ -347,7 +347,7 @@ export default function AdminPenggunaPage() {
                     </p>
                   </td>
                   <td className="px-4 py-3">
-                    <span className={`badge ${user.role === 'ADMIN' ? 'badge-amber' : 'badge-stone'}`}>
+                    <span className={`badge ${user.role === 'ADMIN' ? 'badge-brand' : 'badge-stone'}`}>
                       {user.role}
                     </span>
                   </td>
@@ -371,7 +371,7 @@ export default function AdminPenggunaPage() {
                         <button
                           onClick={() => patch(user, { role: 'ADMIN' })}
                           disabled={busy === user.id}
-                          className="text-xs font-medium text-amber-700 hover:text-amber-800"
+                          className="text-xs font-medium text-brand-700 hover:text-brand-800"
                         >
                           Jadikan admin
                         </button>

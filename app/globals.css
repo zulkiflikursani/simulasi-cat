@@ -7,28 +7,28 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply antialiased bg-stone-50 text-stone-900;
+    @apply antialiased bg-white text-stone-900;
   }
 }
 
 @layer components {
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
   }
   .btn-primary {
-    @apply btn bg-gradient-to-r from-amber-600 to-indigo-600 text-white hover:from-amber-700 hover:to-indigo-700 focus:ring-amber-500 shadow-lg shadow-amber-200/50;
+    @apply btn bg-brand-500 text-white hover:bg-brand-600 focus:ring-brand-500 shadow-lg shadow-brand-200/70;
   }
   .btn-secondary {
-    @apply btn bg-white/80 text-stone-800 border border-stone-300 hover:bg-white focus:ring-stone-400 backdrop-blur-sm;
+    @apply btn bg-white text-stone-800 border border-stone-200 hover:border-stone-300 hover:bg-stone-50 focus:ring-accent-500;
   }
   .btn-outline {
-    @apply btn bg-transparent text-stone-600 border border-stone-300 hover:bg-stone-50 focus:ring-stone-400;
+    @apply btn bg-white text-stone-700 border border-stone-300 hover:border-accent-600 hover:text-accent-700 focus:ring-accent-500;
   }
   .btn-ghost {
-    @apply btn bg-transparent text-stone-600 hover:bg-stone-100 focus:ring-stone-400;
+    @apply btn bg-transparent text-stone-700 hover:bg-stone-100 focus:ring-accent-500;
   }
   .input {
-    @apply block w-full rounded-xl border border-stone-200 bg-white/90 backdrop-blur-sm px-4 py-3 text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent disabled:bg-stone-50 disabled:text-stone-400;
+    @apply block w-full rounded-xl border border-stone-200 bg-white px-4 py-3 text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent disabled:bg-stone-50 disabled:text-stone-400;
   }
   .label {
     @apply block text-sm font-medium text-stone-700 mb-1.5;
@@ -45,32 +45,32 @@
   .badge-amber {
     @apply badge border-amber-100 text-amber-700 bg-amber-50;
   }
-  .badge-indigo {
-    @apply badge border-indigo-100 text-indigo-700 bg-indigo-50;
+  .badge-brand {
+    @apply badge border-brand-100 text-brand-700 bg-brand-50;
   }
   .card {
-    @apply rounded-2xl border border-stone-200 bg-white/80 backdrop-blur-md p-6 shadow-xl;
+    @apply rounded-2xl border border-stone-200/80 bg-white p-6 shadow-panel;
   }
   .card-hover {
-    @apply card hover:border-amber-300/50 hover:shadow-2xl transition-all duration-300;
+    @apply card transition-all duration-300 hover:-translate-y-1 hover:border-accent-200 hover:shadow-lift;
   }
   .glass-panel {
-    @apply rounded-2xl border border-white/40 bg-white/70 backdrop-blur-xl shadow-2xl;
+    @apply rounded-2xl border border-stone-200/70 bg-white/90 backdrop-blur-xl shadow-stat;
   }
   .option-card {
-    @apply block border rounded-2xl p-4 cursor-pointer transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent;
+    @apply block border rounded-2xl p-4 cursor-pointer transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent;
   }
   .option-card:hover {
     @apply border-stone-300 bg-stone-50 shadow-md;
   }
   .option-card-selected {
-    @apply border-amber-500 bg-amber-50 shadow-lg;
+    @apply border-accent-500 bg-accent-50 shadow-lg;
   }
   .nav-dot {
-    @apply w-8 h-8 rounded-xl text-xs font-medium transition-all duration-200 flex items-center justify-center border;
+    @apply w-8 h-8 rounded-lg text-xs font-medium transition-all duration-200 flex items-center justify-center border;
   }
   .nav-dot-active {
-    @apply bg-gradient-to-r from-amber-600 to-indigo-600 text-white border-transparent shadow-md;
+    @apply bg-brand-500 text-white border-transparent shadow-md;
   }
   .nav-dot-answered {
     @apply bg-emerald-100 text-emerald-700 border-emerald-200;
@@ -81,8 +81,19 @@
 }
 
 @layer utilities {
+  /* Grid halus seperti kanvas desain; dipadukan dengan mask gradien di halaman. */
+  .bg-grid {
+    background-color: #ffffff;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.22) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
   .bg-gradient-hero {
-    background: linear-gradient(135deg, #f5f3ff 0%, #fffbeb 50%, #f0fdf4 100%);
+    background:
+      radial-gradient(circle at 12% -10%, #ffedd5 0%, rgba(255, 237, 213, 0) 45%),
+      radial-gradient(circle at 88% 0%, #ccfbf1 0%, rgba(204, 251, 241, 0) 42%),
+      #ffffff;
   }
   .animate-fade-in {
     animation: fadeIn 0.5s ease-out forwards;

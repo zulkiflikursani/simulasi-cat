@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" className="h-full">
-      <body className={`${inter.variable} font-sans antialiased text-stone-800 bg-stone-50 min-h-full`}>
+      <body className={`${inter.variable} font-sans antialiased text-stone-800 bg-white min-h-full`}>
         {children}
       </body>
     </html>

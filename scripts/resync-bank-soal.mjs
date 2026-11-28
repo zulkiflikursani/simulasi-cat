@@ -39,6 +39,31 @@ function contentHash(record) {
   );
 }
 
+// Bandingkan JSON terlepas dari urutan kunci (MySQL menormalkan kunci JSON).
+function canonical(value) {
+  if (Array.isArray(value)) return value.map(canonical);
+  if (value && typeof value === "object") {
+    return Object.keys(value)
+      .sort()
+      .reduce((acc, key) => {
+        acc[key] = canonical(value[key]);
+        return acc;
+      }, {});
+  }
+  return value;
+}
+
+function sameJson(a, b) {
+  return JSON.stringify(canonical(a ?? null)) === JSON.stringify(canonical(b ?? null));
+}
+
+function extraFields(record) {
+  return {
+    fast_track: record.fast_track ?? null,
+    option_rationales: record.option_rationales ?? null,
+  };
+}
+
 function optionRows(record) {
   return Object.keys(record.options)
     .sort()
@@ -52,6 +77,18 @@ function optionRows(record) {
         order_index: index,
       };
     });
+}
+
+// Isi/segarkan fast_track & option_rationales pada versi yang isinya sudah sesuai.
+async function syncExtraFields(db, current, item) {
+  if (
+    sameJson(current.fast_track, item.fast_track) &&
+    sameJson(current.option_rationales, item.option_rationales)
+  ) {
+    return false;
+  }
+  await db.questionVersion.update({ where: { id: current.id }, data: extraFields(item) });
+  return true;
 }
 
 async function loadRecords() {
@@ -108,13 +145,23 @@ async function main() {
   let versioned = 0;
   let moved = 0;
   let skipped = 0;
+  let metadata = 0;
 
   for (const pkg of packages) {
     const items = byPackage.get(pkg.code);
     const links = await prisma.packageQuestion.findMany({
       where: { package_id: pkg.id },
       include: {
-        question_version: { select: { id: true, question_id: true, content_hash: true, version: true } },
+        question_version: {
+          select: {
+            id: true,
+            question_id: true,
+            content_hash: true,
+            version: true,
+            fast_track: true,
+            option_rationales: true,
+          },
+        },
       },
     });
     const byPosition = new Map(links.map((link) => [link.position, link]));
@@ -171,6 +218,7 @@ async function main() {
         skipped += 1;
         if (!DRY_RUN) {
           await prisma.question.update({ where: { id: current.question_id }, data: questionData });
+          if (await syncExtraFields(prisma, current, item)) metadata += 1;
         }
         continue;
       }
@@ -198,6 +246,7 @@ async function main() {
               content_hash: desiredHash,
               image_url: item.image_url || null,
               image_alt_text: item.image_alt_text || null,
+              ...extraFields(item),
               is_immutable: false,
               options: { create: optionRows(item) },
             },
@@ -223,6 +272,7 @@ async function main() {
         skipped += 1;
         if (!DRY_RUN) {
           await prisma.question.update({ where: { id: current.question_id }, data: questionData });
+          if (await syncExtraFields(prisma, current, item)) metadata += 1;
         }
         continue;
       }
@@ -240,6 +290,7 @@ async function main() {
             content_hash: desiredHash,
             image_url: item.image_url || null,
             image_alt_text: item.image_alt_text || null,
+            ...extraFields(item),
           },
         });
         await tx.questionOption.deleteMany({ where: { question_version_id: current.id } });
@@ -252,7 +303,8 @@ async function main() {
 
   console.log(
     `\nSelesai${DRY_RUN ? " (dry run)" : ""}. Diperbarui: ${updated}, versi baru: ${versioned}, ` +
-      `sudah sesuai: ${skipped}, external_id dipindahkan: ${moved}`,
+      `sudah sesuai: ${skipped}, metadata (fast_track/rationales) diperbarui: ${metadata}, ` +
+      `external_id dipindahkan: ${moved}`,
   );
 }
 

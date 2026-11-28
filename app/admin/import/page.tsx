@@ -148,7 +148,7 @@ export default function AdminImportPage() {
     <div className="space-y-6">
       <div className="flex flex-wrap justify-between items-end gap-3">
         <div className="min-w-0">
-          <h1 className="text-2xl font-semibold text-stone-900 mb-1">Import Soal</h1>
+          <h1 className="text-2xl font-extrabold text-stone-900 mb-1">Import Soal</h1>
           <p className="text-stone-500 text-sm">
             Unggah CSV UTF-8, tinjau laporan validasi, lalu commit dalam satu transaksi atomik.
           </p>
@@ -178,7 +178,7 @@ export default function AdminImportPage() {
           ].map((item) => (
             <div key={item.label} className="rounded-xl border border-stone-200 bg-white p-4">
               <p className="text-xs uppercase tracking-wide text-stone-500">{item.label}</p>
-              <p className="text-2xl font-semibold text-stone-900 mt-1">{item.value}</p>
+              <p className="text-2xl font-extrabold text-stone-900 mt-1">{item.value}</p>
             </div>
           ))}
         </div>

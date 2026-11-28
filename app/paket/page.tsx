@@ -122,11 +122,11 @@ export default function PaketBerbayarPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-hero">
-      <nav className="border-b border-white/60 bg-white/60 backdrop-blur-xl sticky top-0 z-40">
+    <div className="min-h-screen bg-stone-50">
+      <nav className="border-b border-stone-200 bg-white/90 backdrop-blur-xl sticky top-0 z-40">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center gap-3">
           <Link href="/dashboard" className="flex items-center gap-2 font-semibold text-stone-800 min-w-0">
-            <span className="w-8 h-8 shrink-0 rounded-xl bg-gradient-to-r from-amber-600 to-indigo-600 flex items-center justify-center text-white text-sm">
+            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand-500 via-brand-500 to-sky-800 text-[8px] font-black text-white">
               CAT
             </span>
             <span className="truncate">Paket Berbayar</span>
@@ -139,7 +139,7 @@ export default function PaketBerbayarPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
         <header>
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900 mb-2">
+          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 mb-2">
             Buka Semua Pembahasan
           </h1>
           <p className="text-stone-600 text-sm max-w-2xl">
@@ -149,12 +149,12 @@ export default function PaketBerbayarPage() {
         </header>
 
         {error && (
-          <p role="alert" className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+          <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
             {error}
           </p>
         )}
         {message && (
-          <p role="status" className="rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
+          <p role="status" className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-800">
             {message}
           </p>
         )}
@@ -163,7 +163,7 @@ export default function PaketBerbayarPage() {
           <div className="glass-panel p-6">
             <p className="text-stone-700 text-sm">
               Masuk atau daftar dulu untuk membeli paket berbayar.{' '}
-              <Link href="/auth/login" className="text-amber-700 font-medium hover:text-amber-800">
+              <Link href="/auth/login" className="text-accent-700 font-medium hover:text-accent-900">
                 Masuk
               </Link>
             </p>
@@ -200,7 +200,7 @@ export default function PaketBerbayarPage() {
                 <span className="badge badge-stone font-mono self-start">{plan.code}</span>
                 <h2 className="font-semibold text-stone-900 text-lg mt-3">{plan.name}</h2>
                 {plan.description && <p className="text-sm text-stone-600 mt-1">{plan.description}</p>}
-                <p className="text-2xl font-bold text-stone-900 mt-4">{rupiah.format(plan.price)}</p>
+                <p className="text-2xl font-extrabold text-stone-900 mt-4">{rupiah.format(plan.price)}</p>
                 <ul className="text-sm text-stone-600 mt-3 mb-5 flex-grow space-y-1">
                   <li>Berlaku {plan.validity_days} hari</li>
                   <li>{plan.attempt_quota === null ? 'Attempt tak terbatas' : `${plan.attempt_quota} attempt`}</li>

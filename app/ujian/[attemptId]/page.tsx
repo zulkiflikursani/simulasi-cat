@@ -2,10 +2,14 @@
 
 import { use, useState, useEffect, useCallback, useRef } from 'react'
 import { sessionHeaders } from '@/lib/auth-client'
+import { questionImageAlt, questionImageSrc } from '@/lib/question-image'
+import { OptionMedia } from '@/components/OptionMedia'
 
 interface Question {
   id: string
   stem: string
+  image_url: string | null
+  image_alt_text: string | null
   options: Array<{ id: string; label: string; text: string }>
   position: number
 }
@@ -21,6 +25,8 @@ interface AttemptData {
     question_version: {
       id: string
       stem: string
+      image_url: string | null
+      image_alt_text: string | null
       options: Array<{ id: string; label: string; text: string }>
     }
   }>
@@ -63,6 +69,8 @@ export default function ExamPage({
             attempt.attempt_questions.map((aq) => ({
               id: aq.question_version.id,
               stem: aq.question_version.stem,
+              image_url: aq.question_version.image_url ?? null,
+              image_alt_text: aq.question_version.image_alt_text ?? null,
               // Opsi sudah berurutan A–E dari server.
               options: aq.question_version.options.map((o) => ({
                 id: o.id,
@@ -194,11 +202,11 @@ export default function ExamPage({
   const progress = ((currentIndex + 1) / questions.length) * 100
 
   return (
-    <div className="min-h-screen bg-gradient-hero relative">
-      <header className="border-b border-white/60 bg-white/60 backdrop-blur-xl sticky top-0 z-40">
+    <div className="min-h-screen bg-stone-50 relative">
+      <header className="border-b border-stone-200 bg-white/90 backdrop-blur-xl sticky top-0 z-40">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex justify-between items-center gap-3">
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-            <div className="hidden sm:flex w-7 h-7 shrink-0 rounded-xl bg-amber-500 items-center justify-center text-white text-[9px] font-bold leading-none">
+            <div className="hidden sm:flex w-7 h-7 shrink-0 rounded-xl bg-brand-500 items-center justify-center text-white text-[9px] font-bold leading-none">
               {attemptId.slice(-2).toUpperCase()}
             </div>
             <div className="min-w-0">
@@ -223,7 +231,7 @@ export default function ExamPage({
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
         <div className="w-full h-2 rounded-full bg-stone-200 mb-6 sm:mb-8 overflow-hidden">
           <div
-            className="h-full bg-gradient-to-r from-amber-600 to-indigo-600 transition-all duration-500"
+            className="h-full bg-gradient-to-r from-brand-400 to-brand-500 transition-all duration-500"
             style={{ width: `${progress}%` }}
           />
         </div>
@@ -265,6 +273,16 @@ export default function ExamPage({
               <div className="prose prose-stone max-w-none text-stone-800 leading-relaxed text-base sm:text-lg whitespace-pre-wrap">
                 {currentQuestion.stem}
               </div>
+              {questionImageSrc(currentQuestion.image_url) && (
+                <figure className="mt-5">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={questionImageSrc(currentQuestion.image_url) ?? ''}
+                    alt={questionImageAlt(currentQuestion.image_alt_text, `Gambar pola soal ${currentIndex + 1}`)}
+                    className="mx-auto h-auto w-full max-w-[420px] rounded-xl border border-stone-200 bg-white"
+                  />
+                </figure>
+              )}
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-3">
@@ -283,7 +301,13 @@ export default function ExamPage({
                         <span className="font-bold text-stone-800 mt-0.5 select-none">
                           {opt.label}.
                         </span>
-                        <span className="text-stone-700 leading-relaxed">{opt.text}</span>
+                        <span className="text-stone-700 leading-relaxed">
+                          <OptionMedia
+                            questionImage={currentQuestion.image_url}
+                            label={opt.label}
+                            text={opt.text}
+                          />
+                        </span>
                       </div>
                     </button>
                   )

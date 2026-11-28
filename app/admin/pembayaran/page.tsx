@@ -98,7 +98,7 @@ export default function AdminPembayaranPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-stone-900">Pembayaran & Akses</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight text-stone-900">Pembayaran & Akses</h1>
         <p className="text-sm text-stone-500 mt-1">
           Cocokkan pesanan gateway dengan entitlement. Setiap tindakan wajib beralasan dan tercatat di audit.
         </p>
@@ -124,7 +124,7 @@ export default function AdminPembayaranPage() {
           ].map((item) => (
             <div key={item.label} className="rounded-xl border border-stone-200 bg-white p-4">
               <p className="text-xs uppercase tracking-wide text-stone-500">{item.label}</p>
-              <p className="text-2xl font-semibold text-stone-900 mt-1">{item.value}</p>
+              <p className="text-2xl font-extrabold text-stone-900 mt-1">{item.value}</p>
             </div>
           ))}
         </div>

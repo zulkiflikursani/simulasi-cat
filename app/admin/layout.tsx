@@ -81,7 +81,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       <header className="border-b border-stone-200 bg-white sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3 min-w-0">
-            <span className="w-8 h-8 shrink-0 rounded-lg bg-stone-900 text-white text-xs font-bold flex items-center justify-center">
+            <span className="w-8 h-8 shrink-0 rounded-full bg-gradient-to-br from-brand-500 via-brand-500 to-sky-800 text-white text-[9px] font-black flex items-center justify-center">
               AD
             </span>
             <div className="min-w-0">
@@ -104,7 +104,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
               key={item.href}
               href={item.href}
               className={`px-3 py-2 rounded-lg text-sm whitespace-nowrap ${
-                pathname === item.href ? 'bg-amber-50 text-amber-800 font-medium' : 'text-stone-600'
+                pathname === item.href ? 'bg-brand-50 text-brand-700 font-medium' : 'text-stone-600'
               }`}
             >
               {item.label}
@@ -125,7 +125,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                   aria-current={active ? 'page' : undefined}
                   className={`block px-5 py-2.5 text-sm border-r-2 ${
                     active
-                      ? 'border-amber-500 bg-amber-50/70 text-amber-900 font-medium'
+                      ? 'border-brand-500 bg-brand-50 text-brand-800 font-medium'
                       : 'border-transparent text-stone-600 hover:bg-stone-50 hover:text-stone-900'
                   }`}
                 >

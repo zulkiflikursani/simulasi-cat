@@ -172,7 +172,12 @@ type SanitizableOption = {
 type SanitizableAttempt = {
   status: string
   attempt_questions: Array<{
-    question_version: { explanation: string | null; options: SanitizableOption[] }
+    question_version: {
+      explanation: string | null
+      fast_track?: unknown
+      option_rationales?: unknown
+      options: SanitizableOption[]
+    }
   }>
 }
 
@@ -195,12 +200,19 @@ export function sanitizeAttempt<T extends SanitizableAttempt | null>(
   const showExplanation = finished && opts.isPaid
   const attempt_questions = attempt.attempt_questions.map((aq) => {
     // Kunci dihilangkan sepenuhnya (bukan dikirim null) agar tidak bocor saat ujian berjalan.
-    const { explanation: explanationRaw, ...versionRest } = aq.question_version
+    const {
+      explanation: explanationRaw,
+      fast_track: fastTrackRaw,
+      option_rationales: rationalesRaw,
+      ...versionRest
+    } = aq.question_version
     return {
       ...aq,
       question_version: {
         ...versionRest,
         ...(showExplanation && explanationRaw ? { explanation: explanationRaw } : {}),
+        ...(showExplanation && fastTrackRaw ? { fast_track: fastTrackRaw } : {}),
+        ...(showExplanation && rationalesRaw ? { option_rationales: rationalesRaw } : {}),
         options: aq.question_version.options.map((option) => ({
           id: option.id,
           label: option.label,

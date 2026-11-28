@@ -86,7 +86,7 @@ export default function AdminSoalPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-stone-900">Kelola Soal</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight text-stone-900">Kelola Soal</h1>
         <p className="text-sm text-stone-500 mt-1">
           {total} soal cocok dengan filter ·{' '}
           {counts.map((c) => `${STATUS_LABEL[c.status] ?? c.status} ${c.count}`).join(' · ')}

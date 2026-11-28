@@ -107,7 +107,7 @@ export default function MulaiUjianPage() {
 
   if (loaded && !userId) {
     return (
-      <div className="min-h-screen bg-gradient-hero flex items-center justify-center px-6">
+      <div className="min-h-screen bg-stone-50 flex items-center justify-center px-6">
         <div className="glass-panel p-8 text-center max-w-md">
           <h2 className="text-xl font-bold text-stone-900 mb-2">Anda belum masuk</h2>
           <p className="text-stone-600 text-sm mb-6">Masuk untuk memulai simulasi ujian.</p>
@@ -124,11 +124,11 @@ export default function MulaiUjianPage() {
   const paidAvailable = paid != null && paid.active > 0 && (paid.remaining === null || paid.remaining > 0)
 
   return (
-    <div className="min-h-screen bg-gradient-hero">
-      <nav className="border-b border-white/60 bg-white/60 backdrop-blur-xl sticky top-0 z-40">
+    <div className="min-h-screen bg-stone-50">
+      <nav className="border-b border-stone-200 bg-white/90 backdrop-blur-xl sticky top-0 z-40">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center gap-3">
           <Link href="/dashboard" className="flex items-center gap-2 font-semibold text-stone-800 tracking-tight min-w-0">
-            <span className="w-8 h-8 shrink-0 rounded-xl bg-gradient-to-r from-amber-600 to-indigo-600 flex items-center justify-center text-white text-sm">
+            <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand-500 via-brand-500 to-sky-800 text-[8px] font-black text-white">
               CAT
             </span>
             <span className="truncate">Simulasi Ujian</span>
@@ -141,7 +141,7 @@ export default function MulaiUjianPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
         <header className="mb-8">
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-stone-900 mb-2">Pilih Paket Simulasi</h1>
+          <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 mb-2">Pilih Paket Simulasi</h1>
           <p className="text-stone-600 text-sm max-w-2xl">
             Peserta Free mendapat 10 soal campuran TWK, TIU, dan TKP. Peserta berbayar mengerjakan
             seluruh soal paket beserta pembahasannya. Jawaban tersimpan otomatis dan ujian ditutup
@@ -158,7 +158,7 @@ export default function MulaiUjianPage() {
               </span>
             )}
             {paidAvailable && (
-              <span className="badge badge-indigo px-3 py-1">
+              <span className="badge badge-brand px-3 py-1">
                 Berbayar: {paid?.remaining === null ? 'tak terbatas' : `${paid?.remaining} attempt`}
               </span>
             )}
@@ -183,7 +183,7 @@ export default function MulaiUjianPage() {
         )}
 
         {error && (
-          <p role="alert" className="mb-6 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+          <p role="alert" className="mb-6 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
             {error}
           </p>
         )}
@@ -236,7 +236,7 @@ export default function MulaiUjianPage() {
               ) : (
                 <>
                   Butuh attempt lagi?{' '}
-                  <Link href="/paket" className="text-amber-700 font-medium hover:text-amber-800">
+                  <Link href="/paket" className="text-accent-700 font-medium hover:text-accent-900">
                     Lihat paket berbayar
                   </Link>
                   .

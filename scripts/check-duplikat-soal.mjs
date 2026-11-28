@@ -154,7 +154,15 @@ async function main() {
     include: {
       user: { select: { email: true } },
       attempt_questions: {
-        include: { question_version: { select: { stem: true, question: { select: { external_id: true } } } } },
+        include: {
+          question_version: {
+            select: {
+              stem: true,
+              image_url: true,
+              question: { select: { external_id: true, subtopic_code: true } },
+            },
+          },
+        },
       },
     },
   });
@@ -165,9 +173,11 @@ async function main() {
     }
     const seen = new Map();
     for (const q of a.attempt_questions) {
-      const k = norm(q.question_version.stem);
+      // Soal figural berbagi kalimat instruksi yang sama; pembedanya adalah gambar.
+      const v = q.question_version;
+      const k = v.question.subtopic_code === "TIU-FIGURAL" ? `figural:${v.image_url ?? ""}` : norm(v.stem);
       if (seen.has(k)) {
-        add(`attempt ${a.id.slice(0, 8)} (${a.user.email}): stem sama muncul lagi (${q.question_version.question.external_id})`);
+        add(`attempt ${a.id.slice(0, 8)} (${a.user.email}): stem sama muncul lagi (${v.question.external_id})`);
       } else seen.set(k, true);
     }
   }
