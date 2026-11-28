@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-TEKNOLOGI-T11-45-009",
+  "category": "TKP",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_code": "HOTS-050-T11",
+  "package_position": 45,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Sistem informasi bantuan sosial di pemerintah provinsi menampilkan data warga yang seharusnya tidak dapat diakses petugas di luar kewenangannya. Tindakan paling tepat adalah ...",
+  "explanation": "Kelemahan kontrol akses wajib dilaporkan dan tidak dieksploitasi, agar data pribadi warga tetap terlindungi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menunggu ada pihak lain yang melaporkan",
+    "B": "Mengabaikan karena bukan bagian tugas Anda",
+    "C": "Melaporkan kelemahan akses kepada pengelola sistem, membatasi penggunaan data tersebut, dan tidak menyebarkannya",
+    "D": "Memanfaatkan akses untuk mempercepat pekerjaan sendiri",
+    "E": "Membagikan temuan ke grup percakapan internal"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 4,
+    "score_c": 5,
+    "score_d": 1,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 2: menunda perbaikan yang mendesak.",
+    "B": "Skor 4: aman, tetapi tidak berkontribusi pada perbaikan.",
+    "C": "Skor 5: melaporkan, membatasi, dan tidak menyebarkan.",
+    "D": "Skor 1: menyalahgunakan akses data pribadi.",
+    "E": "Skor 3: menyebarkan temuan berisiko memperluas akses."
+  }
+}

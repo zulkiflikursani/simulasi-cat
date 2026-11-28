@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ARITMATIKA-T20-28-039",
+  "category": "TIU",
+  "subtopic_code": "TIU-ARITMATIKA",
+  "package_code": "HOTS-050-T20",
+  "package_position": 28,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Pada suatu seleksi, 2600 orang mendaftar. Sebanyak 50% lulus seleksi administrasi. Dari yang lulus administrasi, 3/4 lulus seleksi kompetensi. Dari yang lulus kompetensi, 70% lulus seleksi akhir. Berapa orang yang TIDAK lulus seleksi akhir?",
+  "explanation": "Lolos administrasi 2600 x 50% = 1300. Lolos kompetensi 1300 x 3/4 = 975. Lolos akhir 975 x 70% = 682. Tidak lolos = 2600 - 682 = 1918.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Terapkan setiap tahap berurutan, bukan persen dari total awal.",
+      "Kalikan hasil tahap sebelumnya dengan pecahan/persen berikutnya.",
+      "Kurangi hasil akhir dari jumlah awal untuk yang tidak lolos."
+    ],
+    "rule_or_formula": "Lolos akhir = total x p1 x f x p2; Tidak lolos = total - lolos akhir.",
+    "elimination": "Buang opsi yang lebih besar dari total atau bukan bilangan bulat.",
+    "traps": [
+      "Menghitung persen dari seluruh pendaftar, bukan sisa tahap sebelumnya.",
+      "Membalik urutan tahap."
+    ],
+    "check_10_detik": "Hasil akhir harus lebih kecil dari total dan konsisten dengan rantai tahap."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 9.1"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "1300",
+    "B": "682",
+    "C": "1968",
+    "D": "1625",
+    "E": "1918"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

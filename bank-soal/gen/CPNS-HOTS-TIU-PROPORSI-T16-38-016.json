@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-PROPORSI-T16-38-016",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_code": "HOTS-050-T16",
+  "package_position": 38,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Perbandingan uang A dan B adalah 5 : 6. Jika jumlah uang keduanya Rp385000, berapa uang A?",
+  "explanation": "Total bagian = 5 + 6 = 11. Nilai per bagian = 385000 / 11 = 35000. Bagian 5 = 5 x 35000 = 175000.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Jumlahkan bagian rasio.",
+      "Hitung nilai per bagian dari total.",
+      "Kalikan nilai per bagian dengan bagian yang ditanya."
+    ],
+    "rule_or_formula": "Nilai per bagian = total / jumlah bagian rasio.",
+    "elimination": "Buang opsi yang bila dijumlahkan dengan pasangannya tidak sama dengan total.",
+    "traps": [
+      "Menganggap selisih rasio sama dengan selisih nilai.",
+      "Menjawab bagian yang salah."
+    ],
+    "check_10_detik": "Apakah A + B pada opsi menghasilkan total yang disebut soal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Rp175000",
+    "B": "Rp245000",
+    "C": "Rp140000",
+    "D": "Rp210000",
+    "E": "Rp175001"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-TANTANGAN-T08-10-016",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_code": "HOTS-050-T08",
+  "package_position": 10,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Warga di pemerintah provinsi mengeluhkan bahwa program bantuan sosial hanya menyasar kelompok yang dekat dengan penguasa. Untuk menjaga ketahanan sosial, langkah paling tepat adalah ...",
+  "explanation": "Keadilan distribusi dan keterbukaan data sasaran menjaga kepercayaan publik, yang merupakan unsur ketahanan sosial.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1 dan 6.5",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Mengabaikan keluhan karena program sudah berjalan",
+    "B": "Menambah anggaran tanpa memperbaiki kriteria",
+    "C": "Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",
+    "D": "Menghentikan program untuk menghindari kritik",
+    "E": "Membatasi ruang kritik terhadap program"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-SILOGISME-T16-32-039",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_code": "HOTS-050-T16",
+  "package_position": 32,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Semua perawat yang lulus orientasi wajib mengikuti prosedur keselamatan pasien. Sebagian mahasiswa praktik belum mengikuti prosedur keselamatan pasien. Simpulan yang paling tepat adalah ...",
+  "explanation": "Bila semua A wajib B dan sebagian C belum B, maka sebagian C bukan A. Karena itu simpulan 'Sebagian mahasiswa praktik bukan perawat yang lulus orientasi.' yang dapat dipertanggungjawabkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai kuantifier setiap premis (semua/sebagian/tidak ada).",
+      "Gambar irisan dua kelompok pada premis.",
+      "Pilih simpulan yang tidak melampaui informasi premis."
+    ],
+    "rule_or_formula": "Semua A adalah B; sebagian C adalah A -> sebagian C adalah B.",
+    "elimination": "Buang simpulan yang membalik 'semua' atau menambahkan informasi negatif baru.",
+    "traps": [
+      "Membalik kuantifier.",
+      "Menyimpulkan 'sebagian tidak' dari 'sebagian adalah'."
+    ],
+    "check_10_detik": "Apakah setiap kata pada simpulan sudah ada dukungannya di premis?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.2",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian mahasiswa praktik bukan perawat yang lulus orientasi.",
+    "B": "Semua mahasiswa praktik adalah perawat yang lulus orientasi.",
+    "C": "Tidak ada mahasiswa praktik yang wajib mengikuti prosedur keselamatan pasien.",
+    "D": "Semua mahasiswa praktik wajib mengikuti prosedur keselamatan pasien.",
+    "E": "Sebagian perawat yang lulus orientasi belum mengikuti prosedur keselamatan pasien."
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

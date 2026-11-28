@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-SILOGISME-T17-40-045",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_code": "HOTS-050-T17",
+  "package_position": 40,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Semua pengelola yang mengikuti pelatihan data wajib mengikuti perlindungan data pribadi. Sebagian petugas loket belum mengikuti perlindungan data pribadi. Simpulan yang paling tepat adalah ...",
+  "explanation": "Bila semua A wajib B dan sebagian C belum B, maka sebagian C bukan A. Karena itu simpulan 'Sebagian petugas loket bukan pengelola yang mengikuti pelatihan data.' yang dapat dipertanggungjawabkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai kuantifier setiap premis (semua/sebagian/tidak ada).",
+      "Gambar irisan dua kelompok pada premis.",
+      "Pilih simpulan yang tidak melampaui informasi premis."
+    ],
+    "rule_or_formula": "Semua A adalah B; sebagian C adalah A -> sebagian C adalah B.",
+    "elimination": "Buang simpulan yang membalik 'semua' atau menambahkan informasi negatif baru.",
+    "traps": [
+      "Membalik kuantifier.",
+      "Menyimpulkan 'sebagian tidak' dari 'sebagian adalah'."
+    ],
+    "check_10_detik": "Apakah setiap kata pada simpulan sudah ada dukungannya di premis?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.2",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian petugas loket bukan pengelola yang mengikuti pelatihan data.",
+    "B": "Sebagian pengelola yang mengikuti pelatihan data belum mengikuti perlindungan data pribadi.",
+    "C": "Semua petugas loket wajib mengikuti perlindungan data pribadi.",
+    "D": "Tidak ada petugas loket yang wajib mengikuti perlindungan data pribadi.",
+    "E": "Semua petugas loket adalah pengelola yang mengikuti pelatihan data."
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

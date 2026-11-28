@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-TEKNOLOGI-T11-48-011",
+  "category": "TKP",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_code": "HOTS-050-T11",
+  "package_position": 48,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Aplikasi layanan kesehatan di pemerintah kota mengalami gangguan dan sebagian data permohonan warga tidak tersimpan. Warga menuntut kepastian. Tindakan paling tepat adalah ...",
+  "explanation": "Insiden sistem ditangani dengan komunikasi, pemulihan data, pencatatan permohonan terdampak, dan kepastian waktu.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta seluruh warga mengajukan ulang tanpa penjelasan",
+    "B": "Menutup layanan tanpa informasi sampai gangguan selesai",
+    "C": "Menyalahkan penyedia aplikasi di depan warga",
+    "D": "Mengisi data yang hilang dengan perkiraan agar sistem terlihat lengkap",
+    "E": "Menginformasikan gangguan, memulihkan data dari cadangan, mencatat permohonan yang hilang, dan memberi kepastian waktu penyelesaian"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 3,
+    "score_c": 1,
+    "score_d": 2,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 4: membebani warga tanpa penjelasan.",
+    "B": "Skor 3: menutup layanan tanpa komunikasi.",
+    "C": "Skor 1: menyalahkan pihak lain tanpa solusi.",
+    "D": "Skor 2: mengisi data dengan perkiraan merusak integritas data.",
+    "E": "Skor 5: transparan, memulihkan, mendata ulang, dan memberi kepastian."
+  }
+}

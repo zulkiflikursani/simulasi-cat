@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased bg-stone-50 text-stone-900;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:pointer-events-none;
+  }
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-amber-600 to-indigo-600 text-white hover:from-amber-700 hover:to-indigo-700 focus:ring-amber-500 shadow-lg shadow-amber-200/50;
+  }
+  .btn-secondary {
+    @apply btn bg-white/80 text-stone-800 border border-stone-300 hover:bg-white focus:ring-stone-400 backdrop-blur-sm;
+  }
+  .btn-outline {
+    @apply btn bg-transparent text-stone-600 border border-stone-300 hover:bg-stone-50 focus:ring-stone-400;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-stone-600 hover:bg-stone-100 focus:ring-stone-400;
+  }
+  .input {
+    @apply block w-full rounded-xl border border-stone-200 bg-white/90 backdrop-blur-sm px-4 py-3 text-stone-800 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent disabled:bg-stone-50 disabled:text-stone-400;
+  }
+  .label {
+    @apply block text-sm font-medium text-stone-700 mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full border px-3 py-0.5 text-xs font-semibold transition-colors;
+  }
+  .badge-stone {
+    @apply badge border-stone-200 text-stone-600 bg-stone-50;
+  }
+  .badge-emerald {
+    @apply badge border-emerald-100 text-emerald-700 bg-emerald-50;
+  }
+  .badge-amber {
+    @apply badge border-amber-100 text-amber-700 bg-amber-50;
+  }
+  .badge-indigo {
+    @apply badge border-indigo-100 text-indigo-700 bg-indigo-50;
+  }
+  .card {
+    @apply rounded-2xl border border-stone-200 bg-white/80 backdrop-blur-md p-6 shadow-xl;
+  }
+  .card-hover {
+    @apply card hover:border-amber-300/50 hover:shadow-2xl transition-all duration-300;
+  }
+  .glass-panel {
+    @apply rounded-2xl border border-white/40 bg-white/70 backdrop-blur-xl shadow-2xl;
+  }
+  .option-card {
+    @apply block border rounded-2xl p-4 cursor-pointer transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent;
+  }
+  .option-card:hover {
+    @apply border-stone-300 bg-stone-50 shadow-md;
+  }
+  .option-card-selected {
+    @apply border-amber-500 bg-amber-50 shadow-lg;
+  }
+  .nav-dot {
+    @apply w-8 h-8 rounded-xl text-xs font-medium transition-all duration-200 flex items-center justify-center border;
+  }
+  .nav-dot-active {
+    @apply bg-gradient-to-r from-amber-600 to-indigo-600 text-white border-transparent shadow-md;
+  }
+  .nav-dot-answered {
+    @apply bg-emerald-100 text-emerald-700 border-emerald-200;
+  }
+  .nav-dot-default {
+    @apply bg-white text-stone-600 border-stone-200 hover:bg-stone-50;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, #f5f3ff 0%, #fffbeb 50%, #f0fdf4 100%);
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+  .animate-pulse-soft {
+    animation: pulseSoft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  .timer-warning {
+    animation: pulseSoft 1.5s infinite;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseSoft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}

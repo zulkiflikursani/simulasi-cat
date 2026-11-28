@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-NAS-T19-13-055",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "HOTS-050-T19",
+  "package_position": 13,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Seorang warga menolak membayar pajak karena menilai layanan air bersih di badan layanan umum daerah buruk. Ia mengajak warga lain melakukan hal sama. Evaluasi paling tepat adalah ...",
+  "explanation": "Kewajiban pajak bersifat mengikat; kualitas layanan diperbaiki melalui jalur pengaduan, transparansi anggaran, dan pengawasan, bukan dengan menolak kewajiban.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1 dan 6.3",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pemerintah sebaiknya tidak menagih pajak sampai layanan sempurna",
+    "B": "Penolakan sah karena pajak bersifat sukarela",
+    "C": "Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik",
+    "D": "Warga sebaiknya membayar hanya untuk layanan yang ia gunakan",
+    "E": "Penolakan sah selama layanan memang buruk"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

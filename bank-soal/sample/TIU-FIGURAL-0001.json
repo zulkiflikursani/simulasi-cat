@@ -1,0 +1,46 @@
+{
+  "external_id": "CPNS-HOTS-TIU-FIGURAL-0001",
+  "category": "TIU",
+  "subtopic_code": "TIU-FIGURAL",
+  "package_code": "HOTS-050-T01",
+  "package_position": 7,
+  "question_type": "SINGLE_CHOICE",
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Perhatikan pola berikutnya berdasarkan gambar figural: Titik berwarna merah pada segitiga berputar searah jarum jam 90 derajat setiap langkah, dan warna titik bergantian merah–biru. Jika langkah pertama titik merah di sudut kiri atas, langkah ke-4 titik berada di sudut mana dan warna apa?",
+  "options": {
+    "A": "Sudut kiri bawah, biru",
+    "B": "Sudut kanan atas, merah",
+    "C": "Sudut kanan bawah, biru",
+    "D": "Sudut kiri atas, merah",
+    "E": "Sudut kanan bawah, merah"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Putaran searah jarum jam 90 derajat: langkah 1 (kiri atas, merah), langkah 2 (kanan atas, biru), langkah 3 (kanan bawah, merah), langkah 4 (kiri bawah, biru). Opsi C sesuai. Gambar sumber dan alt text tersedia di assets/figural/.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Pilih penanda tetap: posisi titik dan warna.",
+      "Bandungkan langkah 1 dan 2: tentukan arah rotasi dan urutan warna.",
+      "Terapkan rotasi yang sama ke langkah ke-4.",
+      "Periksa apakah urutan berubah atau hanya posisi."
+    ],
+    "rule_or_formula": "Rotasi 90° searah jarum jam; warna bergantian setiap langkah.",
+    "elimination": "Buang opsi yang tidak mengikuti urutan putaran atau warna bergantian.",
+    "traps": [
+      "Mengikuti keseluruhan bentuk tanpa menandai titik.",
+      "Menghitung rotasi berlawanan arah jarum jam.",
+      "Mengabaikan perubahan warna."
+    ],
+    "check_10_detik": "Pastikan langkah ke-4 = putaran 270° dari langkah 1 dan warna adalah ganti ke-4."
+  },
+  "image_url": "https://[REDACTED].r2.cloudflarestorage.com/bucket/CPNS-HOTS-TIU-FIGURAL-0001-1.png",
+  "image_alt_text": "Empat langkah rotasi segitiga dengan titik berwarna. Langkah 1: titik merah di sudut kiri atas. Langkah 2: titik biru di sudut kanan atas. Langkah 3: titik merah di sudut kanan bawah. Langkah 4: titik biru di sudut kiri bawah.",
+  "source_refs": ["FAST-TRACK-HOTS-CPNS.md bab 5", "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3 catatan"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

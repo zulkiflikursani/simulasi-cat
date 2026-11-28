@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-UUD-T17-18-080",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "HOTS-050-T17",
+  "package_position": 18,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Di dinas lingkungan hidup pada layanan pengelolaan sampah, DPR dan Presiden berbeda pendapat mengenai rancangan undang-undang. Mekanisme penyelesaian yang paling tepat menurut UUD 1945 adalah ...",
+  "explanation": "Pembentukan undang-undang memerlukan persetujuan bersama DPR dan Presiden; kegagalan persetujuan berarti rancangan tidak disahkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UUD 1945 Pasal 20 ayat (2) dan (3)",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "DPR mengesahkan tanpa persetujuan Presiden",
+    "B": "Presiden menetapkan sendiri rancangan tersebut",
+    "C": "Mahkamah Konstitusi memutus isi rancangan",
+    "D": "MPR mengambil alih pembahasan",
+    "E": "Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

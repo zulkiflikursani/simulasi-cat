@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-TEKNOLOGI-T06-42-005",
+  "category": "TKP",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_code": "HOTS-050-T06",
+  "package_position": 42,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Atasan meminta data perizinan usaha di pemerintah kabupaten segera, sementara laporan otomatis sistem belum selesai. Anda menemukan angka sementara yang belum tervalidasi. Tindakan paling tepat adalah ...",
+  "explanation": "Transparansi status data mencegah keputusan keliru: sebutkan batas validitas dan kirim versi final setelah tervalidasi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengubah angka agar sesuai perkiraan atasan",
+    "B": "Menyampaikan data sementara dengan label jelas, menyebutkan batas validitasnya, dan mengirim versi final setelah tervalidasi",
+    "C": "Mengirim angka sementara sebagai data final agar cepat",
+    "D": "Mengirim angka sementara tanpa keterangan",
+    "E": "Menunda pengiriman sampai laporan otomatis selesai tanpa memberi tahu atasan"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 3,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: memanipulasi angka.",
+    "B": "Skor 5: transparan soal status data dan ada tindak lanjut final.",
+    "C": "Skor 2: menyajikan data belum valid sebagai final.",
+    "D": "Skor 3: data tanpa konteks berisiko disalahgunakan.",
+    "E": "Skor 4: menunda tanpa informasi menghambat keputusan."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KEPUTUSAN-T13-49-017",
+  "category": "TKP",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_code": "HOTS-050-T13",
+  "package_position": 49,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Dalam pelaksanaan beasiswa daerah di dinas pendidikan daerah, muncul pilihan antara prosedur yang lebih lambat namun pasti dan jalur cepat yang belum diatur. Warga sangat membutuhkan. Tindakan paling tepat adalah ...",
+  "explanation": "Kepatuhan prosedur tetap diutamakan, disertai inisiatif memperbaiki aturan dan komunikasi terbuka kepada warga.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta warga memilih jalur yang mereka inginkan",
+    "B": "Mengambil jalur cepat demi kebutuhan warga",
+    "C": "Mengikuti prosedur tanpa menjelaskan apa pun kepada warga",
+    "D": "Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga",
+    "E": "Menunda layanan sampai jalur cepat diatur"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 3,
+    "score_c": 4,
+    "score_d": 5,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Skor 1: melepas tanggung jawab kepada warga.",
+    "B": "Skor 3: melanggar prosedur meskipun niatnya baik.",
+    "C": "Skor 4: patuh, tetapi tidak komunikatif.",
+    "D": "Skor 5: patuh prosedur, proaktif mengusulkan perbaikan, dan transparan.",
+    "E": "Skor 2: menunda layanan yang dibutuhkan."
+  }
+}

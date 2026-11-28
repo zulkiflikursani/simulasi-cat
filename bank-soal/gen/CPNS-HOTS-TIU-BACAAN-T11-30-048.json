@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T11-30-048",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T11",
+  "package_position": 30,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Bacalah wacana berikut.\n\nTransfer dana pusat ke daerah diarahkan untuk mengurangi ketimpangan kemampuan fiskal. Dalam praktiknya, daerah dengan penerimaan sendiri yang besar cenderung menerima transfer lebih besar karena formula berbasis belanja pegawai dan luas wilayah. Akibatnya, daerah kaya tetap mampu membiayai layanan lebih baik, sementara daerah tertinggal bergantung pada dana yang jumlahnya tidak sebanding dengan kebutuhan. Perbaikan formula bukan sekadar menambah porsi daerah tertinggal, melainkan mengaitkan alokasi dengan indikator kebutuhan, seperti jumlah penduduk miskin, jarak layanan, dan kualitas infrastruktur. Tanpa perubahan indikator, penambahan anggaran hanya memperbesar belanja tanpa menutup jurang layanan.\n\nPernyataan berikut TIDAK didukung wacana, yaitu ...",
+  "explanation": "Wacana justru menyatakan formula berbasis belanja pegawai dan luas wilayah, bukan kebutuhan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Bandingkan opsi dengan kalimat kedua"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Formula transfer saat ini sepenuhnya berbasis kebutuhan daerah",
+    "B": "Daerah kaya mampu membiayai layanan lebih baik",
+    "C": "Perubahan indikator diperlukan untuk menutup jurang layanan",
+    "D": "Belanja pegawai menjadi salah satu dasar formula",
+    "E": "Daerah tertinggal bergantung pada dana yang tidak sebanding"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-0001",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T01",
+  "package_position": 31,
+  "question_type": "TKP",
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Rekan meminta Anda mengubah tanggal kehadiran dalam laporan karena ia terlambat menginput data. Ia menakutkan bahwa keterlambatan itu akan memengaruhi penilaian tim. Situasi ini diketahui atasan, tetapi atasan belum memberikan instruksi. Tindakan yang paling tepat adalah …",
+  "options": {
+    "A": "Mengubah tanggalnya sesuai permintaan rekan agar tim tidak terkena dampak.",
+    "B": "Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu membuat koreksi transparan sesuai prosedur.",
+    "C": "Memarahi rekan di depan tim agar kejadian tersebut menjadi pelajaran.",
+    "D": "Menghapus pesan rekan dan tidak terlibat lebih lanjut.",
+    "E": "Menyerahkan masalah sepenuhnya kepada admin tanpa memastikan tindak lanjut."
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: merusak integritas data dengan mengubah fakta tanpa bukti.",
+    "B": "Skor 5: menolak tindakan salah, mengonfirmasi aturan, dan menawarkan solusi transparan dengan tindak lanjut.",
+    "C": "Skor 3: tidak proporsional dan dapat merusak hubungan kerja.",
+    "D": "Skor 2: menutupi masalah dan menghindari tanggung jawab.",
+    "E": "Skor 4: kurang memiliki ownership karena tidak memastikan tindak lanjut."
+  },
+  "explanation": "Pilihan B adalah tindakan paling dapat dipertanggungjawabkan karena menggabungkan penolakan tindakan salah, konfirmasi fakta dan aturan, solusi transparan, serta dokumentasi dan tindak lanjut.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Identifikasi apakah tindakan yang diminta sesuai fakta dan aturan.",
+      "Terapkan rubrik LIMA: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+      "Pilih opsi yang menolak kesalahan sekaligus menawarkan koreksi dan dokumentasi."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP.",
+    "elimination": "Buang opsi yang melanggar integritas, prosedur, atau tidak proporsional.",
+    "traps": [
+      "Memilih jawaban yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa alasan atau tindak lanjut."
+    ],
+    "check_10_detik": "Pasti opsi yang dipilih memiliki skor 5 dan alasan per opsi telah ditulis."
+  },
+  "source_refs": ["BANK-SOAL-1000-HOTS-SPEC.md bab 9.5"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

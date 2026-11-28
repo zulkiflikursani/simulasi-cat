@@ -1,0 +1,42 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ANALOGI-0001",
+  "category": "TIU",
+  "subtopic_code": "TIU-ANALOGI",
+  "package_code": "HOTS-050-T01",
+  "package_position": 3,
+  "question_type": "SINGLE_CHOICE",
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Buku : Perpustakaan :: Obat : …",
+  "options": {
+    "A": "Apoteker",
+    "B": "Rumah sakit",
+    "C": "Obat kuat",
+    "D": "Pabrik obat",
+    "E": "Resep dokter"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Relasi: objek atau barang yang disimpan/disediakan di tempat tertentu. Buku disimpan di perpustakaan; obat disediakan di rumah sakit. Opsi A adalah orang, bukan tempat. Opsi C, D, E bukan tempat pemrosesan/penyimpanan utama obat bagi publik.",
+  "fast_track": {
+    "time_target_seconds": 45,
+    "steps": [
+      "Ubah pasangan awal menjadi kalimat: 'Buku ada di perpustakaan'.",
+      "Cari opsi yang membuat kalimat serupa: 'Obat ada di …'.",
+      "Pilih tempat, bukan orang atau produk."
+    ],
+    "rule_or_formula": "A : tempat A :: B : tempat B",
+    "elimination": "Buang opsi yang bukan tempat (orang, produk, dokumen).",
+    "traps": [
+      "Memilih kata yang sekadar berkaitan dengan obat tanpa memenuhi relasi tempat.",
+      "Membalik arah relasi."
+    ],
+    "check_10_detik": "Kalimat 'Obat ada di rumah sakit' logis dan paralel dengan 'Buku ada di perpustakaan'."
+  },
+  "source_refs": ["FAST-TRACK-HOTS-CPNS.md bab 3.1"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

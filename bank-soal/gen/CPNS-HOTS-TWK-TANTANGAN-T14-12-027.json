@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-TANTANGAN-T14-12-027",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_code": "HOTS-050-T14",
+  "package_position": 12,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Serangan siber mengincar data beasiswa daerah di dinas pendidikan daerah. Sistem belum memiliki pencadangan data. Prioritas perbaikan yang paling tepat adalah ...",
+  "explanation": "Ketahanan siber dibangun melalui pencadangan, pemantauan, dan prosedur tanggap insiden yang teruji, bukan penggantian perangkat tanpa strategi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.5",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Menutup seluruh layanan digital",
+    "B": "Mengganti seluruh perangkat tanpa prosedur",
+    "C": "Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",
+    "D": "Menambah jumlah pegawai layanan",
+    "E": "Menunggu insiden terjadi sebelum bertindak"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

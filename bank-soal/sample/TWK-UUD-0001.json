@@ -1,0 +1,42 @@
+{
+  "external_id": "CPNS-HOTS-TWK-UUD-0001",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "HOTS-050-T01",
+  "package_position": 4,
+  "question_type": "SINGLE_CHOICE",
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pemerintah daerah menetapkan kebijakan pembatasan kegiatan warga untuk mengurangi gangguan keamanan. Kebijakan hanya mengatur kelompok tertentu tanpa dasar hukum yang jelas, uji konsekuensi, dan batas waktu. Evaluasi yang paling tepat adalah …",
+  "options": {
+    "A": "Kebijakan sah karena memiliki tujuan keamanan.",
+    "B": "Kebijakan tidak sesuai prinsip negara hukum karena pembatasan harus memiliki dasar yang jelas, proporsional, dan dapat dipertanggungjawabkan.",
+    "C": "Kebijakan sah asalkan diterbitkan oleh kepala daerah.",
+    "D": "Kebijakan tidak sah karena pemerintah daerah tidak pernah dapat membatasi kegiatan warga.",
+    "E": "Kebijakan dapat dibiarkan karena masyarakat akan mengevaluasinya sendiri."
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Tujuan baik tidak cukup; kebijakan pembatasan hak harus memiliki dasar hukum, cakupan yang proporsional, dan mekanisme akuntabilitas. Opsi B menguji seluruh unsur tersebut. A dan C hanya melihat tujuan atau wewenang formal. D terlalu absolut; E mengabaikan kewajiban negara mengawasi kebijakan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Periksa apakah ada dasar hukum yang jelas.",
+      "Periksa apakah pembatasan proporsional dan terbatas waktu.",
+      "Periksa apakah ada mekanisme pengawasan dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya mencetuskan tujuan tanpa memeriksa dasar dan proporsionalitas.",
+    "traps": [
+      "Memilih jawaban karena 'tinggi tingkatnya' tanpa memeriksa kewenangan.",
+      "Menganggap tujuan keamanan membuat segala cara sah."
+    ],
+    "check_10_detik": "Pasti opsi yang dipilih menyebut dasar hukum, proporsionalitas, dan akuntabilitas sekaligus."
+  },
+  "source_refs": ["FAST-TRACK-HOTS-CPNS.md bab 6.1", "BANK-SOAL-1000-HOTS-SPEC.md bab 9.4"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

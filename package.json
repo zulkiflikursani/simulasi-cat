@@ -1,0 +1,29 @@
+{
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "lint": "tsc --noEmit",
+    "check:soal": "node --env-file=.env scripts/check-duplikat-soal.mjs"
+  },
+  "devDependencies": {
+    "@prisma/client": "^6.19.3",
+    "@types/bcryptjs": "^2.4.6",
+    "prisma": "^6.19.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "autoprefixer": "^10.4.20",
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "csv-parse": "^7.0.3",
+    "lucide-react": "^1.81.0",
+    "next": "^15.5.29",
+    "postcss": "^8.4.41",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^3.4.1"
+  }
+}

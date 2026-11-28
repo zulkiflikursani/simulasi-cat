@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T09-36-037",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T09",
+  "package_position": 36,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nKebiasaan membagikan informasi tanpa memeriksa sumber sering dianggap masalah literasi individu semata. Padahal penyebaran disinformasi juga dipengaruhi desain platform: konten yang memancing emosi lebih cepat menjangkau banyak orang daripada laporan yang teliti. Karena itu, imbauan 'periksa sebelum percaya' saja tidak cukup. Diperlukan tiga hal yang saling melengkapi: pendidikan literasi media yang melatih pembaca menilai bukti, transparansi platform mengenai cara konten dipromosikan, dan kanal koreksi publik yang cepat ketika informasi keliru beredar. Ketiganya tidak menjanjikan disinformasi hilang, tetapi menurunkan peluang informasi keliru dipercaya dan disebarkan lebih jauh.\n\nKata 'transparansi' pada wacana bermakna ...",
+  "explanation": "Wacana menyebut transparansi platform mengenai cara konten dipromosikan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari kata transparansi dalam kalimat yang sama dengan promosi konten"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Penyaringan seluruh konten oleh pemerintah",
+    "B": "Kebebasan tanpa batas bagi pengguna",
+    "C": "Keterbukaan tentang cara konten dipromosikan",
+    "D": "Kecepatan akses internet",
+    "E": "Kewajiban platform membayar pajak"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

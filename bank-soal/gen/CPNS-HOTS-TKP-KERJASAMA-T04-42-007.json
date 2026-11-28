@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KERJASAMA-T04-42-007",
+  "category": "TKP",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_code": "HOTS-050-T04",
+  "package_position": 42,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Anda memimpin tim lintas unit untuk program bantuan sosial di pemerintah provinsi. Unit lain merasa tugasnya ditentukan tanpa dilibatkan. Tindakan paling tepat adalah ...",
+  "explanation": "Kepemimpinan lintas unit bekerja melalui pelibatan, kejelasan kewenangan, dan kesepakatan peran yang dapat dievaluasi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Melanjutkan program hanya dengan unit yang mendukung",
+    "B": "Melaporkan unit tersebut ke pimpinan karena tidak kooperatif",
+    "C": "Mengurangi tugas unit tersebut tanpa membahasnya",
+    "D": "Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",
+    "E": "Menegaskan bahwa keputusan sudah final agar tidak ada perdebatan"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 1,
+    "score_c": 4,
+    "score_d": 5,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 2: memecah koordinasi dan mengancam hasil.",
+    "B": "Skor 1: eskalasi sebagai jalan pintas.",
+    "C": "Skor 4: mengurangi beban tanpa transparansi.",
+    "D": "Skor 5: melibatkan pihak terkait dan mengunci peran serta tenggat.",
+    "E": "Skor 3: keputusan final tanpa dialog memicu resistensi."
+  }
+}

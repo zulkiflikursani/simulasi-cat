@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-BTK-T14-07-029",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "HOTS-050-T14",
+  "package_position": 7,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Rekan kerja berkebutuhan khusus di dinas pendidikan daerah kesulitan mengakses ruang rapat di lantai tiga tanpa lift. Tindakan paling tepat adalah ...",
+  "explanation": "Kesetaraan menuntut akomodasi yang wajar; penyesuaian sementara sambil mengusulkan perbaikan permanen menjaga partisipasi penuh.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UU 8/2016 tentang Penyandang Disabilitas; FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Meminta rekan tersebut bekerja dari rumah permanen",
+    "B": "Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara",
+    "C": "Menunggu anggaran renovasi tahun depan tanpa langkah sementara",
+    "D": "Membiarkan karena gedung sudah dibangun lama",
+    "E": "Memindahkan rekan ke unit lain"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

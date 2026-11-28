@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-T09-48-019",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T09",
+  "package_position": 48,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Dalam rapat penetapan vendor beasiswa daerah di dinas pendidikan daerah, salah satu peserta rapat adalah pemilik perusahaan yang ikut menawar. Anda mengetahui hubungan tersebut. Tindakan paling tepat adalah ...",
+  "explanation": "Konflik kepentingan harus diungkap sebelum keputusan diambil dan pihak terkait harus keluar dari penilaian. Pernyataan tertulis tanpa pengeluaran dari proses tidak cukup.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mendukung vendor tersebut bila penawarannya paling murah",
+    "B": "Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai",
+    "C": "Menyampaikan setelah rapat selesai kepada panitia lain",
+    "D": "Membiarkan karena penetapan dilakukan secara kolektif",
+    "E": "Meminta peserta tersebut menandatangani surat pernyataan tanpa mengubah proses"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: mendukung pihak yang berkonflik kepentingan.",
+    "B": "Skor 5: konflik kepentingan diungkap saat keputusan masih dapat dikoreksi.",
+    "C": "Skor 3: terlambat karena keputusan sudah diambil.",
+    "D": "Skor 2: mengabaikan konflik kepentingan yang nyata.",
+    "E": "Skor 4: ada upaya administratif, tetapi tidak menghilangkan konflik."
+  }
+}

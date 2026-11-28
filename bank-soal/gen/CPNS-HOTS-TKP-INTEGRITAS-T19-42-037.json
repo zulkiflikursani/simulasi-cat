@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-T19-42-037",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T19",
+  "package_position": 42,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Penyedia jasa bantuan korban bencana menawarkan hadiah pribadi kepada Anda agar proses verifikasi berkas di dinas sosial daerah dipercepat, padahal berkasnya belum lengkap. Tindakan paling tepat adalah ...",
+  "explanation": "Gratifikasi harus ditolak dan dilaporkan. Menolak tanpa pencatatan melemahkan pengawasan; meneruskan berkas tidak menghapus risiko konflik kepentingan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menolak hadiah tanpa mencatat dan tanpa menjelaskan aturan",
+    "B": "Meneruskan berkas ke rekan lain agar Anda tidak terlibat",
+    "C": "Menerima hadiah dan mempercepat proses karena warga membutuhkan",
+    "D": "Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",
+    "E": "Menerima hadiah tetapi tetap memproses sesuai aturan"
+  },
+  "answer_key": {
+    "score_a": 3,
+    "score_b": 4,
+    "score_c": 1,
+    "score_d": 5,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Skor 3: menolak, tetapi tidak mendokumentasikan dan tidak mengedukasi.",
+    "B": "Skor 4: menghindari konflik, namun tidak menuntaskan dan tidak mencatat.",
+    "C": "Skor 1: menerima suap dan melanggar prosedur.",
+    "D": "Skor 5: menolak gratifikasi, mendokumentasikan, dan tetap prosedural.",
+    "E": "Skor 2: tetap menerima hadiah yang berpotensi konflik kepentingan."
+  }
+}

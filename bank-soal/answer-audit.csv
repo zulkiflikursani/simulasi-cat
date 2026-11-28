@@ -1,0 +1,1001 @@
+external_id,package_code,package_position,category,subtopic_code,question_type,key_letter,key_text,key_score,max_score,option_count,score_set,rationale_set,explanation_chars,audit_status
+CPNS-HOTS-TWK-TANTANGAN-T01-01-001,HOTS-050-T01,1,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Memverifikasi fakta, menyampaikan klarifikasi resmi berbasis data, dan menyediakan kanal tanya jawab warga",,,5,,,106,OK
+CPNS-HOTS-TWK-TANTANGAN-T01-02-002,HOTS-050-T01,2,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,Bermanfaat bila disertai dialog dan aturan yang menyetarakan semua kelompok,,,5,,,115,OK
+CPNS-HOTS-TWK-PKN-T01-03-001,HOTS-050-T01,3,TWK,TWK-PKN,SINGLE_CHOICE,B,Melaporkan melalui kanal pengaduan resmi dengan bukti yang dimiliki,,,5,,,119,OK
+CPNS-HOTS-TWK-PAN-T01-04-001,HOTS-050-T01,4,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T01-05-002,HOTS-050-T01,5,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PEMDA-T01-06-001,HOTS-050-T01,6,TWK,TWK-PEMDA,SINGLE_CHOICE,E,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-PEMDA-T01-07-002,HOTS-050-T01,7,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-PAN-T01-08-003,HOTS-050-T01,8,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-BTK-T01-09-001,HOTS-050-T01,9,TWK,TWK-BTK,SINGLE_CHOICE,D,"Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",,,5,,,153,OK
+CPNS-HOTS-TWK-PAN-T01-10-004,HOTS-050-T01,10,TWK,TWK-PAN,SINGLE_CHOICE,E,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-NAS-T01-11-001,HOTS-050-T01,11,TWK,TWK-NAS,SINGLE_CHOICE,B,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-PAN-T01-12-005,HOTS-050-T01,12,TWK,TWK-PAN,SINGLE_CHOICE,C,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-PEMDA-T01-13-003,HOTS-050-T01,13,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-NAS-T01-14-002,HOTS-050-T01,14,TWK,TWK-NAS,SINGLE_CHOICE,A,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-PKN-T01-15-002,HOTS-050-T01,15,TWK,TWK-PKN,SINGLE_CHOICE,C,Memberikan izin dengan pengaturan waktu dan jalur agar hak menyampaikan pendapat dan akses layanan tetap terpenuhi,,,5,,,120,OK
+CPNS-HOTS-TWK-BTK-T01-16-002,HOTS-050-T01,16,TWK,TWK-BTK,SINGLE_CHOICE,A,"Teguran tidak tepat bila hanya karena bahasa daerah; yang perlu dibenahi adalah cara berkomunikasi, bukan identitas bahasanya",,,5,,,139,OK
+CPNS-HOTS-TWK-PAN-T01-17-006,HOTS-050-T01,17,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-UUD-T01-18-001,HOTS-050-T01,18,TWK,TWK-UUD,SINGLE_CHOICE,B,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T01-19-002,HOTS-050-T01,19,TWK,TWK-UUD,SINGLE_CHOICE,C,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-TANTANGAN-T01-20-003,HOTS-050-T01,20,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",,,5,,,143,OK
+CPNS-HOTS-TIU-MAKNA-T01-21-001,HOTS-050-T01,21,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Pegawai mengetahui ketentuan keterlambatan yang berlaku,,,5,,,87,OK
+CPNS-HOTS-TIU-BACAAN-T01-22-001,HOTS-050-T01,22,TIU,TIU-BACAAN,SINGLE_CHOICE,B,"Efisiensi anggaran harus diukur dari hasil layanan, bukan hanya besarnya belanja",,,5,,,181,OK
+CPNS-HOTS-TIU-ANALOGI-T01-23-001,HOTS-050-T01,23,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Bunga,,,5,,,90,OK
+CPNS-HOTS-TIU-MAKNA-T01-24-002,HOTS-050-T01,24,TIU,TIU-MAKNA,SINGLE_CHOICE,D,Syarat yang membatasi keberhasilan kebijakan,,,5,,,93,OK
+CPNS-HOTS-TIU-FIGURAL-T01-25-001,HOTS-050-T01,25,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kiri atas,,,5,,,170,OK
+CPNS-HOTS-TIU-DERET-T01-26-001,HOTS-050-T01,26,TIU,TIU-DERET,SINGLE_CHOICE,C,53,,,5,,,91,OK
+CPNS-HOTS-TIU-MAKNA-T01-27-003,HOTS-050-T01,27,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Sebab dan akibat,,,5,,,47,OK
+CPNS-HOTS-TIU-BACAAN-T01-28-002,HOTS-050-T01,28,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Kesalahan layanan meningkat sehingga warga mengulang pengurusan,,,5,,,138,OK
+CPNS-HOTS-TIU-ANALOGI-T01-29-002,HOTS-050-T01,29,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Pengukuran suhu,,,5,,,109,OK
+CPNS-HOTS-TIU-DERET-T01-30-002,HOTS-050-T01,30,TIU,TIU-DERET,SINGLE_CHOICE,E,32,,,5,,,43,OK
+CPNS-HOTS-TIU-SILOGISME-T01-31-001,HOTS-050-T01,31,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian peserta pelatihan menguasai analisis data.,,,5,,,182,OK
+CPNS-HOTS-TIU-DATA-T01-32-001,HOTS-050-T01,32,TIU,TIU-DATA,SINGLE_CHOICE,D,21,,,5,,,254,OK
+CPNS-HOTS-TIU-DERET-T01-33-003,HOTS-050-T01,33,TIU,TIU-DERET,SINGLE_CHOICE,A,50,,,5,,,61,OK
+CPNS-HOTS-TIU-ANALOGI-T01-34-003,HOTS-050-T01,34,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Kanvas,,,5,,,82,OK
+CPNS-HOTS-TIU-PROPORSI-T01-35-001,HOTS-050-T01,35,TIU,TIU-PROPORSI,SINGLE_CHOICE,C,Rp40000,,,5,,,94,OK
+CPNS-HOTS-TIU-DATA-T01-36-002,HOTS-050-T01,36,TIU,TIU-DATA,SINGLE_CHOICE,B,75,,,5,,,251,OK
+CPNS-HOTS-TIU-MAKNA-T01-37-004,HOTS-050-T01,37,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Pertentangan dengan harapan umum,,,5,,,56,OK
+CPNS-HOTS-TIU-DERET-T01-38-004,HOTS-050-T01,38,TIU,TIU-DERET,SINGLE_CHOICE,A,17,,,5,,,51,OK
+CPNS-HOTS-TIU-FIGURAL-T01-39-002,HOTS-050-T01,39,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-ARITMATIKA-T01-40-001,HOTS-050-T01,40,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,588,,,5,,,129,OK
+CPNS-HOTS-TKP-PELAYANAN-T01-41-001,HOTS-050-T01,41,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,3|1|4|2|5,Skor 3|Skor 1|Skor 4|Skor 2|Skor 5,148,OK
+CPNS-HOTS-TKP-KERJASAMA-T01-42-001,HOTS-050-T01,42,TKP,TKP-KERJASAMA,TKP,A,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,5|2|1|4|3,Skor 5|Skor 2|Skor 1|Skor 4|Skor 3,119,OK
+CPNS-HOTS-TKP-KERJASAMA-T01-43-002,HOTS-050-T01,43,TKP,TKP-KERJASAMA,TKP,D,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,4|3|1|5|2,Skor 4|Skor 3|Skor 1|Skor 5|Skor 2,118,OK
+CPNS-HOTS-TKP-PELAYANAN-T01-44-002,HOTS-050-T01,44,TKP,TKP-PELAYANAN,TKP,A,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,5|3|4|1|2,Skor 5|Skor 3|Skor 4|Skor 1|Skor 2,165,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T01-45-001,HOTS-050-T01,45,TKP,TKP-TEKNOLOGI,TKP,D,"Menginformasikan gangguan, memulihkan data dari cadangan, mencatat permohonan yang hilang, dan memberi kepastian waktu penyelesaian",5,5,5,4|1|2|5|3,Skor 4|Skor 1|Skor 2|Skor 5|Skor 3,113,OK
+CPNS-HOTS-TKP-INTEGRITAS-T01-46-001,HOTS-050-T01,46,TKP,TKP-INTEGRITAS,TKP,C,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,1|4|5|3|2,Skor 1|Skor 4|Skor 5|Skor 3|Skor 2,230,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T01-47-001,HOTS-050-T01,47,TKP,TKP-KEPUTUSAN,TKP,B,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,2|5|3|1|4,Skor 2|Skor 5|Skor 3|Skor 1|Skor 4,136,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T01-48-002,HOTS-050-T01,48,TKP,TKP-KEPUTUSAN,TKP,C,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,1|2|5|4|3,Skor 1|Skor 2|Skor 5|Skor 4|Skor 3,111,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T01-49-002,HOTS-050-T01,49,TKP,TKP-TEKNOLOGI,TKP,B,"Tidak mengklik tautan, memverifikasi melalui kanal resmi, dan melaporkan surel tersebut ke tim keamanan informasi",5,5,5,2|5|1|3|4,Skor 2|Skor 5|Skor 1|Skor 3|Skor 4,133,OK
+CPNS-HOTS-TKP-INTEGRITAS-T01-50-002,HOTS-050-T01,50,TKP,TKP-INTEGRITAS,TKP,E,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,2|3|4|1|5,Skor 2|Skor 3|Skor 4|Skor 1|Skor 5,151,OK
+CPNS-HOTS-TWK-TANTANGAN-T02-01-004,HOTS-050-T02,1,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Melibatkan tokoh setempat, menjelaskan bukti ilmiah, dan membuka ruang tanya jawab tanpa stigma",,,5,,,130,OK
+CPNS-HOTS-TWK-BTK-T02-02-003,HOTS-050-T02,2,TWK,TWK-BTK,SINGLE_CHOICE,E,Memisahkan kritik kebijakan yang sah dari ujaran kebencian dan menindak yang melanggar hukum,,,5,,,133,OK
+CPNS-HOTS-TWK-PKN-T02-03-003,HOTS-050-T02,3,TWK,TWK-PKN,SINGLE_CHOICE,A,Studi kasus disajikan tanpa data dan tanpa ruang menilai alternatif solusi,,,5,,,127,OK
+CPNS-HOTS-TWK-BTK-T02-04-004,HOTS-050-T02,4,TWK,TWK-BTK,SINGLE_CHOICE,D,Mengakomodasi usulan dengan jadwal dan anggaran yang adil bagi semua kelompok,,,5,,,127,OK
+CPNS-HOTS-TWK-PEMDA-T02-05-004,HOTS-050-T02,5,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-PAN-T02-06-007,HOTS-050-T02,6,TWK,TWK-PAN,SINGLE_CHOICE,A,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-PEMDA-T02-07-005,HOTS-050-T02,7,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-NAS-T02-08-003,HOTS-050-T02,8,TWK,TWK-NAS,SINGLE_CHOICE,B,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-PEMDA-T02-09-006,HOTS-050-T02,9,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-PAN-T02-10-008,HOTS-050-T02,10,TWK,TWK-PAN,SINGLE_CHOICE,A,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-PKN-T02-11-004,HOTS-050-T02,11,TWK,TWK-PKN,SINGLE_CHOICE,C,Menjelaskan bahwa kebersihan lingkungan adalah tanggung jawab bersama dan mengajak berpartisipasi sesuai kemampuan,,,5,,,142,OK
+CPNS-HOTS-TWK-PKN-T02-12-005,HOTS-050-T02,12,TWK,TWK-PKN,SINGLE_CHOICE,E,Memverifikasi data ke sumber resmi dan menolak menyebarkan informasi yang belum terkonfirmasi,,,5,,,110,OK
+CPNS-HOTS-TWK-NAS-T02-13-004,HOTS-050-T02,13,TWK,TWK-NAS,SINGLE_CHOICE,D,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-NAS-T02-14-005,HOTS-050-T02,14,TWK,TWK-NAS,SINGLE_CHOICE,E,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-UUD-T02-15-003,HOTS-050-T02,15,TWK,TWK-UUD,SINGLE_CHOICE,C,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PEMDA-T02-16-007,HOTS-050-T02,16,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-NAS-T02-17-006,HOTS-050-T02,17,TWK,TWK-NAS,SINGLE_CHOICE,E,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-UUD-T02-18-004,HOTS-050-T02,18,TWK,TWK-UUD,SINGLE_CHOICE,C,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-TANTANGAN-T02-19-005,HOTS-050-T02,19,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,Menegakkan aturan secara proporsional sambil membuka dialog dan edukasi tentang makna simbol negara,,,5,,,106,OK
+CPNS-HOTS-TWK-PKN-T02-20-006,HOTS-050-T02,20,TWK,TWK-PKN,SINGLE_CHOICE,D,Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu,,,5,,,133,OK
+CPNS-HOTS-TIU-ARITMATIKA-T02-21-002,HOTS-050-T02,21,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,649,,,5,,,129,OK
+CPNS-HOTS-TIU-SILOGISME-T02-22-002,HOTS-050-T02,22,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Tidak ada peserta peserta pelatihan yang mengabaikan analisis data.,,,5,,,199,OK
+CPNS-HOTS-TIU-FIGURAL-T02-23-003,HOTS-050-T02,23,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,12,,,5,,,153,OK
+CPNS-HOTS-TIU-ANALOGI-T02-24-004,HOTS-050-T02,24,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Sekolah,,,5,,,99,OK
+CPNS-HOTS-TIU-BACAAN-T02-25-003,HOTS-050-T02,25,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Biaya yang tidak dibayar negara muncul sebagai waktu dan biaya warga,,,5,,,105,OK
+CPNS-HOTS-TIU-BACAAN-T02-26-004,HOTS-050-T02,26,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Mutu layanan dan keluhan warga dapat diukur secara cukup andal,,,5,,,120,OK
+CPNS-HOTS-TIU-ANALOGI-T02-27-005,HOTS-050-T02,27,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Panas,,,5,,,83,OK
+CPNS-HOTS-TIU-DERET-T02-28-005,HOTS-050-T02,28,TIU,TIU-DERET,SINGLE_CHOICE,B,68,,,5,,,69,OK
+CPNS-HOTS-TIU-SILOGISME-T02-29-003,HOTS-050-T02,29,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian peserta pelatihan bukan analis yang lulus sertifikasi.,,,5,,,189,OK
+CPNS-HOTS-TIU-PROPORSI-T02-30-002,HOTS-050-T02,30,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp63000,,,5,,,94,OK
+CPNS-HOTS-TIU-PROPORSI-T02-31-003,HOTS-050-T02,31,TIU,TIU-PROPORSI,SINGLE_CHOICE,E,Rp88000,,,5,,,96,OK
+CPNS-HOTS-TIU-DERET-T02-32-006,HOTS-050-T02,32,TIU,TIU-DERET,SINGLE_CHOICE,B,69,,,5,,,91,OK
+CPNS-HOTS-TIU-BACAAN-T02-33-005,HOTS-050-T02,33,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Unit yang memangkas anggaran pelatihan mencatat penurunan keluhan karena sistem diperbaiki,,,5,,,130,OK
+CPNS-HOTS-TIU-MAKNA-T02-34-005,HOTS-050-T02,34,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Besarnya anggaran bukan penentu utama keberhasilan program,,,5,,,69,OK
+CPNS-HOTS-TIU-MAKNA-T02-35-006,HOTS-050-T02,35,TIU,TIU-MAKNA,SINGLE_CHOICE,B,Ada laporan terverifikasi yang tidak disetujui,,,5,,,103,OK
+CPNS-HOTS-TIU-FIGURAL-T02-36-004,HOTS-050-T02,36,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kiri bawah,,,5,,,171,OK
+CPNS-HOTS-TIU-FIGURAL-T02-37-005,HOTS-050-T02,37,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-DERET-T02-38-007,HOTS-050-T02,38,TIU,TIU-DERET,SINGLE_CHOICE,D,243,,,5,,,45,OK
+CPNS-HOTS-TIU-FIGURAL-T02-39-006,HOTS-050-T02,39,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,16,,,5,,,153,OK
+CPNS-HOTS-TIU-PROPORSI-T02-40-004,HOTS-050-T02,40,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp115000,,,5,,,97,OK
+CPNS-HOTS-TKP-INTEGRITAS-T02-41-003,HOTS-050-T02,41,TKP,TKP-INTEGRITAS,TKP,A,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,5|2|1|4|3,Skor 5|Skor 2|Skor 1|Skor 4|Skor 3,157,OK
+CPNS-HOTS-TKP-KERJASAMA-T02-42-003,HOTS-050-T02,42,TKP,TKP-KERJASAMA,TKP,D,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,2|3|1|5|4,Skor 2|Skor 3|Skor 1|Skor 5|Skor 4,121,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T02-43-003,HOTS-050-T02,43,TKP,TKP-KEPUTUSAN,TKP,B,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,2|5|3|1|4,Skor 2|Skor 5|Skor 3|Skor 1|Skor 4,113,OK
+CPNS-HOTS-TKP-INTEGRITAS-T02-44-004,HOTS-050-T02,44,TKP,TKP-INTEGRITAS,TKP,B,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,4|5|3|1|2,Skor 4|Skor 5|Skor 3|Skor 1|Skor 2,170,OK
+CPNS-HOTS-TKP-INTEGRITAS-T02-45-005,HOTS-050-T02,45,TKP,TKP-INTEGRITAS,TKP,D,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,2|4|1|5|3,Skor 2|Skor 4|Skor 1|Skor 5|Skor 3,140,OK
+CPNS-HOTS-TKP-KERJASAMA-T02-46-004,HOTS-050-T02,46,TKP,TKP-KERJASAMA,TKP,C,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,3|1|5|4|2,Skor 3|Skor 1|Skor 5|Skor 4|Skor 2,126,OK
+CPNS-HOTS-TKP-ETOS-T02-47-001,HOTS-050-T02,47,TKP,TKP-ETOS,TKP,A,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,5|1|4|3|2,Skor 5|Skor 1|Skor 4|Skor 3|Skor 2,139,OK
+CPNS-HOTS-TKP-ETOS-T02-48-002,HOTS-050-T02,48,TKP,TKP-ETOS,TKP,E,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,1|3|4|2|5,Skor 1|Skor 3|Skor 4|Skor 2|Skor 5,109,OK
+CPNS-HOTS-TKP-PELAYANAN-T02-49-003,HOTS-050-T02,49,TKP,TKP-PELAYANAN,TKP,E,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,3|4|1|2|5,Skor 3|Skor 4|Skor 1|Skor 2|Skor 5,157,OK
+CPNS-HOTS-TKP-INTEGRITAS-T02-50-006,HOTS-050-T02,50,TKP,TKP-INTEGRITAS,TKP,C,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,1|2|5|3|4,Skor 1|Skor 2|Skor 5|Skor 3|Skor 4,230,OK
+CPNS-HOTS-TWK-UUD-T03-01-005,HOTS-050-T03,1,TWK,TWK-UUD,SINGLE_CHOICE,E,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-PEMDA-T03-02-008,HOTS-050-T03,2,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T03-03-009,HOTS-050-T03,3,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T03-04-006,HOTS-050-T03,4,TWK,TWK-UUD,SINGLE_CHOICE,A,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T03-05-007,HOTS-050-T03,5,TWK,TWK-UUD,SINGLE_CHOICE,E,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-PEMDA-T03-06-009,HOTS-050-T03,6,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T03-07-007,HOTS-050-T03,7,TWK,TWK-NAS,SINGLE_CHOICE,B,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-PKN-T03-08-007,HOTS-050-T03,8,TWK,TWK-PKN,SINGLE_CHOICE,B,Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban,,,5,,,126,OK
+CPNS-HOTS-TWK-UUD-T03-09-008,HOTS-050-T03,9,TWK,TWK-UUD,SINGLE_CHOICE,B,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-TANTANGAN-T03-10-006,HOTS-050-T03,10,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,"Menarik daftar tersebut, mengumumkan data secara agregat, dan melindungi identitas penerima",,,5,,,116,OK
+CPNS-HOTS-TWK-UUD-T03-11-009,HOTS-050-T03,11,TWK,TWK-UUD,SINGLE_CHOICE,D,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T03-12-010,HOTS-050-T03,12,TWK,TWK-PEMDA,SINGLE_CHOICE,D,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-BTK-T03-13-005,HOTS-050-T03,13,TWK,TWK-BTK,SINGLE_CHOICE,B,Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara,,,5,,,128,OK
+CPNS-HOTS-TWK-UUD-T03-14-010,HOTS-050-T03,14,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T03-15-011,HOTS-050-T03,15,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T03-16-010,HOTS-050-T03,16,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PEMDA-T03-17-012,HOTS-050-T03,17,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-PAN-T03-18-011,HOTS-050-T03,18,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-PEMDA-T03-19-013,HOTS-050-T03,19,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-UUD-T03-20-011,HOTS-050-T03,20,TWK,TWK-UUD,SINGLE_CHOICE,A,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TIU-FIGURAL-T03-21-007,HOTS-050-T03,21,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan bawah,,,5,,,172,OK
+CPNS-HOTS-TIU-ANALOGI-T03-22-006,HOTS-050-T03,22,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Hewan,,,5,,,88,OK
+CPNS-HOTS-TIU-DERET-T03-23-008,HOTS-050-T03,23,TIU,TIU-DERET,SINGLE_CHOICE,D,75,,,5,,,61,OK
+CPNS-HOTS-TIU-MAKNA-T03-24-007,HOTS-050-T03,24,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Sebagian besar penumpang tetap memakai angkutan umum meski layanan belum membaik,,,5,,,78,OK
+CPNS-HOTS-TIU-BACAAN-T03-25-006,HOTS-050-T03,25,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Mengkritik karena mengabaikan hasil layanan,,,5,,,100,OK
+CPNS-HOTS-TIU-PROPORSI-T03-26-005,HOTS-050-T03,26,TIU,TIU-PROPORSI,SINGLE_CHOICE,E,Rp48000,,,5,,,94,OK
+CPNS-HOTS-TIU-ANALOGI-T03-27-007,HOTS-050-T03,27,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Kesucian,,,5,,,89,OK
+CPNS-HOTS-TIU-BACAAN-T03-28-007,HOTS-050-T03,28,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Terbatas pada satu ukuran dan mengabaikan dampak lain,,,5,,,115,OK
+CPNS-HOTS-TIU-FIGURAL-T03-29-008,HOTS-050-T03,29,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-SILOGISME-T03-30-004,HOTS-050-T03,30,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Rina menggunakan analisis data.,,,5,,,157,OK
+CPNS-HOTS-TIU-BACAAN-T03-31-008,HOTS-050-T03,31,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Semua pemotongan anggaran selalu menurunkan mutu layanan,,,5,,,113,OK
+CPNS-HOTS-TIU-BACAAN-T03-32-009,HOTS-050-T03,32,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Penilaian efisiensi perlu menggabungkan besaran belanja dengan indikator hasil layanan,,,5,,,120,OK
+CPNS-HOTS-TIU-DERET-T03-33-009,HOTS-050-T03,33,TIU,TIU-DERET,SINGLE_CHOICE,D,22,,,5,,,52,OK
+CPNS-HOTS-TIU-BACAAN-T03-34-010,HOTS-050-T03,34,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Dinas memangkas biaya rapat daring dan mengalihkannya ke perbaikan sistem agar keluhan turun,,,5,,,123,OK
+CPNS-HOTS-TIU-SILOGISME-T03-35-005,HOTS-050-T03,35,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,analisis data pada berkas tersebut lengkap.,,,5,,,246,OK
+CPNS-HOTS-TIU-ANALOGI-T03-36-008,HOTS-050-T03,36,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Beku,,,5,,,84,OK
+CPNS-HOTS-TIU-MAKNA-T03-37-008,HOTS-050-T03,37,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Kelompok pembanding memiliki karakteristik awal yang sebanding,,,5,,,79,OK
+CPNS-HOTS-TIU-BACAAN-T03-38-011,HOTS-050-T03,38,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Digitalisasi perlu disertai kanal layanan bagi warga yang belum siap mengaksesnya,,,5,,,90,OK
+CPNS-HOTS-TIU-BACAAN-T03-39-012,HOTS-050-T03,39,TIU,TIU-BACAAN,SINGLE_CHOICE,D,"Lanjut usia, berpenghasilan rendah, dan penduduk daerah terpencil",,,5,,,58,OK
+CPNS-HOTS-TIU-DATA-T03-40-003,HOTS-050-T03,40,TIU,TIU-DATA,SINGLE_CHOICE,D,180,,,5,,,253,OK
+CPNS-HOTS-TKP-INTEGRITAS-T03-41-007,HOTS-050-T03,41,TKP,TKP-INTEGRITAS,TKP,A,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,5|4|1|2|3,Skor 5|Skor 4|Skor 1|Skor 2|Skor 3,151,OK
+CPNS-HOTS-TKP-PELAYANAN-T03-42-004,HOTS-050-T03,42,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,3|4|1|5|2,Skor 3|Skor 4|Skor 1|Skor 5|Skor 2,173,OK
+CPNS-HOTS-TKP-INTEGRITAS-T03-43-008,HOTS-050-T03,43,TKP,TKP-INTEGRITAS,TKP,B,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,2|5|1|4|3,Skor 2|Skor 5|Skor 1|Skor 4|Skor 3,157,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T03-44-004,HOTS-050-T03,44,TKP,TKP-KEPUTUSAN,TKP,E,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,4|3|2|1|5,Skor 4|Skor 3|Skor 2|Skor 1|Skor 5,150,OK
+CPNS-HOTS-TKP-INTEGRITAS-T03-45-009,HOTS-050-T03,45,TKP,TKP-INTEGRITAS,TKP,D,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,3|2|1|5|4,Skor 3|Skor 2|Skor 1|Skor 5|Skor 4,170,OK
+CPNS-HOTS-TKP-PELAYANAN-T03-46-005,HOTS-050-T03,46,TKP,TKP-PELAYANAN,TKP,A,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,5|3|2|4|1,Skor 5|Skor 3|Skor 2|Skor 4|Skor 1,153,OK
+CPNS-HOTS-TKP-INTEGRITAS-T03-47-010,HOTS-050-T03,47,TKP,TKP-INTEGRITAS,TKP,C,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,4|2|5|1|3,Skor 4|Skor 2|Skor 5|Skor 1|Skor 3,140,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T03-48-003,HOTS-050-T03,48,TKP,TKP-TEKNOLOGI,TKP,B,"Menolak penggunaan kanal pribadi, menjelaskan risiko kebocoran data, dan mengusulkan kanal resmi yang disetujui organisasi",5,5,5,4|5|3|1|2,Skor 4|Skor 5|Skor 3|Skor 1|Skor 2,151,OK
+CPNS-HOTS-TKP-KERJASAMA-T03-49-005,HOTS-050-T03,49,TKP,TKP-KERJASAMA,TKP,E,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,1|4|2|3|5,Skor 1|Skor 4|Skor 2|Skor 3|Skor 5,140,OK
+CPNS-HOTS-TKP-KERJASAMA-T03-50-006,HOTS-050-T03,50,TKP,TKP-KERJASAMA,TKP,C,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,2|3|5|4|1,Skor 2|Skor 3|Skor 5|Skor 4|Skor 1,119,OK
+CPNS-HOTS-TWK-PKN-T04-01-008,HOTS-050-T04,1,TWK,TWK-PKN,SINGLE_CHOICE,E,"Menambahkan materi keamanan data, pengenalan modus penipuan, dan kanal bantuan pelaporan",,,5,,,125,OK
+CPNS-HOTS-TWK-PEMDA-T04-02-014,HOTS-050-T04,2,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-NAS-T04-03-008,HOTS-050-T04,3,TWK,TWK-NAS,SINGLE_CHOICE,E,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-NAS-T04-04-009,HOTS-050-T04,4,TWK,TWK-NAS,SINGLE_CHOICE,E,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-BTK-T04-05-006,HOTS-050-T04,5,TWK,TWK-BTK,SINGLE_CHOICE,E,Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain,,,5,,,119,OK
+CPNS-HOTS-TWK-TANTANGAN-T04-06-007,HOTS-050-T04,6,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,Mengembangkan sumber pasokan alternatif dan meningkatkan kapasitas produksi dalam negeri secara bertahap,,,5,,,125,OK
+CPNS-HOTS-TWK-PAN-T04-07-012,HOTS-050-T04,7,TWK,TWK-PAN,SINGLE_CHOICE,D,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-PEMDA-T04-08-015,HOTS-050-T04,8,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T04-09-012,HOTS-050-T04,9,TWK,TWK-UUD,SINGLE_CHOICE,A,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T04-10-010,HOTS-050-T04,10,TWK,TWK-NAS,SINGLE_CHOICE,D,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-TANTANGAN-T04-11-008,HOTS-050-T04,11,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,"Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",,,5,,,115,OK
+CPNS-HOTS-TWK-PEMDA-T04-12-016,HOTS-050-T04,12,TWK,TWK-PEMDA,SINGLE_CHOICE,D,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T04-13-013,HOTS-050-T04,13,TWK,TWK-UUD,SINGLE_CHOICE,C,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-TANTANGAN-T04-14-009,HOTS-050-T04,14,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,"Memverifikasi fakta, menyampaikan klarifikasi resmi berbasis data, dan menyediakan kanal tanya jawab warga",,,5,,,106,OK
+CPNS-HOTS-TWK-PEMDA-T04-15-017,HOTS-050-T04,15,TWK,TWK-PEMDA,SINGLE_CHOICE,D,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T04-16-014,HOTS-050-T04,16,TWK,TWK-UUD,SINGLE_CHOICE,B,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PEMDA-T04-17-018,HOTS-050-T04,17,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-UUD-T04-18-015,HOTS-050-T04,18,TWK,TWK-UUD,SINGLE_CHOICE,C,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-PAN-T04-19-013,HOTS-050-T04,19,TWK,TWK-PAN,SINGLE_CHOICE,B,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-NAS-T04-20-011,HOTS-050-T04,20,TWK,TWK-NAS,SINGLE_CHOICE,A,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TIU-DATA-T04-21-004,HOTS-050-T04,21,TIU,TIU-DATA,SINGLE_CHOICE,A,800,,,5,,,256,OK
+CPNS-HOTS-TIU-FIGURAL-T04-22-009,HOTS-050-T04,22,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,12,,,5,,,153,OK
+CPNS-HOTS-TIU-SILOGISME-T04-23-006,HOTS-050-T04,23,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Sebagian peserta pelatihan memahami analisis data bila mereka analis.,,,5,,,201,OK
+CPNS-HOTS-TIU-FIGURAL-T04-24-010,HOTS-050-T04,24,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kanan atas,,,5,,,171,OK
+CPNS-HOTS-TIU-DERET-T04-25-010,HOTS-050-T04,25,TIU,TIU-DERET,SINGLE_CHOICE,C,69,,,5,,,69,OK
+CPNS-HOTS-TIU-DERET-T04-26-011,HOTS-050-T04,26,TIU,TIU-DERET,SINGLE_CHOICE,A,85,,,5,,,92,OK
+CPNS-HOTS-TIU-MAKNA-T04-27-009,HOTS-050-T04,27,TIU,TIU-MAKNA,SINGLE_CHOICE,B,Menggeneralisasi hasil satu konteks tanpa memeriksa perbedaan kondisi,,,5,,,88,OK
+CPNS-HOTS-TIU-BACAAN-T04-28-013,HOTS-050-T04,28,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Sebagian warga kehilangan akses karena tidak mampu memakai kanal daring,,,5,,,81,OK
+CPNS-HOTS-TIU-FIGURAL-T04-29-011,HOTS-050-T04,29,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-FIGURAL-T04-30-012,HOTS-050-T04,30,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,16,,,5,,,153,OK
+CPNS-HOTS-TIU-BACAAN-T04-31-014,HOTS-050-T04,31,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Ada sumber daya untuk menyediakan pendampingan dan loket terbatas,,,5,,,89,OK
+CPNS-HOTS-TIU-DERET-T04-32-012,HOTS-050-T04,32,TIU,TIU-DERET,SINGLE_CHOICE,C,64,,,5,,,44,OK
+CPNS-HOTS-TIU-SILOGISME-T04-33-007,HOTS-050-T04,33,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Sebagian pegawai baru menguasai prosedur layanan.,,,5,,,180,OK
+CPNS-HOTS-TIU-FIGURAL-T04-34-013,HOTS-050-T04,34,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kiri atas,,,5,,,170,OK
+CPNS-HOTS-TIU-ANALOGI-T04-35-009,HOTS-050-T04,35,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Memotong,,,5,,,90,OK
+CPNS-HOTS-TIU-DERET-T04-36-013,HOTS-050-T04,36,TIU,TIU-DERET,SINGLE_CHOICE,B,100,,,5,,,62,OK
+CPNS-HOTS-TIU-BACAAN-T04-37-015,HOTS-050-T04,37,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Biaya penyediaan kanal ganda jauh melebihi manfaat yang diterima warga,,,5,,,112,OK
+CPNS-HOTS-TIU-SILOGISME-T04-38-008,HOTS-050-T04,38,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,Tidak ada peserta pegawai baru yang mengabaikan prosedur layanan.,,,5,,,197,OK
+CPNS-HOTS-TIU-DATA-T04-39-005,HOTS-050-T04,39,TIU,TIU-DATA,SINGLE_CHOICE,E,4,,,5,,,254,OK
+CPNS-HOTS-TIU-DERET-T04-40-014,HOTS-050-T04,40,TIU,TIU-DERET,SINGLE_CHOICE,C,27,,,5,,,52,OK
+CPNS-HOTS-TKP-ETOS-T04-41-003,HOTS-050-T04,41,TKP,TKP-ETOS,TKP,C,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,1|2|5|3|4,Skor 1|Skor 2|Skor 5|Skor 3|Skor 4,118,OK
+CPNS-HOTS-TKP-KERJASAMA-T04-42-007,HOTS-050-T04,42,TKP,TKP-KERJASAMA,TKP,D,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,2|1|4|5|3,Skor 2|Skor 1|Skor 4|Skor 5|Skor 3,118,OK
+CPNS-HOTS-TKP-ETOS-T04-43-004,HOTS-050-T04,43,TKP,TKP-ETOS,TKP,E,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,4|3|1|2|5,Skor 4|Skor 3|Skor 1|Skor 2|Skor 5,124,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T04-44-005,HOTS-050-T04,44,TKP,TKP-KEPUTUSAN,TKP,A,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,102,OK
+CPNS-HOTS-TKP-ETOS-T04-45-005,HOTS-050-T04,45,TKP,TKP-ETOS,TKP,E,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,3|2|4|1|5,Skor 3|Skor 2|Skor 4|Skor 1|Skor 5,124,OK
+CPNS-HOTS-TKP-ETOS-T04-46-006,HOTS-050-T04,46,TKP,TKP-ETOS,TKP,B,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,4|5|1|2|3,Skor 4|Skor 5|Skor 1|Skor 2|Skor 3,139,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T04-47-006,HOTS-050-T04,47,TKP,TKP-KEPUTUSAN,TKP,A,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,5|3|2|4|1,Skor 5|Skor 3|Skor 2|Skor 4|Skor 1,136,OK
+CPNS-HOTS-TKP-INTEGRITAS-T04-48-011,HOTS-050-T04,48,TKP,TKP-INTEGRITAS,TKP,B,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,2|5|1|4|3,Skor 2|Skor 5|Skor 1|Skor 4|Skor 3,230,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T04-49-007,HOTS-050-T04,49,TKP,TKP-KEPUTUSAN,TKP,C,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,3|4|5|2|1,Skor 3|Skor 4|Skor 5|Skor 2|Skor 1,111,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T04-50-004,HOTS-050-T04,50,TKP,TKP-TEKNOLOGI,TKP,D,"Melaporkan kelemahan akses kepada pengelola sistem, membatasi penggunaan data tersebut, dan tidak menyebarkannya",5,5,5,3|1|2|5|4,Skor 3|Skor 1|Skor 2|Skor 5|Skor 4,108,OK
+CPNS-HOTS-TWK-UUD-T05-01-016,HOTS-050-T05,1,TWK,TWK-UUD,SINGLE_CHOICE,A,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-UUD-T05-02-017,HOTS-050-T05,2,TWK,TWK-UUD,SINGLE_CHOICE,C,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PKN-T05-03-009,HOTS-050-T05,3,TWK,TWK-PKN,SINGLE_CHOICE,B,Melaporkan melalui kanal pengaduan resmi dengan bukti yang dimiliki,,,5,,,119,OK
+CPNS-HOTS-TWK-UUD-T05-04-018,HOTS-050-T05,4,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T05-05-014,HOTS-050-T05,5,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-TANTANGAN-T05-06-010,HOTS-050-T05,6,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,Bermanfaat bila disertai dialog dan aturan yang menyetarakan semua kelompok,,,5,,,115,OK
+CPNS-HOTS-TWK-PKN-T05-07-010,HOTS-050-T05,7,TWK,TWK-PKN,SINGLE_CHOICE,B,Memberikan izin dengan pengaturan waktu dan jalur agar hak menyampaikan pendapat dan akses layanan tetap terpenuhi,,,5,,,120,OK
+CPNS-HOTS-TWK-NAS-T05-08-012,HOTS-050-T05,8,TWK,TWK-NAS,SINGLE_CHOICE,E,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-UUD-T05-09-019,HOTS-050-T05,9,TWK,TWK-UUD,SINGLE_CHOICE,A,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-TANTANGAN-T05-10-011,HOTS-050-T05,10,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,"Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",,,5,,,143,OK
+CPNS-HOTS-TWK-TANTANGAN-T05-11-012,HOTS-050-T05,11,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Melibatkan tokoh setempat, menjelaskan bukti ilmiah, dan membuka ruang tanya jawab tanpa stigma",,,5,,,130,OK
+CPNS-HOTS-TWK-PKN-T05-12-011,HOTS-050-T05,12,TWK,TWK-PKN,SINGLE_CHOICE,C,Studi kasus disajikan tanpa data dan tanpa ruang menilai alternatif solusi,,,5,,,127,OK
+CPNS-HOTS-TWK-PAN-T05-13-015,HOTS-050-T05,13,TWK,TWK-PAN,SINGLE_CHOICE,D,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-PAN-T05-14-016,HOTS-050-T05,14,TWK,TWK-PAN,SINGLE_CHOICE,A,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-PAN-T05-15-017,HOTS-050-T05,15,TWK,TWK-PAN,SINGLE_CHOICE,D,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T05-16-020,HOTS-050-T05,16,TWK,TWK-UUD,SINGLE_CHOICE,E,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-PEMDA-T05-17-019,HOTS-050-T05,17,TWK,TWK-PEMDA,SINGLE_CHOICE,B,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T05-18-018,HOTS-050-T05,18,TWK,TWK-PAN,SINGLE_CHOICE,D,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PAN-T05-19-019,HOTS-050-T05,19,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-NAS-T05-20-013,HOTS-050-T05,20,TWK,TWK-NAS,SINGLE_CHOICE,A,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-21-003,HOTS-050-T05,21,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,620,,,5,,,129,OK
+CPNS-HOTS-TIU-FIGURAL-T05-22-014,HOTS-050-T05,22,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-ANALOGI-T05-23-010,HOTS-050-T05,23,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Pesawat,,,5,,,93,OK
+CPNS-HOTS-TIU-SILOGISME-T05-24-009,HOTS-050-T05,24,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian pegawai baru bukan petugas yang menyelesaikan induksi.,,,5,,,189,OK
+CPNS-HOTS-TIU-FIGURAL-T05-25-015,HOTS-050-T05,25,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,12,,,5,,,153,OK
+CPNS-HOTS-TIU-MAKNA-T05-26-010,HOTS-050-T05,26,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Mengaitkan sebab yang salah pada akibat yang diamati,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-27-004,HOTS-050-T05,27,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,667,,,5,,,129,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-28-005,HOTS-050-T05,28,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,732,,,5,,,129,OK
+CPNS-HOTS-TIU-FIGURAL-T05-29-016,HOTS-050-T05,29,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kiri bawah,,,5,,,171,OK
+CPNS-HOTS-TIU-MAKNA-T05-30-011,HOTS-050-T05,30,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Pegawai mengetahui ketentuan keterlambatan yang berlaku,,,5,,,87,OK
+CPNS-HOTS-TIU-ANALOGI-T05-31-011,HOTS-050-T05,31,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Sawah,,,5,,,93,OK
+CPNS-HOTS-TIU-FIGURAL-T05-32-017,HOTS-050-T05,32,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-BACAAN-T05-33-016,HOTS-050-T05,33,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Bertambahnya jumlah warga yang benar-benar terlayani,,,5,,,54,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-34-006,HOTS-050-T05,34,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,801,,,5,,,129,OK
+CPNS-HOTS-TIU-SILOGISME-T05-35-010,HOTS-050-T05,35,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Rina menggunakan prosedur layanan.,,,5,,,160,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-36-007,HOTS-050-T05,36,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,738,,,5,,,131,OK
+CPNS-HOTS-TIU-ARITMATIKA-T05-37-008,HOTS-050-T05,37,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,786,,,5,,,131,OK
+CPNS-HOTS-TIU-MAKNA-T05-38-012,HOTS-050-T05,38,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Syarat yang membatasi keberhasilan kebijakan,,,5,,,93,OK
+CPNS-HOTS-TIU-ANALOGI-T05-39-012,HOTS-050-T05,39,TIU,TIU-ANALOGI,SINGLE_CHOICE,A,Akun,,,5,,,82,OK
+CPNS-HOTS-TIU-FIGURAL-T05-40-018,HOTS-050-T05,40,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,16,,,5,,,153,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T05-41-008,HOTS-050-T05,41,TKP,TKP-KEPUTUSAN,TKP,E,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,4|3|2|1|5,Skor 4|Skor 3|Skor 2|Skor 1|Skor 5,113,OK
+CPNS-HOTS-TKP-KERJASAMA-T05-42-008,HOTS-050-T05,42,TKP,TKP-KERJASAMA,TKP,C,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,1|3|5|2|4,Skor 1|Skor 3|Skor 5|Skor 2|Skor 4,121,OK
+CPNS-HOTS-TKP-PELAYANAN-T05-43-006,HOTS-050-T05,43,TKP,TKP-PELAYANAN,TKP,A,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,5|3|2|1|4,Skor 5|Skor 3|Skor 2|Skor 1|Skor 4,148,OK
+CPNS-HOTS-TKP-PELAYANAN-T05-44-007,HOTS-050-T05,44,TKP,TKP-PELAYANAN,TKP,B,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,3|5|4|2|1,Skor 3|Skor 5|Skor 4|Skor 2|Skor 1,165,OK
+CPNS-HOTS-TKP-INTEGRITAS-T05-45-012,HOTS-050-T05,45,TKP,TKP-INTEGRITAS,TKP,D,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,4|1|2|5|3,Skor 4|Skor 1|Skor 2|Skor 5|Skor 3,151,OK
+CPNS-HOTS-TKP-PELAYANAN-T05-46-008,HOTS-050-T05,46,TKP,TKP-PELAYANAN,TKP,B,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,4|5|3|2|1,Skor 4|Skor 5|Skor 3|Skor 2|Skor 1,157,OK
+CPNS-HOTS-TKP-PELAYANAN-T05-47-009,HOTS-050-T05,47,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,4|2|3|5|1,Skor 4|Skor 2|Skor 3|Skor 5|Skor 1,173,OK
+CPNS-HOTS-TKP-PELAYANAN-T05-48-010,HOTS-050-T05,48,TKP,TKP-PELAYANAN,TKP,C,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,4|1|5|2|3,Skor 4|Skor 1|Skor 5|Skor 2|Skor 3,153,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T05-49-009,HOTS-050-T05,49,TKP,TKP-KEPUTUSAN,TKP,A,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,5|2|3|4|1,Skor 5|Skor 2|Skor 3|Skor 4|Skor 1,150,OK
+CPNS-HOTS-TKP-INTEGRITAS-T05-50-013,HOTS-050-T05,50,TKP,TKP-INTEGRITAS,TKP,E,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,4|1|2|3|5,Skor 4|Skor 1|Skor 2|Skor 3|Skor 5,157,OK
+CPNS-HOTS-TWK-PAN-T06-01-020,HOTS-050-T06,1,TWK,TWK-PAN,SINGLE_CHOICE,A,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-PAN-T06-02-021,HOTS-050-T06,2,TWK,TWK-PAN,SINGLE_CHOICE,C,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-NAS-T06-03-014,HOTS-050-T06,3,TWK,TWK-NAS,SINGLE_CHOICE,A,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-PAN-T06-04-022,HOTS-050-T06,4,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-PEMDA-T06-05-020,HOTS-050-T06,5,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-PAN-T06-06-023,HOTS-050-T06,6,TWK,TWK-PAN,SINGLE_CHOICE,D,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-NAS-T06-07-015,HOTS-050-T06,7,TWK,TWK-NAS,SINGLE_CHOICE,B,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-PEMDA-T06-08-021,HOTS-050-T06,8,TWK,TWK-PEMDA,SINGLE_CHOICE,D,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-UUD-T06-09-021,HOTS-050-T06,9,TWK,TWK-UUD,SINGLE_CHOICE,C,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-TANTANGAN-T06-10-013,HOTS-050-T06,10,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,Menegakkan aturan secara proporsional sambil membuka dialog dan edukasi tentang makna simbol negara,,,5,,,106,OK
+CPNS-HOTS-TWK-UUD-T06-11-022,HOTS-050-T06,11,TWK,TWK-UUD,SINGLE_CHOICE,B,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T06-12-023,HOTS-050-T06,12,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-UUD-T06-13-024,HOTS-050-T06,13,TWK,TWK-UUD,SINGLE_CHOICE,B,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-UUD-T06-14-025,HOTS-050-T06,14,TWK,TWK-UUD,SINGLE_CHOICE,E,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T06-15-024,HOTS-050-T06,15,TWK,TWK-PAN,SINGLE_CHOICE,E,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-PEMDA-T06-16-022,HOTS-050-T06,16,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-PAN-T06-17-025,HOTS-050-T06,17,TWK,TWK-PAN,SINGLE_CHOICE,A,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-BTK-T06-18-007,HOTS-050-T06,18,TWK,TWK-BTK,SINGLE_CHOICE,C,Diskriminatif karena kriteria yang tidak relevan harus dihapus dan seleksi didasarkan kebutuhan objektif,,,5,,,136,OK
+CPNS-HOTS-TWK-BTK-T06-19-008,HOTS-050-T06,19,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua,,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T06-20-026,HOTS-050-T06,20,TWK,TWK-UUD,SINGLE_CHOICE,E,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TIU-BACAAN-T06-21-017,HOTS-050-T06,21,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Mendukung dengan syarat inklusivitas akses dijaga,,,5,,,90,OK
+CPNS-HOTS-TIU-SILOGISME-T06-22-011,HOTS-050-T06,22,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,prosedur layanan pada berkas tersebut lengkap.,,,5,,,249,OK
+CPNS-HOTS-TIU-ARITMATIKA-T06-23-009,HOTS-050-T06,23,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,880,,,5,,,131,OK
+CPNS-HOTS-TIU-BACAAN-T06-24-018,HOTS-050-T06,24,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Digitalisasi harus dihentikan sampai seluruh warga melek teknologi,,,5,,,75,OK
+CPNS-HOTS-TIU-FIGURAL-T06-25-019,HOTS-050-T06,25,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan bawah,,,5,,,172,OK
+CPNS-HOTS-TIU-BACAAN-T06-26-019,HOTS-050-T06,26,TIU,TIU-BACAAN,SINGLE_CHOICE,D,"Efisiensi digital harus dinilai dari perluasan akses, bukan dari pengurangan kanal layanan",,,5,,,90,OK
+CPNS-HOTS-TIU-MAKNA-T06-27-013,HOTS-050-T06,27,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Sebab dan akibat,,,5,,,47,OK
+CPNS-HOTS-TIU-MAKNA-T06-28-014,HOTS-050-T06,28,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Pertentangan dengan harapan umum,,,5,,,56,OK
+CPNS-HOTS-TIU-MAKNA-T06-29-015,HOTS-050-T06,29,TIU,TIU-MAKNA,SINGLE_CHOICE,D,Besarnya anggaran bukan penentu utama keberhasilan program,,,5,,,69,OK
+CPNS-HOTS-TIU-FIGURAL-T06-30-020,HOTS-050-T06,30,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-BACAAN-T06-31-020,HOTS-050-T06,31,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Membuka layanan daring sekaligus menyediakan petugas pendamping di kecamatan terpencil,,,5,,,90,OK
+CPNS-HOTS-TIU-MAKNA-T06-32-016,HOTS-050-T06,32,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Ada laporan terverifikasi yang tidak disetujui,,,5,,,103,OK
+CPNS-HOTS-TIU-FIGURAL-T06-33-021,HOTS-050-T06,33,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,12,,,5,,,153,OK
+CPNS-HOTS-TIU-ANALOGI-T06-34-013,HOTS-050-T06,34,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Gagal panen,,,5,,,100,OK
+CPNS-HOTS-TIU-ARITMATIKA-T06-35-010,HOTS-050-T06,35,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,956,,,5,,,131,OK
+CPNS-HOTS-TIU-SILOGISME-T06-36-012,HOTS-050-T06,36,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,Sebagian pegawai baru memahami prosedur layanan bila mereka petugas.,,,5,,,201,OK
+CPNS-HOTS-TIU-DERET-T06-37-015,HOTS-050-T06,37,TIU,TIU-DERET,SINGLE_CHOICE,E,70,,,5,,,69,OK
+CPNS-HOTS-TIU-SILOGISME-T06-38-013,HOTS-050-T06,38,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Sebagian tim proyek menguasai standar pengendalian.,,,5,,,182,OK
+CPNS-HOTS-TIU-DERET-T06-39-016,HOTS-050-T06,39,TIU,TIU-DERET,SINGLE_CHOICE,B,101,,,5,,,93,OK
+CPNS-HOTS-TIU-BACAAN-T06-40-021,HOTS-050-T06,40,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Bus cepat perlu disertai keterhubungan layanan dan pengendalian parkir agar mengurangi kemacetan,,,5,,,103,OK
+CPNS-HOTS-TKP-PELAYANAN-T06-41-011,HOTS-050-T06,41,TKP,TKP-PELAYANAN,TKP,A,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,148,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T06-42-005,HOTS-050-T06,42,TKP,TKP-TEKNOLOGI,TKP,B,"Menyampaikan data sementara dengan label jelas, menyebutkan batas validitasnya, dan mengirim versi final setelah tervalidasi",5,5,5,1|5|2|3|4,Skor 1|Skor 5|Skor 2|Skor 3|Skor 4,119,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T06-43-010,HOTS-050-T06,43,TKP,TKP-KEPUTUSAN,TKP,C,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,3|1|5|4|2,Skor 3|Skor 1|Skor 5|Skor 4|Skor 2,102,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T06-44-011,HOTS-050-T06,44,TKP,TKP-KEPUTUSAN,TKP,C,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,4|3|5|2|1,Skor 4|Skor 3|Skor 5|Skor 2|Skor 1,136,OK
+CPNS-HOTS-TKP-PELAYANAN-T06-45-012,HOTS-050-T06,45,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,4|1|3|2|5,Skor 4|Skor 1|Skor 3|Skor 2|Skor 5,165,OK
+CPNS-HOTS-TKP-INTEGRITAS-T06-46-014,HOTS-050-T06,46,TKP,TKP-INTEGRITAS,TKP,B,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,2|5|3|1|4,Skor 2|Skor 5|Skor 3|Skor 1|Skor 4,170,OK
+CPNS-HOTS-TKP-KERJASAMA-T06-47-009,HOTS-050-T06,47,TKP,TKP-KERJASAMA,TKP,D,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,4|2|3|5|1,Skor 4|Skor 2|Skor 3|Skor 5|Skor 1,126,OK
+CPNS-HOTS-TKP-ETOS-T06-48-007,HOTS-050-T06,48,TKP,TKP-ETOS,TKP,D,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,3|1|4|5|2,Skor 3|Skor 1|Skor 4|Skor 5|Skor 2,109,OK
+CPNS-HOTS-TKP-INTEGRITAS-T06-49-015,HOTS-050-T06,49,TKP,TKP-INTEGRITAS,TKP,E,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,2|3|4|1|5,Skor 2|Skor 3|Skor 4|Skor 1|Skor 5,140,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T06-50-006,HOTS-050-T06,50,TKP,TKP-TEKNOLOGI,TKP,A,"Menginformasikan gangguan, memulihkan data dari cadangan, mencatat permohonan yang hilang, dan memberi kepastian waktu penyelesaian",5,5,5,5|4|2|3|1,Skor 5|Skor 4|Skor 2|Skor 3|Skor 1,113,OK
+CPNS-HOTS-TWK-PAN-T07-01-026,HOTS-050-T07,1,TWK,TWK-PAN,SINGLE_CHOICE,A,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-UUD-T07-02-027,HOTS-050-T07,2,TWK,TWK-UUD,SINGLE_CHOICE,E,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-UUD-T07-03-028,HOTS-050-T07,3,TWK,TWK-UUD,SINGLE_CHOICE,E,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T07-04-016,HOTS-050-T07,4,TWK,TWK-NAS,SINGLE_CHOICE,B,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-UUD-T07-05-029,HOTS-050-T07,5,TWK,TWK-UUD,SINGLE_CHOICE,A,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-TANTANGAN-T07-06-014,HOTS-050-T07,6,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Menarik daftar tersebut, mengumumkan data secara agregat, dan melindungi identitas penerima",,,5,,,116,OK
+CPNS-HOTS-TWK-BTK-T07-07-009,HOTS-050-T07,7,TWK,TWK-BTK,SINGLE_CHOICE,E,"Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",,,5,,,153,OK
+CPNS-HOTS-TWK-PAN-T07-08-027,HOTS-050-T07,8,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-PAN-T07-09-028,HOTS-050-T07,9,TWK,TWK-PAN,SINGLE_CHOICE,A,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-UUD-T07-10-030,HOTS-050-T07,10,TWK,TWK-UUD,SINGLE_CHOICE,B,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T07-11-031,HOTS-050-T07,11,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-NAS-T07-12-017,HOTS-050-T07,12,TWK,TWK-NAS,SINGLE_CHOICE,D,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-TANTANGAN-T07-13-015,HOTS-050-T07,13,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,Mengembangkan sumber pasokan alternatif dan meningkatkan kapasitas produksi dalam negeri secara bertahap,,,5,,,125,OK
+CPNS-HOTS-TWK-UUD-T07-14-032,HOTS-050-T07,14,TWK,TWK-UUD,SINGLE_CHOICE,D,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-BTK-T07-15-010,HOTS-050-T07,15,TWK,TWK-BTK,SINGLE_CHOICE,D,"Teguran tidak tepat bila hanya karena bahasa daerah; yang perlu dibenahi adalah cara berkomunikasi, bukan identitas bahasanya",,,5,,,139,OK
+CPNS-HOTS-TWK-PEMDA-T07-16-023,HOTS-050-T07,16,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T07-17-029,HOTS-050-T07,17,TWK,TWK-PAN,SINGLE_CHOICE,B,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T07-18-033,HOTS-050-T07,18,TWK,TWK-UUD,SINGLE_CHOICE,B,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PKN-T07-19-012,HOTS-050-T07,19,TWK,TWK-PKN,SINGLE_CHOICE,E,Menjelaskan bahwa kebersihan lingkungan adalah tanggung jawab bersama dan mengajak berpartisipasi sesuai kemampuan,,,5,,,142,OK
+CPNS-HOTS-TWK-NAS-T07-20-018,HOTS-050-T07,20,TWK,TWK-NAS,SINGLE_CHOICE,C,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TIU-SILOGISME-T07-21-014,HOTS-050-T07,21,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Tidak ada peserta tim proyek yang mengabaikan standar pengendalian.,,,5,,,199,OK
+CPNS-HOTS-TIU-BACAAN-T07-22-022,HOTS-050-T07,22,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Halte jauh dari permukiman dan tidak ada layanan pengumpan,,,5,,,83,OK
+CPNS-HOTS-TIU-SILOGISME-T07-23-015,HOTS-050-T07,23,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Sebagian tim proyek bukan auditor yang tersertifikasi.,,,5,,,180,OK
+CPNS-HOTS-TIU-ANALOGI-T07-24-014,HOTS-050-T07,24,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Lagu,,,5,,,87,OK
+CPNS-HOTS-TIU-BACAAN-T07-25-023,HOTS-050-T07,25,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Menurunkan biaya menggunakan mobil sehingga orang enggan beralih ke bus,,,5,,,109,OK
+CPNS-HOTS-TIU-DATA-T07-26-006,HOTS-050-T07,26,TIU,TIU-DATA,SINGLE_CHOICE,C,9,,,5,,,228,OK
+CPNS-HOTS-TIU-FIGURAL-T07-27-022,HOTS-050-T07,27,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kanan atas,,,5,,,171,OK
+CPNS-HOTS-TIU-DATA-T07-28-007,HOTS-050-T07,28,TIU,TIU-DATA,SINGLE_CHOICE,C,5,,,5,,,225,OK
+CPNS-HOTS-TIU-PROPORSI-T07-29-006,HOTS-050-T07,29,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp75000,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T07-30-011,HOTS-050-T07,30,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,863,,,5,,,131,OK
+CPNS-HOTS-TIU-DERET-T07-31-017,HOTS-050-T07,31,TIU,TIU-DERET,SINGLE_CHOICE,E,405,,,5,,,47,OK
+CPNS-HOTS-TIU-SILOGISME-T07-32-016,HOTS-050-T07,32,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Rina menggunakan standar pengendalian.,,,5,,,164,OK
+CPNS-HOTS-TIU-BACAAN-T07-33-024,HOTS-050-T07,33,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Warga bersedia beralih moda bila layanan pengumpan dan jadwalnya dapat diandalkan,,,5,,,83,OK
+CPNS-HOTS-TIU-SILOGISME-T07-34-017,HOTS-050-T07,34,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,standar pengendalian pada berkas tersebut lengkap.,,,5,,,253,OK
+CPNS-HOTS-TIU-PROPORSI-T07-35-007,HOTS-050-T07,35,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp104000,,,5,,,95,OK
+CPNS-HOTS-TIU-MAKNA-T07-36-017,HOTS-050-T07,36,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Sebagian besar penumpang tetap memakai angkutan umum meski layanan belum membaik,,,5,,,78,OK
+CPNS-HOTS-TIU-BACAAN-T07-37-025,HOTS-050-T07,37,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Kota yang menambah pengumpan dan membatasi parkir tetap mengalami kenaikan kendaraan pribadi karena pertumbuhan penduduk,,,5,,,85,OK
+CPNS-HOTS-TIU-FIGURAL-T07-38-023,HOTS-050-T07,38,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-BACAAN-T07-39-026,HOTS-050-T07,39,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Efektivitas bus cepat bergantung pada integrasi layanan dan kebijakan pendukung,,,5,,,95,OK
+CPNS-HOTS-TIU-BACAAN-T07-40-027,HOTS-050-T07,40,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Dapat dipercaya karena konsisten,,,5,,,82,OK
+CPNS-HOTS-TKP-PELAYANAN-T07-41-013,HOTS-050-T07,41,TKP,TKP-PELAYANAN,TKP,E,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,1|4|3|2|5,Skor 1|Skor 4|Skor 3|Skor 2|Skor 5,157,OK
+CPNS-HOTS-TKP-KERJASAMA-T07-42-010,HOTS-050-T07,42,TKP,TKP-KERJASAMA,TKP,B,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,4|5|1|2|3,Skor 4|Skor 5|Skor 1|Skor 2|Skor 3,140,OK
+CPNS-HOTS-TKP-KERJASAMA-T07-43-011,HOTS-050-T07,43,TKP,TKP-KERJASAMA,TKP,D,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,2|4|3|5|1,Skor 2|Skor 4|Skor 3|Skor 5|Skor 1,119,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T07-44-012,HOTS-050-T07,44,TKP,TKP-KEPUTUSAN,TKP,E,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,1|4|2|3|5,Skor 1|Skor 4|Skor 2|Skor 3|Skor 5,111,OK
+CPNS-HOTS-TKP-ETOS-T07-45-008,HOTS-050-T07,45,TKP,TKP-ETOS,TKP,A,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,5|2|4|1|3,Skor 5|Skor 2|Skor 4|Skor 1|Skor 3,118,OK
+CPNS-HOTS-TKP-KERJASAMA-T07-46-012,HOTS-050-T07,46,TKP,TKP-KERJASAMA,TKP,C,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,4|2|5|3|1,Skor 4|Skor 2|Skor 5|Skor 3|Skor 1,118,OK
+CPNS-HOTS-TKP-PELAYANAN-T07-47-014,HOTS-050-T07,47,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,1|4|2|5|3,Skor 1|Skor 4|Skor 2|Skor 5|Skor 3,173,OK
+CPNS-HOTS-TKP-PELAYANAN-T07-48-015,HOTS-050-T07,48,TKP,TKP-PELAYANAN,TKP,B,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,1|5|3|2|4,Skor 1|Skor 5|Skor 3|Skor 2|Skor 4,153,OK
+CPNS-HOTS-TKP-KERJASAMA-T07-49-013,HOTS-050-T07,49,TKP,TKP-KERJASAMA,TKP,A,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,5|3|4|1|2,Skor 5|Skor 3|Skor 4|Skor 1|Skor 2,121,OK
+CPNS-HOTS-TKP-KERJASAMA-T07-50-014,HOTS-050-T07,50,TKP,TKP-KERJASAMA,TKP,C,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,3|4|5|2|1,Skor 3|Skor 4|Skor 5|Skor 2|Skor 1,126,OK
+CPNS-HOTS-TWK-PKN-T08-01-013,HOTS-050-T08,1,TWK,TWK-PKN,SINGLE_CHOICE,D,Memverifikasi data ke sumber resmi dan menolak menyebarkan informasi yang belum terkonfirmasi,,,5,,,110,OK
+CPNS-HOTS-TWK-PKN-T08-02-014,HOTS-050-T08,2,TWK,TWK-PKN,SINGLE_CHOICE,E,Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu,,,5,,,133,OK
+CPNS-HOTS-TWK-PEMDA-T08-03-024,HOTS-050-T08,3,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-BTK-T08-04-011,HOTS-050-T08,4,TWK,TWK-BTK,SINGLE_CHOICE,B,Memisahkan kritik kebijakan yang sah dari ujaran kebencian dan menindak yang melanggar hukum,,,5,,,133,OK
+CPNS-HOTS-TWK-PEMDA-T08-05-025,HOTS-050-T08,5,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T08-06-034,HOTS-050-T08,6,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T08-07-030,HOTS-050-T08,7,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-PAN-T08-08-031,HOTS-050-T08,8,TWK,TWK-PAN,SINGLE_CHOICE,E,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-UUD-T08-09-035,HOTS-050-T08,9,TWK,TWK-UUD,SINGLE_CHOICE,B,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-TANTANGAN-T08-10-016,HOTS-050-T08,10,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",,,5,,,115,OK
+CPNS-HOTS-TWK-UUD-T08-11-036,HOTS-050-T08,11,TWK,TWK-UUD,SINGLE_CHOICE,B,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T08-12-019,HOTS-050-T08,12,TWK,TWK-NAS,SINGLE_CHOICE,E,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-BTK-T08-13-012,HOTS-050-T08,13,TWK,TWK-BTK,SINGLE_CHOICE,A,Mengakomodasi usulan dengan jadwal dan anggaran yang adil bagi semua kelompok,,,5,,,127,OK
+CPNS-HOTS-TWK-BTK-T08-14-013,HOTS-050-T08,14,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara,,,5,,,128,OK
+CPNS-HOTS-TWK-NAS-T08-15-020,HOTS-050-T08,15,TWK,TWK-NAS,SINGLE_CHOICE,E,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-BTK-T08-16-014,HOTS-050-T08,16,TWK,TWK-BTK,SINGLE_CHOICE,B,Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain,,,5,,,119,OK
+CPNS-HOTS-TWK-BTK-T08-17-015,HOTS-050-T08,17,TWK,TWK-BTK,SINGLE_CHOICE,D,Diskriminatif karena kriteria yang tidak relevan harus dihapus dan seleksi didasarkan kebutuhan objektif,,,5,,,136,OK
+CPNS-HOTS-TWK-BTK-T08-18-016,HOTS-050-T08,18,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua,,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T08-19-037,HOTS-050-T08,19,TWK,TWK-UUD,SINGLE_CHOICE,B,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-PAN-T08-20-032,HOTS-050-T08,20,TWK,TWK-PAN,SINGLE_CHOICE,C,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TIU-BACAAN-T08-21-028,HOTS-050-T08,21,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Penambahan bus cepat selalu menurunkan volume kendaraan pribadi,,,5,,,96,OK
+CPNS-HOTS-TIU-DERET-T08-22-018,HOTS-050-T08,22,TIU,TIU-DERET,SINGLE_CHOICE,B,125,,,5,,,62,OK
+CPNS-HOTS-TIU-ARITMATIKA-T08-23-012,HOTS-050-T08,23,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,C,913,,,5,,,131,OK
+CPNS-HOTS-TIU-SILOGISME-T08-24-018,HOTS-050-T08,24,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Sebagian tim proyek memahami standar pengendalian bila mereka auditor.,,,5,,,203,OK
+CPNS-HOTS-TIU-BACAAN-T08-25-029,HOTS-050-T08,25,TIU,TIU-BACAAN,SINGLE_CHOICE,D,"Mendukung sebagai bagian solusi, tetapi tidak sebagai kebijakan tunggal",,,5,,,115,OK
+CPNS-HOTS-TIU-BACAAN-T08-26-030,HOTS-050-T08,26,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Menambah bus pengumpan ke permukiman sambil memperketat parkir di pusat kota,,,5,,,76,OK
+CPNS-HOTS-TIU-DERET-T08-27-019,HOTS-050-T08,27,TIU,TIU-DERET,SINGLE_CHOICE,A,32,,,5,,,52,OK
+CPNS-HOTS-TIU-DERET-T08-28-020,HOTS-050-T08,28,TIU,TIU-DERET,SINGLE_CHOICE,D,71,,,5,,,69,OK
+CPNS-HOTS-TIU-DERET-T08-29-021,HOTS-050-T08,29,TIU,TIU-DERET,SINGLE_CHOICE,C,77,,,5,,,92,OK
+CPNS-HOTS-TIU-ANALOGI-T08-30-015,HOTS-050-T08,30,TIU,TIU-ANALOGI,SINGLE_CHOICE,A,Memeriksa,,,5,,,103,OK
+CPNS-HOTS-TIU-DERET-T08-31-022,HOTS-050-T08,31,TIU,TIU-DERET,SINGLE_CHOICE,A,96,,,5,,,45,OK
+CPNS-HOTS-TIU-BACAAN-T08-32-031,HOTS-050-T08,32,TIU,TIU-BACAAN,SINGLE_CHOICE,B,"Penanggulangan disinformasi memerlukan kombinasi literasi, transparansi platform, dan koreksi cepat",,,5,,,85,OK
+CPNS-HOTS-TIU-FIGURAL-T08-33-024,HOTS-050-T08,33,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,16,,,5,,,153,OK
+CPNS-HOTS-TIU-BACAAN-T08-34-032,HOTS-050-T08,34,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Karena desain platform memengaruhi kecepatan jangkauan konten,,,5,,,84,OK
+CPNS-HOTS-TIU-BACAAN-T08-35-033,HOTS-050-T08,35,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Karena penyebaran juga dipengaruhi cara platform mempromosikan konten,,,5,,,74,OK
+CPNS-HOTS-TIU-PROPORSI-T08-36-008,HOTS-050-T08,36,TIU,TIU-PROPORSI,SINGLE_CHOICE,C,Rp135000,,,5,,,97,OK
+CPNS-HOTS-TIU-PROPORSI-T08-37-009,HOTS-050-T08,37,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp56000,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T08-38-013,HOTS-050-T08,38,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,1023,,,5,,,132,OK
+CPNS-HOTS-TIU-SILOGISME-T08-39-019,HOTS-050-T08,39,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian kelompok tani menguasai pengendalian hama.,,,5,,,182,OK
+CPNS-HOTS-TIU-ARITMATIKA-T08-40-014,HOTS-050-T08,40,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,1107,,,5,,,132,OK
+CPNS-HOTS-TKP-ETOS-T08-41-009,HOTS-050-T08,41,TKP,TKP-ETOS,TKP,B,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,2|5|4|1|3,Skor 2|Skor 5|Skor 4|Skor 1|Skor 3,124,OK
+CPNS-HOTS-TKP-ETOS-T08-42-010,HOTS-050-T08,42,TKP,TKP-ETOS,TKP,C,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,1|3|5|2|4,Skor 1|Skor 3|Skor 5|Skor 2|Skor 4,124,OK
+CPNS-HOTS-TKP-PELAYANAN-T08-43-016,HOTS-050-T08,43,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,4|3|2|1|5,Skor 4|Skor 3|Skor 2|Skor 1|Skor 5,148,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T08-44-013,HOTS-050-T08,44,TKP,TKP-KEPUTUSAN,TKP,E,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,4|3|2|1|5,Skor 4|Skor 3|Skor 2|Skor 1|Skor 5,113,OK
+CPNS-HOTS-TKP-KERJASAMA-T08-45-015,HOTS-050-T08,45,TKP,TKP-KERJASAMA,TKP,A,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,5|1|2|3|4,Skor 5|Skor 1|Skor 2|Skor 3|Skor 4,140,OK
+CPNS-HOTS-TKP-PELAYANAN-T08-46-017,HOTS-050-T08,46,TKP,TKP-PELAYANAN,TKP,B,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,1|5|2|3|4,Skor 1|Skor 5|Skor 2|Skor 3|Skor 4,165,OK
+CPNS-HOTS-TKP-ETOS-T08-47-011,HOTS-050-T08,47,TKP,TKP-ETOS,TKP,D,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,2|3|4|5|1,Skor 2|Skor 3|Skor 4|Skor 5|Skor 1,139,OK
+CPNS-HOTS-TKP-ETOS-T08-48-012,HOTS-050-T08,48,TKP,TKP-ETOS,TKP,D,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,4|2|3|5|1,Skor 4|Skor 2|Skor 3|Skor 5|Skor 1,109,OK
+CPNS-HOTS-TKP-KERJASAMA-T08-49-016,HOTS-050-T08,49,TKP,TKP-KERJASAMA,TKP,C,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,2|3|5|1|4,Skor 2|Skor 3|Skor 5|Skor 1|Skor 4,119,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T08-50-007,HOTS-050-T08,50,TKP,TKP-TEKNOLOGI,TKP,A,"Tidak mengklik tautan, memverifikasi melalui kanal resmi, dan melaporkan surel tersebut ke tim keamanan informasi",5,5,5,5|2|3|4|1,Skor 5|Skor 2|Skor 3|Skor 4|Skor 1,133,OK
+CPNS-HOTS-TWK-NAS-T09-01-021,HOTS-050-T09,1,TWK,TWK-NAS,SINGLE_CHOICE,C,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-NAS-T09-02-022,HOTS-050-T09,2,TWK,TWK-NAS,SINGLE_CHOICE,B,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-PAN-T09-03-033,HOTS-050-T09,3,TWK,TWK-PAN,SINGLE_CHOICE,A,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T09-04-023,HOTS-050-T09,4,TWK,TWK-NAS,SINGLE_CHOICE,D,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-UUD-T09-05-038,HOTS-050-T09,5,TWK,TWK-UUD,SINGLE_CHOICE,D,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T09-06-034,HOTS-050-T09,6,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-UUD-T09-07-039,HOTS-050-T09,7,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-PKN-T09-08-015,HOTS-050-T09,8,TWK,TWK-PKN,SINGLE_CHOICE,D,Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban,,,5,,,126,OK
+CPNS-HOTS-TWK-PEMDA-T09-09-026,HOTS-050-T09,9,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-PKN-T09-10-016,HOTS-050-T09,10,TWK,TWK-PKN,SINGLE_CHOICE,E,"Menambahkan materi keamanan data, pengenalan modus penipuan, dan kanal bantuan pelaporan",,,5,,,125,OK
+CPNS-HOTS-TWK-PEMDA-T09-11-027,HOTS-050-T09,11,TWK,TWK-PEMDA,SINGLE_CHOICE,D,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T09-12-035,HOTS-050-T09,12,TWK,TWK-PAN,SINGLE_CHOICE,A,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-UUD-T09-13-040,HOTS-050-T09,13,TWK,TWK-UUD,SINGLE_CHOICE,C,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-PAN-T09-14-036,HOTS-050-T09,14,TWK,TWK-PAN,SINGLE_CHOICE,C,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-BTK-T09-15-017,HOTS-050-T09,15,TWK,TWK-BTK,SINGLE_CHOICE,B,"Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",,,5,,,153,OK
+CPNS-HOTS-TWK-PAN-T09-16-037,HOTS-050-T09,16,TWK,TWK-PAN,SINGLE_CHOICE,D,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T09-17-041,HOTS-050-T09,17,TWK,TWK-UUD,SINGLE_CHOICE,A,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T09-18-028,HOTS-050-T09,18,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-NAS-T09-19-024,HOTS-050-T09,19,TWK,TWK-NAS,SINGLE_CHOICE,B,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-TANTANGAN-T09-20-017,HOTS-050-T09,20,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Memverifikasi fakta, menyampaikan klarifikasi resmi berbasis data, dan menyediakan kanal tanya jawab warga",,,5,,,106,OK
+CPNS-HOTS-TIU-ARITMATIKA-T09-21-015,HOTS-050-T09,21,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,980,,,5,,,131,OK
+CPNS-HOTS-TIU-DERET-T09-22-023,HOTS-050-T09,22,TIU,TIU-DERET,SINGLE_CHOICE,E,150,,,5,,,62,OK
+CPNS-HOTS-TIU-DERET-T09-23-024,HOTS-050-T09,23,TIU,TIU-DERET,SINGLE_CHOICE,E,21,,,5,,,52,OK
+CPNS-HOTS-TIU-DERET-T09-24-025,HOTS-050-T09,24,TIU,TIU-DERET,SINGLE_CHOICE,B,72,,,5,,,69,OK
+CPNS-HOTS-TIU-ANALOGI-T09-25-016,HOTS-050-T09,25,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Data,,,5,,,92,OK
+CPNS-HOTS-TIU-BACAAN-T09-26-034,HOTS-050-T09,26,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Pembaca dapat dilatih menilai bukti secara cukup efektif,,,5,,,103,OK
+CPNS-HOTS-TIU-DERET-T09-27-026,HOTS-050-T09,27,TIU,TIU-DERET,SINGLE_CHOICE,E,68,,,5,,,91,OK
+CPNS-HOTS-TIU-BACAAN-T09-28-035,HOTS-050-T09,28,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Kota yang menerapkan ketiga langkah mencatat penurunan penyebaran informasi keliru,,,5,,,96,OK
+CPNS-HOTS-TIU-DATA-T09-29-008,HOTS-050-T09,29,TIU,TIU-DATA,SINGLE_CHOICE,A,-153,,,5,,,225,OK
+CPNS-HOTS-TIU-FIGURAL-T09-30-025,HOTS-050-T09,30,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kiri atas,,,5,,,170,OK
+CPNS-HOTS-TIU-FIGURAL-T09-31-026,HOTS-050-T09,31,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-BACAAN-T09-32-036,HOTS-050-T09,32,TIU,TIU-BACAAN,SINGLE_CHOICE,A,"Realistis: dapat ditekan, tetapi tidak sepenuhnya hilang",,,5,,,86,OK
+CPNS-HOTS-TIU-FIGURAL-T09-33-027,HOTS-050-T09,33,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,12,,,5,,,153,OK
+CPNS-HOTS-TIU-DERET-T09-34-027,HOTS-050-T09,34,TIU,TIU-DERET,SINGLE_CHOICE,C,567,,,5,,,47,OK
+CPNS-HOTS-TIU-DATA-T09-35-009,HOTS-050-T09,35,TIU,TIU-DATA,SINGLE_CHOICE,B,-640,,,5,,,231,OK
+CPNS-HOTS-TIU-BACAAN-T09-36-037,HOTS-050-T09,36,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Keterbukaan tentang cara konten dipromosikan,,,5,,,72,OK
+CPNS-HOTS-TIU-DATA-T09-37-010,HOTS-050-T09,37,TIU,TIU-DATA,SINGLE_CHOICE,C,0,,,5,,,222,OK
+CPNS-HOTS-TIU-DATA-T09-38-011,HOTS-050-T09,38,TIU,TIU-DATA,SINGLE_CHOICE,B,75.0%,,,5,,,236,OK
+CPNS-HOTS-TIU-DERET-T09-39-028,HOTS-050-T09,39,TIU,TIU-DERET,SINGLE_CHOICE,C,175,,,5,,,62,OK
+CPNS-HOTS-TIU-FIGURAL-T09-40-028,HOTS-050-T09,40,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kiri bawah,,,5,,,171,OK
+CPNS-HOTS-TKP-KERJASAMA-T09-41-017,HOTS-050-T09,41,TKP,TKP-KERJASAMA,TKP,E,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,3|2|1|4|5,Skor 3|Skor 2|Skor 1|Skor 4|Skor 5,118,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-42-016,HOTS-050-T09,42,TKP,TKP-INTEGRITAS,TKP,A,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,5|3|1|2|4,Skor 5|Skor 3|Skor 1|Skor 2|Skor 4,230,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-43-017,HOTS-050-T09,43,TKP,TKP-INTEGRITAS,TKP,B,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,4|5|3|1|2,Skor 4|Skor 5|Skor 3|Skor 1|Skor 2,151,OK
+CPNS-HOTS-TKP-ETOS-T09-44-013,HOTS-050-T09,44,TKP,TKP-ETOS,TKP,A,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,5|4|3|1|2,Skor 5|Skor 4|Skor 3|Skor 1|Skor 2,118,OK
+CPNS-HOTS-TKP-ETOS-T09-45-014,HOTS-050-T09,45,TKP,TKP-ETOS,TKP,D,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,3|2|4|5|1,Skor 3|Skor 2|Skor 4|Skor 5|Skor 1,124,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-46-018,HOTS-050-T09,46,TKP,TKP-INTEGRITAS,TKP,C,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,2|3|5|1|4,Skor 2|Skor 3|Skor 5|Skor 1|Skor 4,157,OK
+CPNS-HOTS-TKP-ETOS-T09-47-015,HOTS-050-T09,47,TKP,TKP-ETOS,TKP,C,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,4|1|5|2|3,Skor 4|Skor 1|Skor 5|Skor 2|Skor 3,124,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-48-019,HOTS-050-T09,48,TKP,TKP-INTEGRITAS,TKP,B,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,1|5|3|2|4,Skor 1|Skor 5|Skor 3|Skor 2|Skor 4,170,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-49-020,HOTS-050-T09,49,TKP,TKP-INTEGRITAS,TKP,E,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,2|1|4|3|5,Skor 2|Skor 1|Skor 4|Skor 3|Skor 5,140,OK
+CPNS-HOTS-TKP-INTEGRITAS-T09-50-021,HOTS-050-T09,50,TKP,TKP-INTEGRITAS,TKP,D,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,3|2|1|5|4,Skor 3|Skor 2|Skor 1|Skor 5|Skor 4,230,OK
+CPNS-HOTS-TWK-PEMDA-T10-01-029,HOTS-050-T10,1,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-BTK-T10-02-018,HOTS-050-T10,2,TWK,TWK-BTK,SINGLE_CHOICE,E,"Teguran tidak tepat bila hanya karena bahasa daerah; yang perlu dibenahi adalah cara berkomunikasi, bukan identitas bahasanya",,,5,,,139,OK
+CPNS-HOTS-TWK-NAS-T10-03-025,HOTS-050-T10,3,TWK,TWK-NAS,SINGLE_CHOICE,B,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-NAS-T10-04-026,HOTS-050-T10,4,TWK,TWK-NAS,SINGLE_CHOICE,C,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-UUD-T10-05-042,HOTS-050-T10,5,TWK,TWK-UUD,SINGLE_CHOICE,E,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T10-06-038,HOTS-050-T10,6,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-UUD-T10-07-043,HOTS-050-T10,7,TWK,TWK-UUD,SINGLE_CHOICE,B,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T10-08-039,HOTS-050-T10,8,TWK,TWK-PAN,SINGLE_CHOICE,E,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-UUD-T10-09-044,HOTS-050-T10,9,TWK,TWK-UUD,SINGLE_CHOICE,C,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-PKN-T10-10-017,HOTS-050-T10,10,TWK,TWK-PKN,SINGLE_CHOICE,E,Melaporkan melalui kanal pengaduan resmi dengan bukti yang dimiliki,,,5,,,119,OK
+CPNS-HOTS-TWK-TANTANGAN-T10-11-018,HOTS-050-T10,11,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,Bermanfaat bila disertai dialog dan aturan yang menyetarakan semua kelompok,,,5,,,115,OK
+CPNS-HOTS-TWK-PKN-T10-12-018,HOTS-050-T10,12,TWK,TWK-PKN,SINGLE_CHOICE,A,Memberikan izin dengan pengaturan waktu dan jalur agar hak menyampaikan pendapat dan akses layanan tetap terpenuhi,,,5,,,120,OK
+CPNS-HOTS-TWK-UUD-T10-13-045,HOTS-050-T10,13,TWK,TWK-UUD,SINGLE_CHOICE,D,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-BTK-T10-14-019,HOTS-050-T10,14,TWK,TWK-BTK,SINGLE_CHOICE,D,Memisahkan kritik kebijakan yang sah dari ujaran kebencian dan menindak yang melanggar hukum,,,5,,,133,OK
+CPNS-HOTS-TWK-BTK-T10-15-020,HOTS-050-T10,15,TWK,TWK-BTK,SINGLE_CHOICE,D,Mengakomodasi usulan dengan jadwal dan anggaran yang adil bagi semua kelompok,,,5,,,127,OK
+CPNS-HOTS-TWK-PKN-T10-16-019,HOTS-050-T10,16,TWK,TWK-PKN,SINGLE_CHOICE,D,Studi kasus disajikan tanpa data dan tanpa ruang menilai alternatif solusi,,,5,,,127,OK
+CPNS-HOTS-TWK-PKN-T10-17-020,HOTS-050-T10,17,TWK,TWK-PKN,SINGLE_CHOICE,C,Menjelaskan bahwa kebersihan lingkungan adalah tanggung jawab bersama dan mengajak berpartisipasi sesuai kemampuan,,,5,,,142,OK
+CPNS-HOTS-TWK-PEMDA-T10-18-030,HOTS-050-T10,18,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-NAS-T10-19-027,HOTS-050-T10,19,TWK,TWK-NAS,SINGLE_CHOICE,B,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-PKN-T10-20-021,HOTS-050-T10,20,TWK,TWK-PKN,SINGLE_CHOICE,A,Memverifikasi data ke sumber resmi dan menolak menyebarkan informasi yang belum terkonfirmasi,,,5,,,110,OK
+CPNS-HOTS-TIU-ARITMATIKA-T10-21-016,HOTS-050-T10,21,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,1033,,,5,,,132,OK
+CPNS-HOTS-TIU-FIGURAL-T10-22-029,HOTS-050-T10,22,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-FIGURAL-T10-23-030,HOTS-050-T10,23,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,16,,,5,,,153,OK
+CPNS-HOTS-TIU-SILOGISME-T10-24-020,HOTS-050-T10,24,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Tidak ada peserta kelompok tani yang mengabaikan pengendalian hama.,,,5,,,199,OK
+CPNS-HOTS-TIU-ANALOGI-T10-25-017,HOTS-050-T10,25,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Lapuk,,,5,,,86,OK
+CPNS-HOTS-TIU-FIGURAL-T10-26-031,HOTS-050-T10,26,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,kanan bawah,,,5,,,172,OK
+CPNS-HOTS-TIU-MAKNA-T10-27-018,HOTS-050-T10,27,TIU,TIU-MAKNA,SINGLE_CHOICE,D,Kelompok pembanding memiliki karakteristik awal yang sebanding,,,5,,,79,OK
+CPNS-HOTS-TIU-BACAAN-T10-28-038,HOTS-050-T10,28,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Laporan yang teliti selalu lebih cepat tersebar daripada konten emosional,,,5,,,94,OK
+CPNS-HOTS-TIU-BACAAN-T10-29-039,HOTS-050-T10,29,TIU,TIU-BACAAN,SINGLE_CHOICE,B,"Penanggulangan disinformasi perlu melibatkan pembaca, platform, dan mekanisme koreksi",,,5,,,58,OK
+CPNS-HOTS-TIU-ANALOGI-T10-30-018,HOTS-050-T10,30,TIU,TIU-ANALOGI,SINGLE_CHOICE,A,Tambang,,,5,,,100,OK
+CPNS-HOTS-TIU-ANALOGI-T10-31-019,HOTS-050-T10,31,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Kelelahan,,,5,,,97,OK
+CPNS-HOTS-TIU-DATA-T10-32-012,HOTS-050-T10,32,TIU,TIU-DATA,SINGLE_CHOICE,E,8.3%,,,5,,,232,OK
+CPNS-HOTS-TIU-BACAAN-T10-33-040,HOTS-050-T10,33,TIU,TIU-BACAAN,SINGLE_CHOICE,C,"Sekolah melatih verifikasi, platform mengumumkan mekanisme promosi, dan media membuka kanal koreksi",,,5,,,95,OK
+CPNS-HOTS-TIU-SILOGISME-T10-34-021,HOTS-050-T10,34,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,Sebagian kelompok tani bukan penyuluh yang terlatih.,,,5,,,178,OK
+CPNS-HOTS-TIU-BACAAN-T10-35-041,HOTS-050-T10,35,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Formula transfer perlu memakai indikator kebutuhan agar ketimpangan layanan menyempit,,,5,,,69,OK
+CPNS-HOTS-TIU-DERET-T10-36-029,HOTS-050-T10,36,TIU,TIU-DERET,SINGLE_CHOICE,C,26,,,5,,,53,OK
+CPNS-HOTS-TIU-ARITMATIKA-T10-37-017,HOTS-050-T10,37,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,1260,,,5,,,132,OK
+CPNS-HOTS-TIU-BACAAN-T10-38-042,HOTS-050-T10,38,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Formula menggunakan belanja pegawai dan luas wilayah sebagai dasar,,,5,,,66,OK
+CPNS-HOTS-TIU-BACAAN-T10-39-043,HOTS-050-T10,39,TIU,TIU-BACAAN,SINGLE_CHOICE,C,"Jumlah penduduk miskin, jarak layanan, dan kualitas infrastruktur",,,5,,,77,OK
+CPNS-HOTS-TIU-ARITMATIKA-T10-40-018,HOTS-050-T10,40,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,1341,,,5,,,132,OK
+CPNS-HOTS-TKP-ETOS-T10-41-016,HOTS-050-T10,41,TKP,TKP-ETOS,TKP,A,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,5|2|4|3|1,Skor 5|Skor 2|Skor 4|Skor 3|Skor 1,139,OK
+CPNS-HOTS-TKP-KERJASAMA-T10-42-018,HOTS-050-T10,42,TKP,TKP-KERJASAMA,TKP,B,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,1|5|2|4|3,Skor 1|Skor 5|Skor 2|Skor 4|Skor 3,121,OK
+CPNS-HOTS-TKP-KERJASAMA-T10-43-019,HOTS-050-T10,43,TKP,TKP-KERJASAMA,TKP,C,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,2|4|5|3|1,Skor 2|Skor 4|Skor 5|Skor 3|Skor 1,126,OK
+CPNS-HOTS-TKP-ETOS-T10-44-017,HOTS-050-T10,44,TKP,TKP-ETOS,TKP,B,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,3|5|1|2|4,Skor 3|Skor 5|Skor 1|Skor 2|Skor 4,109,OK
+CPNS-HOTS-TKP-ETOS-T10-45-018,HOTS-050-T10,45,TKP,TKP-ETOS,TKP,C,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,2|3|5|1|4,Skor 2|Skor 3|Skor 5|Skor 1|Skor 4,118,OK
+CPNS-HOTS-TKP-KERJASAMA-T10-46-020,HOTS-050-T10,46,TKP,TKP-KERJASAMA,TKP,E,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,1|2|4|3|5,Skor 1|Skor 2|Skor 4|Skor 3|Skor 5,140,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T10-47-014,HOTS-050-T10,47,TKP,TKP-KEPUTUSAN,TKP,E,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,4|2|1|3|5,Skor 4|Skor 2|Skor 1|Skor 3|Skor 5,150,OK
+CPNS-HOTS-TKP-ETOS-T10-48-019,HOTS-050-T10,48,TKP,TKP-ETOS,TKP,D,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,1|4|2|5|3,Skor 1|Skor 4|Skor 2|Skor 5|Skor 3,124,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T10-49-015,HOTS-050-T10,49,TKP,TKP-KEPUTUSAN,TKP,A,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,5|1|2|4|3,Skor 5|Skor 1|Skor 2|Skor 4|Skor 3,102,OK
+CPNS-HOTS-TKP-KERJASAMA-T10-50-021,HOTS-050-T10,50,TKP,TKP-KERJASAMA,TKP,D,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,3|1|2|5|4,Skor 3|Skor 1|Skor 2|Skor 5|Skor 4,119,OK
+CPNS-HOTS-TWK-PEMDA-T11-01-031,HOTS-050-T11,1,TWK,TWK-PEMDA,SINGLE_CHOICE,E,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-NAS-T11-02-028,HOTS-050-T11,2,TWK,TWK-NAS,SINGLE_CHOICE,D,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-NAS-T11-03-029,HOTS-050-T11,3,TWK,TWK-NAS,SINGLE_CHOICE,E,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-BTK-T11-04-021,HOTS-050-T11,4,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara,,,5,,,128,OK
+CPNS-HOTS-TWK-PKN-T11-05-022,HOTS-050-T11,5,TWK,TWK-PKN,SINGLE_CHOICE,C,Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu,,,5,,,133,OK
+CPNS-HOTS-TWK-BTK-T11-06-022,HOTS-050-T11,6,TWK,TWK-BTK,SINGLE_CHOICE,B,Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain,,,5,,,119,OK
+CPNS-HOTS-TWK-BTK-T11-07-023,HOTS-050-T11,7,TWK,TWK-BTK,SINGLE_CHOICE,A,Diskriminatif karena kriteria yang tidak relevan harus dihapus dan seleksi didasarkan kebutuhan objektif,,,5,,,136,OK
+CPNS-HOTS-TWK-PEMDA-T11-08-032,HOTS-050-T11,8,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T11-09-030,HOTS-050-T11,9,TWK,TWK-NAS,SINGLE_CHOICE,E,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-UUD-T11-10-046,HOTS-050-T11,10,TWK,TWK-UUD,SINGLE_CHOICE,E,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T11-11-040,HOTS-050-T11,11,TWK,TWK-PAN,SINGLE_CHOICE,A,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-UUD-T11-12-047,HOTS-050-T11,12,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-BTK-T11-13-024,HOTS-050-T11,13,TWK,TWK-BTK,SINGLE_CHOICE,D,Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua,,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T11-14-033,HOTS-050-T11,14,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T11-15-031,HOTS-050-T11,15,TWK,TWK-NAS,SINGLE_CHOICE,B,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-PAN-T11-16-041,HOTS-050-T11,16,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T11-17-048,HOTS-050-T11,17,TWK,TWK-UUD,SINGLE_CHOICE,A,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-UUD-T11-18-049,HOTS-050-T11,18,TWK,TWK-UUD,SINGLE_CHOICE,C,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T11-19-050,HOTS-050-T11,19,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-TANTANGAN-T11-20-019,HOTS-050-T11,20,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,"Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",,,5,,,143,OK
+CPNS-HOTS-TIU-SILOGISME-T11-21-022,HOTS-050-T11,21,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Rina menggunakan pengendalian hama.,,,5,,,161,OK
+CPNS-HOTS-TIU-BACAAN-T11-22-044,HOTS-050-T11,22,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Karena alokasi tetap mengikuti pola lama yang tidak mencerminkan kebutuhan,,,5,,,98,OK
+CPNS-HOTS-TIU-BACAAN-T11-23-045,HOTS-050-T11,23,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Daerah dengan indikator kebutuhan tinggi tetap menerima alokasi kecil karena data kebutuhan tidak akurat,,,5,,,93,OK
+CPNS-HOTS-TIU-MAKNA-T11-24-019,HOTS-050-T11,24,TIU,TIU-MAKNA,SINGLE_CHOICE,B,Menggeneralisasi hasil satu konteks tanpa memeriksa perbedaan kondisi,,,5,,,88,OK
+CPNS-HOTS-TIU-BACAAN-T11-25-046,HOTS-050-T11,25,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Mengkritik karena belum mencerminkan kebutuhan daerah,,,5,,,72,OK
+CPNS-HOTS-TIU-BACAAN-T11-26-047,HOTS-050-T11,26,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Kesenjangan kualitas dan akses layanan antardaerah,,,5,,,58,OK
+CPNS-HOTS-TIU-FIGURAL-T11-27-032,HOTS-050-T11,27,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-SILOGISME-T11-28-023,HOTS-050-T11,28,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,pengendalian hama pada berkas tersebut lengkap.,,,5,,,250,OK
+CPNS-HOTS-TIU-ARITMATIKA-T11-29-019,HOTS-050-T11,29,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1240,,,5,,,132,OK
+CPNS-HOTS-TIU-BACAAN-T11-30-048,HOTS-050-T11,30,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Formula transfer saat ini sepenuhnya berbasis kebutuhan daerah,,,5,,,92,OK
+CPNS-HOTS-TIU-FIGURAL-T11-31-033,HOTS-050-T11,31,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,12,,,5,,,153,OK
+CPNS-HOTS-TIU-MAKNA-T11-32-020,HOTS-050-T11,32,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Mengaitkan sebab yang salah pada akibat yang diamati,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T11-33-020,HOTS-050-T11,33,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1294,,,5,,,132,OK
+CPNS-HOTS-TIU-ARITMATIKA-T11-34-021,HOTS-050-T11,34,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,1383,,,5,,,132,OK
+CPNS-HOTS-TIU-PROPORSI-T11-35-010,HOTS-050-T11,35,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp87000,,,5,,,94,OK
+CPNS-HOTS-TIU-DATA-T11-36-013,HOTS-050-T11,36,TIU,TIU-DATA,SINGLE_CHOICE,C,-85.0%,,,5,,,231,OK
+CPNS-HOTS-TIU-FIGURAL-T11-37-034,HOTS-050-T11,37,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan atas,,,5,,,171,OK
+CPNS-HOTS-TIU-BACAAN-T11-38-049,HOTS-050-T11,38,TIU,TIU-BACAAN,SINGLE_CHOICE,D,"Pemerataan layanan menuntut formula yang mengukur kebutuhan, bukan hanya kapasitas fiskal",,,5,,,73,OK
+CPNS-HOTS-TIU-ANALOGI-T11-39-020,HOTS-050-T11,39,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Pertunjukan,,,5,,,91,OK
+CPNS-HOTS-TIU-DERET-T11-40-030,HOTS-050-T11,40,TIU,TIU-DERET,SINGLE_CHOICE,C,73,,,5,,,69,OK
+CPNS-HOTS-TKP-INTEGRITAS-T11-41-022,HOTS-050-T11,41,TKP,TKP-INTEGRITAS,TKP,C,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,4|1|5|3|2,Skor 4|Skor 1|Skor 5|Skor 3|Skor 2,151,OK
+CPNS-HOTS-TKP-KERJASAMA-T11-42-022,HOTS-050-T11,42,TKP,TKP-KERJASAMA,TKP,B,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,1|5|2|4|3,Skor 1|Skor 5|Skor 2|Skor 4|Skor 3,118,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T11-43-008,HOTS-050-T11,43,TKP,TKP-TEKNOLOGI,TKP,A,"Menolak penggunaan kanal pribadi, menjelaskan risiko kebocoran data, dan mengusulkan kanal resmi yang disetujui organisasi",5,5,5,5|3|2|4|1,Skor 5|Skor 3|Skor 2|Skor 4|Skor 1,151,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T11-44-016,HOTS-050-T11,44,TKP,TKP-KEPUTUSAN,TKP,D,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,1|2|4|5|3,Skor 1|Skor 2|Skor 4|Skor 5|Skor 3,136,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T11-45-009,HOTS-050-T11,45,TKP,TKP-TEKNOLOGI,TKP,C,"Melaporkan kelemahan akses kepada pengelola sistem, membatasi penggunaan data tersebut, dan tidak menyebarkannya",5,5,5,2|4|5|1|3,Skor 2|Skor 4|Skor 5|Skor 1|Skor 3,108,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T11-46-010,HOTS-050-T11,46,TKP,TKP-TEKNOLOGI,TKP,A,"Menyampaikan data sementara dengan label jelas, menyebutkan batas validitasnya, dan mengirim versi final setelah tervalidasi",5,5,5,5|1|2|3|4,Skor 5|Skor 1|Skor 2|Skor 3|Skor 4,119,OK
+CPNS-HOTS-TKP-PELAYANAN-T11-47-018,HOTS-050-T11,47,TKP,TKP-PELAYANAN,TKP,D,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,1|3|2|5|4,Skor 1|Skor 3|Skor 2|Skor 5|Skor 4,157,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T11-48-011,HOTS-050-T11,48,TKP,TKP-TEKNOLOGI,TKP,E,"Menginformasikan gangguan, memulihkan data dari cadangan, mencatat permohonan yang hilang, dan memberi kepastian waktu penyelesaian",5,5,5,4|3|1|2|5,Skor 4|Skor 3|Skor 1|Skor 2|Skor 5,113,OK
+CPNS-HOTS-TKP-INTEGRITAS-T11-49-023,HOTS-050-T11,49,TKP,TKP-INTEGRITAS,TKP,B,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,4|5|3|1|2,Skor 4|Skor 5|Skor 3|Skor 1|Skor 2,157,OK
+CPNS-HOTS-TKP-ETOS-T11-50-020,HOTS-050-T11,50,TKP,TKP-ETOS,TKP,E,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,2|1|3|4|5,Skor 2|Skor 1|Skor 3|Skor 4|Skor 5,124,OK
+CPNS-HOTS-TWK-UUD-T12-01-051,HOTS-050-T12,1,TWK,TWK-UUD,SINGLE_CHOICE,C,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PEMDA-T12-02-034,HOTS-050-T12,2,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-PEMDA-T12-03-035,HOTS-050-T12,3,TWK,TWK-PEMDA,SINGLE_CHOICE,D,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-UUD-T12-04-052,HOTS-050-T12,4,TWK,TWK-UUD,SINGLE_CHOICE,E,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T12-05-042,HOTS-050-T12,5,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PKN-T12-06-023,HOTS-050-T12,6,TWK,TWK-PKN,SINGLE_CHOICE,D,Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban,,,5,,,126,OK
+CPNS-HOTS-TWK-PKN-T12-07-024,HOTS-050-T12,7,TWK,TWK-PKN,SINGLE_CHOICE,A,"Menambahkan materi keamanan data, pengenalan modus penipuan, dan kanal bantuan pelaporan",,,5,,,125,OK
+CPNS-HOTS-TWK-PKN-T12-08-025,HOTS-050-T12,8,TWK,TWK-PKN,SINGLE_CHOICE,C,Melaporkan melalui kanal pengaduan resmi dengan bukti yang dimiliki,,,5,,,119,OK
+CPNS-HOTS-TWK-PEMDA-T12-09-036,HOTS-050-T12,9,TWK,TWK-PEMDA,SINGLE_CHOICE,E,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-UUD-T12-10-053,HOTS-050-T12,10,TWK,TWK-UUD,SINGLE_CHOICE,B,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-PKN-T12-11-026,HOTS-050-T12,11,TWK,TWK-PKN,SINGLE_CHOICE,B,Memberikan izin dengan pengaturan waktu dan jalur agar hak menyampaikan pendapat dan akses layanan tetap terpenuhi,,,5,,,120,OK
+CPNS-HOTS-TWK-NAS-T12-12-032,HOTS-050-T12,12,TWK,TWK-NAS,SINGLE_CHOICE,C,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-PEMDA-T12-13-037,HOTS-050-T12,13,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-UUD-T12-14-054,HOTS-050-T12,14,TWK,TWK-UUD,SINGLE_CHOICE,A,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-TANTANGAN-T12-15-020,HOTS-050-T12,15,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Melibatkan tokoh setempat, menjelaskan bukti ilmiah, dan membuka ruang tanya jawab tanpa stigma",,,5,,,130,OK
+CPNS-HOTS-TWK-PAN-T12-16-043,HOTS-050-T12,16,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-UUD-T12-17-055,HOTS-050-T12,17,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-PAN-T12-18-044,HOTS-050-T12,18,TWK,TWK-PAN,SINGLE_CHOICE,A,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-UUD-T12-19-056,HOTS-050-T12,19,TWK,TWK-UUD,SINGLE_CHOICE,E,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-TANTANGAN-T12-20-021,HOTS-050-T12,20,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,Menegakkan aturan secara proporsional sambil membuka dialog dan edukasi tentang makna simbol negara,,,5,,,106,OK
+CPNS-HOTS-TIU-PROPORSI-T12-21-011,HOTS-050-T12,21,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp120000,,,5,,,97,OK
+CPNS-HOTS-TIU-BACAAN-T12-22-050,HOTS-050-T12,22,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Menguji formula baru dengan data kebutuhan sebelum diterapkan nasional,,,5,,,90,OK
+CPNS-HOTS-TIU-MAKNA-T12-23-021,HOTS-050-T12,23,TIU,TIU-MAKNA,SINGLE_CHOICE,D,Pegawai mengetahui ketentuan keterlambatan yang berlaku,,,5,,,87,OK
+CPNS-HOTS-TIU-ARITMATIKA-T12-24-022,HOTS-050-T12,24,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1475,,,5,,,132,OK
+CPNS-HOTS-TIU-MAKNA-T12-25-022,HOTS-050-T12,25,TIU,TIU-MAKNA,SINGLE_CHOICE,B,Syarat yang membatasi keberhasilan kebijakan,,,5,,,93,OK
+CPNS-HOTS-TIU-ANALOGI-T12-26-021,HOTS-050-T12,26,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Tangan,,,5,,,111,OK
+CPNS-HOTS-TIU-FIGURAL-T12-27-035,HOTS-050-T12,27,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-DATA-T12-28-014,HOTS-050-T12,28,TIU,TIU-DATA,SINGLE_CHOICE,B,-80.0%,,,5,,,237,OK
+CPNS-HOTS-TIU-DERET-T12-29-031,HOTS-050-T12,29,TIU,TIU-DERET,SINGLE_CHOICE,A,84,,,5,,,92,OK
+CPNS-HOTS-TIU-ARITMATIKA-T12-30-023,HOTS-050-T12,30,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1328,,,5,,,132,OK
+CPNS-HOTS-TIU-BACAAN-T12-31-051,HOTS-050-T12,31,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Otomatisasi mengubah komposisi tugas sehingga pelatihan perlu menekankan kemampuan beradaptasi,,,5,,,97,OK
+CPNS-HOTS-TIU-DERET-T12-32-032,HOTS-050-T12,32,TIU,TIU-DERET,SINGLE_CHOICE,C,128,,,5,,,46,OK
+CPNS-HOTS-TIU-DATA-T12-33-015,HOTS-050-T12,33,TIU,TIU-DATA,SINGLE_CHOICE,D,0.0%,,,5,,,229,OK
+CPNS-HOTS-TIU-SILOGISME-T12-34-024,HOTS-050-T12,34,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian kelompok tani memahami pengendalian hama bila mereka penyuluh.,,,5,,,205,OK
+CPNS-HOTS-TIU-SILOGISME-T12-35-025,HOTS-050-T12,35,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Sebagian staf teknis menguasai protokol keselamatan.,,,5,,,183,OK
+CPNS-HOTS-TIU-SILOGISME-T12-36-026,HOTS-050-T12,36,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Tidak ada peserta staf teknis yang mengabaikan protokol keselamatan.,,,5,,,200,OK
+CPNS-HOTS-TIU-SILOGISME-T12-37-027,HOTS-050-T12,37,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian staf teknis bukan operator yang lulus uji kompetensi.,,,5,,,188,OK
+CPNS-HOTS-TIU-BACAAN-T12-38-052,HOTS-050-T12,38,TIU,TIU-BACAAN,SINGLE_CHOICE,A,"Pekerjaan yang menuntut penilaian, komunikasi, dan penanganan situasi tak terduga",,,5,,,58,OK
+CPNS-HOTS-TIU-BACAAN-T12-39-053,HOTS-050-T12,39,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Tugasnya sangat spesifik dan sulit dipindahkan ke pekerjaan lain,,,5,,,74,OK
+CPNS-HOTS-TIU-FIGURAL-T12-40-036,HOTS-050-T12,40,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,16,,,5,,,153,OK
+CPNS-HOTS-TKP-PELAYANAN-T12-41-019,HOTS-050-T12,41,TKP,TKP-PELAYANAN,TKP,B,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,3|5|1|4|2,Skor 3|Skor 5|Skor 1|Skor 4|Skor 2,173,OK
+CPNS-HOTS-TKP-ETOS-T12-42-021,HOTS-050-T12,42,TKP,TKP-ETOS,TKP,D,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,1|2|4|5|3,Skor 1|Skor 2|Skor 4|Skor 5|Skor 3,139,OK
+CPNS-HOTS-TKP-PELAYANAN-T12-43-020,HOTS-050-T12,43,TKP,TKP-PELAYANAN,TKP,D,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,1|3|4|5|2,Skor 1|Skor 3|Skor 4|Skor 5|Skor 2,153,OK
+CPNS-HOTS-TKP-INTEGRITAS-T12-44-024,HOTS-050-T12,44,TKP,TKP-INTEGRITAS,TKP,C,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,3|1|5|2|4,Skor 3|Skor 1|Skor 5|Skor 2|Skor 4,170,OK
+CPNS-HOTS-TKP-PELAYANAN-T12-45-021,HOTS-050-T12,45,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,1|3|4|2|5,Skor 1|Skor 3|Skor 4|Skor 2|Skor 5,148,OK
+CPNS-HOTS-TKP-KERJASAMA-T12-46-023,HOTS-050-T12,46,TKP,TKP-KERJASAMA,TKP,C,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,2|4|5|1|3,Skor 2|Skor 4|Skor 5|Skor 1|Skor 3,121,OK
+CPNS-HOTS-TKP-PELAYANAN-T12-47-022,HOTS-050-T12,47,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,3|2|4|1|5,Skor 3|Skor 2|Skor 4|Skor 1|Skor 5,165,OK
+CPNS-HOTS-TKP-PELAYANAN-T12-48-023,HOTS-050-T12,48,TKP,TKP-PELAYANAN,TKP,B,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,4|5|2|3|1,Skor 4|Skor 5|Skor 2|Skor 3|Skor 1,157,OK
+CPNS-HOTS-TKP-ETOS-T12-49-022,HOTS-050-T12,49,TKP,TKP-ETOS,TKP,A,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,109,OK
+CPNS-HOTS-TKP-KERJASAMA-T12-50-024,HOTS-050-T12,50,TKP,TKP-KERJASAMA,TKP,A,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,126,OK
+CPNS-HOTS-TWK-BTK-T13-01-025,HOTS-050-T13,1,TWK,TWK-BTK,SINGLE_CHOICE,A,"Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",,,5,,,153,OK
+CPNS-HOTS-TWK-UUD-T13-02-057,HOTS-050-T13,2,TWK,TWK-UUD,SINGLE_CHOICE,A,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T13-03-058,HOTS-050-T13,3,TWK,TWK-UUD,SINGLE_CHOICE,C,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T13-04-038,HOTS-050-T13,4,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-UUD-T13-05-059,HOTS-050-T13,5,TWK,TWK-UUD,SINGLE_CHOICE,D,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PEMDA-T13-06-039,HOTS-050-T13,6,TWK,TWK-PEMDA,SINGLE_CHOICE,D,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-TANTANGAN-T13-07-022,HOTS-050-T13,7,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Menarik daftar tersebut, mengumumkan data secara agregat, dan melindungi identitas penerima",,,5,,,116,OK
+CPNS-HOTS-TWK-TANTANGAN-T13-08-023,HOTS-050-T13,8,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,Mengembangkan sumber pasokan alternatif dan meningkatkan kapasitas produksi dalam negeri secara bertahap,,,5,,,125,OK
+CPNS-HOTS-TWK-UUD-T13-09-060,HOTS-050-T13,9,TWK,TWK-UUD,SINGLE_CHOICE,E,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T13-10-033,HOTS-050-T13,10,TWK,TWK-NAS,SINGLE_CHOICE,B,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-NAS-T13-11-034,HOTS-050-T13,11,TWK,TWK-NAS,SINGLE_CHOICE,B,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-NAS-T13-12-035,HOTS-050-T13,12,TWK,TWK-NAS,SINGLE_CHOICE,D,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-PAN-T13-13-045,HOTS-050-T13,13,TWK,TWK-PAN,SINGLE_CHOICE,A,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T13-14-061,HOTS-050-T13,14,TWK,TWK-UUD,SINGLE_CHOICE,E,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-BTK-T13-15-026,HOTS-050-T13,15,TWK,TWK-BTK,SINGLE_CHOICE,D,"Teguran tidak tepat bila hanya karena bahasa daerah; yang perlu dibenahi adalah cara berkomunikasi, bukan identitas bahasanya",,,5,,,139,OK
+CPNS-HOTS-TWK-PAN-T13-16-046,HOTS-050-T13,16,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-PAN-T13-17-047,HOTS-050-T13,17,TWK,TWK-PAN,SINGLE_CHOICE,C,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-PEMDA-T13-18-040,HOTS-050-T13,18,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T13-19-048,HOTS-050-T13,19,TWK,TWK-PAN,SINGLE_CHOICE,E,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-BTK-T13-20-027,HOTS-050-T13,20,TWK,TWK-BTK,SINGLE_CHOICE,A,Memisahkan kritik kebijakan yang sah dari ujaran kebencian dan menindak yang melanggar hukum,,,5,,,133,OK
+CPNS-HOTS-TIU-ARITMATIKA-T13-21-024,HOTS-050-T13,21,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1384,,,5,,,134,OK
+CPNS-HOTS-TIU-ANALOGI-T13-22-022,HOTS-050-T13,22,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Pemeriksaan,,,5,,,130,OK
+CPNS-HOTS-TIU-DATA-T13-23-016,HOTS-050-T13,23,TIU,TIU-DATA,SINGLE_CHOICE,E,55,,,5,,,215,OK
+CPNS-HOTS-TIU-BACAAN-T13-24-054,HOTS-050-T13,24,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Karena yang dibutuhkan adalah penalaran dan kemampuan belajar ulang,,,5,,,93,OK
+CPNS-HOTS-TIU-SILOGISME-T13-25-028,HOTS-050-T13,25,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,Rina menggunakan protokol keselamatan.,,,5,,,164,OK
+CPNS-HOTS-TIU-DERET-T13-26-033,HOTS-050-T13,26,TIU,TIU-DERET,SINGLE_CHOICE,D,200,,,5,,,62,OK
+CPNS-HOTS-TIU-FIGURAL-T13-27-037,HOTS-050-T13,27,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kiri atas,,,5,,,170,OK
+CPNS-HOTS-TIU-FIGURAL-T13-28-038,HOTS-050-T13,28,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-DERET-T13-29-034,HOTS-050-T13,29,TIU,TIU-DERET,SINGLE_CHOICE,C,31,,,5,,,53,OK
+CPNS-HOTS-TIU-MAKNA-T13-30-023,HOTS-050-T13,30,TIU,TIU-MAKNA,SINGLE_CHOICE,B,Sebab dan akibat,,,5,,,47,OK
+CPNS-HOTS-TIU-FIGURAL-T13-31-039,HOTS-050-T13,31,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,12,,,5,,,153,OK
+CPNS-HOTS-TIU-BACAAN-T13-32-055,HOTS-050-T13,32,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Program pelatihan perangkat selama tiga bulan terbukti menaikkan pendapatan pekerja secara bertahan lama,,,5,,,111,OK
+CPNS-HOTS-TIU-ANALOGI-T13-33-023,HOTS-050-T13,33,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Kayu,,,5,,,103,OK
+CPNS-HOTS-TIU-FIGURAL-T13-34-040,HOTS-050-T13,34,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kiri bawah,,,5,,,171,OK
+CPNS-HOTS-TIU-BACAAN-T13-35-056,HOTS-050-T13,35,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Menerima sebagai perubahan yang perlu dikelola agar kesenjangan tidak melebar,,,5,,,104,OK
+CPNS-HOTS-TIU-ARITMATIKA-T13-36-025,HOTS-050-T13,36,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,1520,,,5,,,132,OK
+CPNS-HOTS-TIU-ANALOGI-T13-37-024,HOTS-050-T13,37,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Pengadilan,,,5,,,120,OK
+CPNS-HOTS-TIU-DATA-T13-38-017,HOTS-050-T13,38,TIU,TIU-DATA,SINGLE_CHOICE,D,185,,,5,,,216,OK
+CPNS-HOTS-TIU-FIGURAL-T13-39-041,HOTS-050-T13,39,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-DERET-T13-40-035,HOTS-050-T13,40,TIU,TIU-DERET,SINGLE_CHOICE,A,74,,,5,,,69,OK
+CPNS-HOTS-TKP-ETOS-T13-41-023,HOTS-050-T13,41,TKP,TKP-ETOS,TKP,C,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,2|4|5|3|1,Skor 2|Skor 4|Skor 5|Skor 3|Skor 1,118,OK
+CPNS-HOTS-TKP-ETOS-T13-42-024,HOTS-050-T13,42,TKP,TKP-ETOS,TKP,A,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,5|1|4|3|2,Skor 5|Skor 1|Skor 4|Skor 3|Skor 2,124,OK
+CPNS-HOTS-TKP-KERJASAMA-T13-43-025,HOTS-050-T13,43,TKP,TKP-KERJASAMA,TKP,E,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,3|1|2|4|5,Skor 3|Skor 1|Skor 2|Skor 4|Skor 5,140,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T13-44-012,HOTS-050-T13,44,TKP,TKP-TEKNOLOGI,TKP,B,"Tidak mengklik tautan, memverifikasi melalui kanal resmi, dan melaporkan surel tersebut ke tim keamanan informasi",5,5,5,1|5|2|4|3,Skor 1|Skor 5|Skor 2|Skor 4|Skor 3,133,OK
+CPNS-HOTS-TKP-INTEGRITAS-T13-45-025,HOTS-050-T13,45,TKP,TKP-INTEGRITAS,TKP,B,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,1|5|2|3|4,Skor 1|Skor 5|Skor 2|Skor 3|Skor 4,140,OK
+CPNS-HOTS-TKP-INTEGRITAS-T13-46-026,HOTS-050-T13,46,TKP,TKP-INTEGRITAS,TKP,A,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,5|3|1|4|2,Skor 5|Skor 3|Skor 1|Skor 4|Skor 2,230,OK
+CPNS-HOTS-TKP-INTEGRITAS-T13-47-027,HOTS-050-T13,47,TKP,TKP-INTEGRITAS,TKP,E,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,1|3|4|2|5,Skor 1|Skor 3|Skor 4|Skor 2|Skor 5,151,OK
+CPNS-HOTS-TKP-INTEGRITAS-T13-48-028,HOTS-050-T13,48,TKP,TKP-INTEGRITAS,TKP,C,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,1|4|5|3|2,Skor 1|Skor 4|Skor 5|Skor 3|Skor 2,157,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T13-49-017,HOTS-050-T13,49,TKP,TKP-KEPUTUSAN,TKP,D,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,1|3|4|5|2,Skor 1|Skor 3|Skor 4|Skor 5|Skor 2,111,OK
+CPNS-HOTS-TKP-INTEGRITAS-T13-50-029,HOTS-050-T13,50,TKP,TKP-INTEGRITAS,TKP,D,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,2|3|1|5|4,Skor 2|Skor 3|Skor 1|Skor 5|Skor 4,170,OK
+CPNS-HOTS-TWK-NAS-T14-01-036,HOTS-050-T14,1,TWK,TWK-NAS,SINGLE_CHOICE,E,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-PAN-T14-02-049,HOTS-050-T14,2,TWK,TWK-PAN,SINGLE_CHOICE,D,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T14-03-062,HOTS-050-T14,3,TWK,TWK-UUD,SINGLE_CHOICE,A,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T14-04-063,HOTS-050-T14,4,TWK,TWK-UUD,SINGLE_CHOICE,B,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-BTK-T14-05-028,HOTS-050-T14,5,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengakomodasi usulan dengan jadwal dan anggaran yang adil bagi semua kelompok,,,5,,,127,OK
+CPNS-HOTS-TWK-TANTANGAN-T14-06-024,HOTS-050-T14,6,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,"Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",,,5,,,115,OK
+CPNS-HOTS-TWK-BTK-T14-07-029,HOTS-050-T14,7,TWK,TWK-BTK,SINGLE_CHOICE,B,Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara,,,5,,,128,OK
+CPNS-HOTS-TWK-BTK-T14-08-030,HOTS-050-T14,8,TWK,TWK-BTK,SINGLE_CHOICE,B,Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain,,,5,,,119,OK
+CPNS-HOTS-TWK-TANTANGAN-T14-09-025,HOTS-050-T14,9,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,"Memverifikasi fakta, menyampaikan klarifikasi resmi berbasis data, dan menyediakan kanal tanya jawab warga",,,5,,,106,OK
+CPNS-HOTS-TWK-TANTANGAN-T14-10-026,HOTS-050-T14,10,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,Bermanfaat bila disertai dialog dan aturan yang menyetarakan semua kelompok,,,5,,,115,OK
+CPNS-HOTS-TWK-UUD-T14-11-064,HOTS-050-T14,11,TWK,TWK-UUD,SINGLE_CHOICE,B,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-TANTANGAN-T14-12-027,HOTS-050-T14,12,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",,,5,,,143,OK
+CPNS-HOTS-TWK-UUD-T14-13-065,HOTS-050-T14,13,TWK,TWK-UUD,SINGLE_CHOICE,C,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T14-14-050,HOTS-050-T14,14,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PEMDA-T14-15-041,HOTS-050-T14,15,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T14-16-066,HOTS-050-T14,16,TWK,TWK-UUD,SINGLE_CHOICE,C,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-TANTANGAN-T14-17-028,HOTS-050-T14,17,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,"Melibatkan tokoh setempat, menjelaskan bukti ilmiah, dan membuka ruang tanya jawab tanpa stigma",,,5,,,130,OK
+CPNS-HOTS-TWK-BTK-T14-18-031,HOTS-050-T14,18,TWK,TWK-BTK,SINGLE_CHOICE,D,Diskriminatif karena kriteria yang tidak relevan harus dihapus dan seleksi didasarkan kebutuhan objektif,,,5,,,136,OK
+CPNS-HOTS-TWK-UUD-T14-19-067,HOTS-050-T14,19,TWK,TWK-UUD,SINGLE_CHOICE,C,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PKN-T14-20-027,HOTS-050-T14,20,TWK,TWK-PKN,SINGLE_CHOICE,A,Studi kasus disajikan tanpa data dan tanpa ruang menilai alternatif solusi,,,5,,,127,OK
+CPNS-HOTS-TIU-PROPORSI-T14-21-012,HOTS-050-T14,21,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp155000,,,5,,,97,OK
+CPNS-HOTS-TIU-FIGURAL-T14-22-042,HOTS-050-T14,22,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,16,,,5,,,153,OK
+CPNS-HOTS-TIU-PROPORSI-T14-23-013,HOTS-050-T14,23,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp64000,,,5,,,94,OK
+CPNS-HOTS-TIU-FIGURAL-T14-24-043,HOTS-050-T14,24,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan bawah,,,5,,,172,OK
+CPNS-HOTS-TIU-PROPORSI-T14-25-014,HOTS-050-T14,25,TIU,TIU-PROPORSI,SINGLE_CHOICE,C,Rp99000,,,5,,,94,OK
+CPNS-HOTS-TIU-BACAAN-T14-26-057,HOTS-050-T14,26,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Dapat digunakan pada pekerjaan atau konteks lain,,,5,,,69,OK
+CPNS-HOTS-TIU-SILOGISME-T14-27-029,HOTS-050-T14,27,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,protokol keselamatan pada berkas tersebut lengkap.,,,5,,,253,OK
+CPNS-HOTS-TIU-DATA-T14-28-018,HOTS-050-T14,28,TIU,TIU-DATA,SINGLE_CHOICE,D,87,,,5,,,223,OK
+CPNS-HOTS-TIU-FIGURAL-T14-29-044,HOTS-050-T14,29,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-DATA-T14-30-019,HOTS-050-T14,30,TIU,TIU-DATA,SINGLE_CHOICE,D,1600,,,5,,,218,OK
+CPNS-HOTS-TIU-SILOGISME-T14-31-030,HOTS-050-T14,31,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian staf teknis memahami protokol keselamatan bila mereka operator.,,,5,,,206,OK
+CPNS-HOTS-TIU-SILOGISME-T14-32-031,HOTS-050-T14,32,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian pengusul menguasai kriteria penilaian.,,,5,,,178,OK
+CPNS-HOTS-TIU-BACAAN-T14-33-058,HOTS-050-T14,33,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Dampak otomatisasi sama bagi semua pekerja,,,5,,,42,OK
+CPNS-HOTS-TIU-ANALOGI-T14-34-025,HOTS-050-T14,34,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Basah,,,5,,,104,OK
+CPNS-HOTS-TIU-DATA-T14-35-020,HOTS-050-T14,35,TIU,TIU-DATA,SINGLE_CHOICE,A,27,,,5,,,222,OK
+CPNS-HOTS-TIU-FIGURAL-T14-36-045,HOTS-050-T14,36,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,12,,,5,,,153,OK
+CPNS-HOTS-TIU-ANALOGI-T14-37-026,HOTS-050-T14,37,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Tumbuhan,,,5,,,109,OK
+CPNS-HOTS-TIU-DERET-T14-38-036,HOTS-050-T14,38,TIU,TIU-DERET,SINGLE_CHOICE,E,100,,,5,,,93,OK
+CPNS-HOTS-TIU-SILOGISME-T14-39-032,HOTS-050-T14,39,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Tidak ada peserta pengusul yang mengabaikan kriteria penilaian.,,,5,,,195,OK
+CPNS-HOTS-TIU-FIGURAL-T14-40-046,HOTS-050-T14,40,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,kanan atas,,,5,,,171,OK
+CPNS-HOTS-TKP-INTEGRITAS-T14-41-030,HOTS-050-T14,41,TKP,TKP-INTEGRITAS,TKP,A,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,5|3|4|1|2,Skor 5|Skor 3|Skor 4|Skor 1|Skor 2,140,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T14-42-018,HOTS-050-T14,42,TKP,TKP-KEPUTUSAN,TKP,C,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,4|3|5|2|1,Skor 4|Skor 3|Skor 5|Skor 2|Skor 1,113,OK
+CPNS-HOTS-TKP-ETOS-T14-43-025,HOTS-050-T14,43,TKP,TKP-ETOS,TKP,C,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,4|2|5|1|3,Skor 4|Skor 2|Skor 5|Skor 1|Skor 3,124,OK
+CPNS-HOTS-TKP-INTEGRITAS-T14-44-031,HOTS-050-T14,44,TKP,TKP-INTEGRITAS,TKP,B,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,1|5|4|2|3,Skor 1|Skor 5|Skor 4|Skor 2|Skor 3,230,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T14-45-013,HOTS-050-T14,45,TKP,TKP-TEKNOLOGI,TKP,A,"Menolak penggunaan kanal pribadi, menjelaskan risiko kebocoran data, dan mengusulkan kanal resmi yang disetujui organisasi",5,5,5,5|1|4|2|3,Skor 5|Skor 1|Skor 4|Skor 2|Skor 3,151,OK
+CPNS-HOTS-TKP-PELAYANAN-T14-46-024,HOTS-050-T14,46,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,3|2|1|5|4,Skor 3|Skor 2|Skor 1|Skor 5|Skor 4,173,OK
+CPNS-HOTS-TKP-PELAYANAN-T14-47-025,HOTS-050-T14,47,TKP,TKP-PELAYANAN,TKP,D,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,3|4|2|5|1,Skor 3|Skor 4|Skor 2|Skor 5|Skor 1,153,OK
+CPNS-HOTS-TKP-ETOS-T14-48-026,HOTS-050-T14,48,TKP,TKP-ETOS,TKP,E,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,2|4|3|1|5,Skor 2|Skor 4|Skor 3|Skor 1|Skor 5,139,OK
+CPNS-HOTS-TKP-KERJASAMA-T14-49-026,HOTS-050-T14,49,TKP,TKP-KERJASAMA,TKP,B,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,4|5|3|2|1,Skor 4|Skor 5|Skor 3|Skor 2|Skor 1,119,OK
+CPNS-HOTS-TKP-ETOS-T14-50-027,HOTS-050-T14,50,TKP,TKP-ETOS,TKP,E,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,1|2|3|4|5,Skor 1|Skor 2|Skor 3|Skor 4|Skor 5,109,OK
+CPNS-HOTS-TWK-NAS-T15-01-037,HOTS-050-T15,1,TWK,TWK-NAS,SINGLE_CHOICE,B,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-UUD-T15-02-068,HOTS-050-T15,2,TWK,TWK-UUD,SINGLE_CHOICE,E,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T15-03-069,HOTS-050-T15,3,TWK,TWK-UUD,SINGLE_CHOICE,D,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-UUD-T15-04-070,HOTS-050-T15,4,TWK,TWK-UUD,SINGLE_CHOICE,B,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T15-05-051,HOTS-050-T15,5,TWK,TWK-PAN,SINGLE_CHOICE,D,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-PEMDA-T15-06-042,HOTS-050-T15,6,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-PEMDA-T15-07-043,HOTS-050-T15,7,TWK,TWK-PEMDA,SINGLE_CHOICE,C,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-NAS-T15-08-038,HOTS-050-T15,8,TWK,TWK-NAS,SINGLE_CHOICE,A,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-TANTANGAN-T15-09-029,HOTS-050-T15,9,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,Menegakkan aturan secara proporsional sambil membuka dialog dan edukasi tentang makna simbol negara,,,5,,,106,OK
+CPNS-HOTS-TWK-NAS-T15-10-039,HOTS-050-T15,10,TWK,TWK-NAS,SINGLE_CHOICE,D,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-UUD-T15-11-071,HOTS-050-T15,11,TWK,TWK-UUD,SINGLE_CHOICE,A,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-UUD-T15-12-072,HOTS-050-T15,12,TWK,TWK-UUD,SINGLE_CHOICE,A,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-TANTANGAN-T15-13-030,HOTS-050-T15,13,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Menarik daftar tersebut, mengumumkan data secara agregat, dan melindungi identitas penerima",,,5,,,116,OK
+CPNS-HOTS-TWK-TANTANGAN-T15-14-031,HOTS-050-T15,14,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,Mengembangkan sumber pasokan alternatif dan meningkatkan kapasitas produksi dalam negeri secara bertahap,,,5,,,125,OK
+CPNS-HOTS-TWK-PKN-T15-15-028,HOTS-050-T15,15,TWK,TWK-PKN,SINGLE_CHOICE,E,Menjelaskan bahwa kebersihan lingkungan adalah tanggung jawab bersama dan mengajak berpartisipasi sesuai kemampuan,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T15-16-052,HOTS-050-T15,16,TWK,TWK-PAN,SINGLE_CHOICE,A,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-PKN-T15-17-029,HOTS-050-T15,17,TWK,TWK-PKN,SINGLE_CHOICE,C,Memverifikasi data ke sumber resmi dan menolak menyebarkan informasi yang belum terkonfirmasi,,,5,,,110,OK
+CPNS-HOTS-TWK-NAS-T15-18-040,HOTS-050-T15,18,TWK,TWK-NAS,SINGLE_CHOICE,C,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-PAN-T15-19-053,HOTS-050-T15,19,TWK,TWK-PAN,SINGLE_CHOICE,B,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-NAS-T15-20-041,HOTS-050-T15,20,TWK,TWK-NAS,SINGLE_CHOICE,E,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TIU-SILOGISME-T15-21-033,HOTS-050-T15,21,TIU,TIU-SILOGISME,SINGLE_CHOICE,D,Sebagian pengusul bukan penilai yang mengikuti bimbingan teknis.,,,5,,,190,OK
+CPNS-HOTS-TIU-BACAAN-T15-22-059,HOTS-050-T15,22,TIU,TIU-BACAAN,SINGLE_CHOICE,D,"Kesiapan menghadapi otomatisasi ditentukan oleh keterampilan yang luas, bukan penguasaan alat semata",,,5,,,82,OK
+CPNS-HOTS-TIU-FIGURAL-T15-23-047,HOTS-050-T15,23,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-ANALOGI-T15-24-027,HOTS-050-T15,24,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Bahaya,,,5,,,110,OK
+CPNS-HOTS-TIU-FIGURAL-T15-25-048,HOTS-050-T15,25,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,16,,,5,,,153,OK
+CPNS-HOTS-TIU-ANALOGI-T15-26-028,HOTS-050-T15,26,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Panas,,,5,,,105,OK
+CPNS-HOTS-TIU-MAKNA-T15-27-024,HOTS-050-T15,27,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Pertentangan dengan harapan umum,,,5,,,56,OK
+CPNS-HOTS-TIU-FIGURAL-T15-28-049,HOTS-050-T15,28,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kiri atas,,,5,,,170,OK
+CPNS-HOTS-TIU-DERET-T15-29-037,HOTS-050-T15,29,TIU,TIU-DERET,SINGLE_CHOICE,B,729,,,5,,,47,OK
+CPNS-HOTS-TIU-BACAAN-T15-30-060,HOTS-050-T15,30,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Merancang pelatihan berbasis studi kasus dan rotasi tugas agar pekerja melatih penalaran,,,5,,,98,OK
+CPNS-HOTS-TIU-DERET-T15-31-038,HOTS-050-T15,31,TIU,TIU-DERET,SINGLE_CHOICE,A,225,,,5,,,62,OK
+CPNS-HOTS-TIU-BACAAN-T15-32-061,HOTS-050-T15,32,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Konservasi bertahan bila disertai alternatif penghidupan dan kesepakatan warga,,,5,,,92,OK
+CPNS-HOTS-TIU-ARITMATIKA-T15-33-026,HOTS-050-T15,33,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,C,1621,,,5,,,132,OK
+CPNS-HOTS-TIU-SILOGISME-T15-34-034,HOTS-050-T15,34,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Rina menggunakan kriteria penilaian.,,,5,,,162,OK
+CPNS-HOTS-TIU-SILOGISME-T15-35-035,HOTS-050-T15,35,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,kriteria penilaian pada berkas tersebut lengkap.,,,5,,,251,OK
+CPNS-HOTS-TIU-ARITMATIKA-T15-36-027,HOTS-050-T15,36,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1438,,,5,,,134,OK
+CPNS-HOTS-TIU-ANALOGI-T15-37-029,HOTS-050-T15,37,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Menulis,,,5,,,111,OK
+CPNS-HOTS-TIU-SILOGISME-T15-38-036,HOTS-050-T15,38,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Sebagian pengusul memahami kriteria penilaian bila mereka penilai.,,,5,,,199,OK
+CPNS-HOTS-TIU-DATA-T15-39-021,HOTS-050-T15,39,TIU,TIU-DATA,SINGLE_CHOICE,D,16.5,,,5,,,209,OK
+CPNS-HOTS-TIU-PROPORSI-T15-40-015,HOTS-050-T15,40,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp136000,,,5,,,97,OK
+CPNS-HOTS-TKP-KERJASAMA-T15-41-027,HOTS-050-T15,41,TKP,TKP-KERJASAMA,TKP,D,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,4|1|3|5|2,Skor 4|Skor 1|Skor 3|Skor 5|Skor 2,118,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T15-42-019,HOTS-050-T15,42,TKP,TKP-KEPUTUSAN,TKP,E,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,2|3|1|4|5,Skor 2|Skor 3|Skor 1|Skor 4|Skor 5,150,OK
+CPNS-HOTS-TKP-KERJASAMA-T15-43-028,HOTS-050-T15,43,TKP,TKP-KERJASAMA,TKP,C,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,1|2|5|4|3,Skor 1|Skor 2|Skor 5|Skor 4|Skor 3,121,OK
+CPNS-HOTS-TKP-ETOS-T15-44-028,HOTS-050-T15,44,TKP,TKP-ETOS,TKP,A,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,5|4|3|1|2,Skor 5|Skor 4|Skor 3|Skor 1|Skor 2,118,OK
+CPNS-HOTS-TKP-INTEGRITAS-T15-45-032,HOTS-050-T15,45,TKP,TKP-INTEGRITAS,TKP,B,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,1|5|2|3|4,Skor 1|Skor 5|Skor 2|Skor 3|Skor 4,151,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T15-46-020,HOTS-050-T15,46,TKP,TKP-KEPUTUSAN,TKP,C,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,1|2|5|4|3,Skor 1|Skor 2|Skor 5|Skor 4|Skor 3,102,OK
+CPNS-HOTS-TKP-KERJASAMA-T15-47-029,HOTS-050-T15,47,TKP,TKP-KERJASAMA,TKP,E,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,3|1|2|4|5,Skor 3|Skor 1|Skor 2|Skor 4|Skor 5,126,OK
+CPNS-HOTS-TKP-INTEGRITAS-T15-48-033,HOTS-050-T15,48,TKP,TKP-INTEGRITAS,TKP,B,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,3|5|1|2|4,Skor 3|Skor 5|Skor 1|Skor 2|Skor 4,157,OK
+CPNS-HOTS-TKP-PELAYANAN-T15-49-026,HOTS-050-T15,49,TKP,TKP-PELAYANAN,TKP,A,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,5|3|2|4|1,Skor 5|Skor 3|Skor 2|Skor 4|Skor 1,148,OK
+CPNS-HOTS-TKP-PELAYANAN-T15-50-027,HOTS-050-T15,50,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,1|3|4|5|2,Skor 1|Skor 3|Skor 4|Skor 5|Skor 2,165,OK
+CPNS-HOTS-TWK-NAS-T16-01-042,HOTS-050-T16,1,TWK,TWK-NAS,SINGLE_CHOICE,A,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-UUD-T16-02-073,HOTS-050-T16,2,TWK,TWK-UUD,SINGLE_CHOICE,A,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T16-03-044,HOTS-050-T16,3,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-UUD-T16-04-074,HOTS-050-T16,4,TWK,TWK-UUD,SINGLE_CHOICE,C,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-NAS-T16-05-043,HOTS-050-T16,5,TWK,TWK-NAS,SINGLE_CHOICE,E,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-NAS-T16-06-044,HOTS-050-T16,6,TWK,TWK-NAS,SINGLE_CHOICE,D,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TWK-UUD-T16-07-075,HOTS-050-T16,7,TWK,TWK-UUD,SINGLE_CHOICE,E,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-PAN-T16-08-054,HOTS-050-T16,8,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-UUD-T16-09-076,HOTS-050-T16,9,TWK,TWK-UUD,SINGLE_CHOICE,B,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T16-10-055,HOTS-050-T16,10,TWK,TWK-PAN,SINGLE_CHOICE,C,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-PEMDA-T16-11-045,HOTS-050-T16,11,TWK,TWK-PEMDA,SINGLE_CHOICE,D,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-BTK-T16-12-032,HOTS-050-T16,12,TWK,TWK-BTK,SINGLE_CHOICE,E,Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua,,,5,,,138,OK
+CPNS-HOTS-TWK-PKN-T16-13-030,HOTS-050-T16,13,TWK,TWK-PKN,SINGLE_CHOICE,A,Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu,,,5,,,133,OK
+CPNS-HOTS-TWK-PKN-T16-14-031,HOTS-050-T16,14,TWK,TWK-PKN,SINGLE_CHOICE,D,Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban,,,5,,,126,OK
+CPNS-HOTS-TWK-PEMDA-T16-15-046,HOTS-050-T16,15,TWK,TWK-PEMDA,SINGLE_CHOICE,D,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-NAS-T16-16-045,HOTS-050-T16,16,TWK,TWK-NAS,SINGLE_CHOICE,C,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-PEMDA-T16-17-047,HOTS-050-T16,17,TWK,TWK-PEMDA,SINGLE_CHOICE,E,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-PEMDA-T16-18-048,HOTS-050-T16,18,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-NAS-T16-19-046,HOTS-050-T16,19,TWK,TWK-NAS,SINGLE_CHOICE,C,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-NAS-T16-20-047,HOTS-050-T16,20,TWK,TWK-NAS,SINGLE_CHOICE,D,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TIU-ANALOGI-T16-21-030,HOTS-050-T16,21,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Kendaraan,,,5,,,114,OK
+CPNS-HOTS-TIU-SILOGISME-T16-22-037,HOTS-050-T16,22,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Sebagian mahasiswa praktik menguasai prosedur keselamatan pasien.,,,5,,,196,OK
+CPNS-HOTS-TIU-ARITMATIKA-T16-23-028,HOTS-050-T16,23,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,1497,,,5,,,134,OK
+CPNS-HOTS-TIU-DERET-T16-24-039,HOTS-050-T16,24,TIU,TIU-DERET,SINGLE_CHOICE,D,36,,,5,,,53,OK
+CPNS-HOTS-TIU-ANALOGI-T16-25-031,HOTS-050-T16,25,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Dapur,,,5,,,114,OK
+CPNS-HOTS-TIU-SILOGISME-T16-26-038,HOTS-050-T16,26,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Tidak ada peserta mahasiswa praktik yang mengabaikan prosedur keselamatan pasien.,,,5,,,213,OK
+CPNS-HOTS-TIU-BACAAN-T16-27-062,HOTS-050-T16,27,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Penangkapan gelap karena warga tetap butuh penghasilan,,,5,,,76,OK
+CPNS-HOTS-TIU-DERET-T16-28-040,HOTS-050-T16,28,TIU,TIU-DERET,SINGLE_CHOICE,D,75,,,5,,,69,OK
+CPNS-HOTS-TIU-DERET-T16-29-041,HOTS-050-T16,29,TIU,TIU-DERET,SINGLE_CHOICE,E,76,,,5,,,92,OK
+CPNS-HOTS-TIU-DERET-T16-30-042,HOTS-050-T16,30,TIU,TIU-DERET,SINGLE_CHOICE,C,160,,,5,,,47,OK
+CPNS-HOTS-TIU-DERET-T16-31-043,HOTS-050-T16,31,TIU,TIU-DERET,SINGLE_CHOICE,B,250,,,5,,,64,OK
+CPNS-HOTS-TIU-SILOGISME-T16-32-039,HOTS-050-T16,32,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian mahasiswa praktik bukan perawat yang lulus orientasi.,,,5,,,188,OK
+CPNS-HOTS-TIU-BACAAN-T16-33-063,HOTS-050-T16,33,TIU,TIU-BACAAN,SINGLE_CHOICE,C,"Pekerjaan sementara, pelatihan pengolahan hasil, dan kepastian pasar",,,5,,,72,OK
+CPNS-HOTS-TIU-SILOGISME-T16-34-040,HOTS-050-T16,34,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Rina menggunakan prosedur keselamatan pasien.,,,5,,,171,OK
+CPNS-HOTS-TIU-BACAAN-T16-35-064,HOTS-050-T16,35,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Warga akan mematuhi larangan bila kebutuhan penghasilan tetap terpenuhi,,,5,,,87,OK
+CPNS-HOTS-TIU-DATA-T16-36-022,HOTS-050-T16,36,TIU,TIU-DATA,SINGLE_CHOICE,C,67.5,,,5,,,206,OK
+CPNS-HOTS-TIU-BACAAN-T16-37-065,HOTS-050-T16,37,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Daerah dengan kompensasi dan pelatihan tetap gagal memulihkan stok karena pencemaran industri,,,5,,,101,OK
+CPNS-HOTS-TIU-PROPORSI-T16-38-016,HOTS-050-T16,38,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp175000,,,5,,,97,OK
+CPNS-HOTS-TIU-ANALOGI-T16-39-032,HOTS-050-T16,39,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Pintu,,,5,,,103,OK
+CPNS-HOTS-TIU-BACAAN-T16-40-066,HOTS-050-T16,40,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Memahaminya sebagai wajar bila tidak ada alternatif penghidupan,,,5,,,82,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-41-028,HOTS-050-T16,41,TKP,TKP-PELAYANAN,TKP,D,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,3|2|4|5|1,Skor 3|Skor 2|Skor 4|Skor 5|Skor 1,157,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T16-42-021,HOTS-050-T16,42,TKP,TKP-KEPUTUSAN,TKP,D,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,3|4|2|5|1,Skor 3|Skor 4|Skor 2|Skor 5|Skor 1,136,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-43-029,HOTS-050-T16,43,TKP,TKP-PELAYANAN,TKP,C,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,3|1|5|4|2,Skor 3|Skor 1|Skor 5|Skor 4|Skor 2,173,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-44-030,HOTS-050-T16,44,TKP,TKP-PELAYANAN,TKP,B,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,2|5|1|4|3,Skor 2|Skor 5|Skor 1|Skor 4|Skor 3,153,OK
+CPNS-HOTS-TKP-KERJASAMA-T16-45-030,HOTS-050-T16,45,TKP,TKP-KERJASAMA,TKP,A,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,5|2|4|1|3,Skor 5|Skor 2|Skor 4|Skor 1|Skor 3,140,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-46-031,HOTS-050-T16,46,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,4|3|1|2|5,Skor 4|Skor 3|Skor 1|Skor 2|Skor 5,148,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T16-47-022,HOTS-050-T16,47,TKP,TKP-KEPUTUSAN,TKP,B,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,1|5|2|4|3,Skor 1|Skor 5|Skor 2|Skor 4|Skor 3,111,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-48-032,HOTS-050-T16,48,TKP,TKP-PELAYANAN,TKP,A,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,165,OK
+CPNS-HOTS-TKP-PELAYANAN-T16-49-033,HOTS-050-T16,49,TKP,TKP-PELAYANAN,TKP,C,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,3|1|5|4|2,Skor 3|Skor 1|Skor 5|Skor 4|Skor 2,157,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T16-50-014,HOTS-050-T16,50,TKP,TKP-TEKNOLOGI,TKP,E,"Melaporkan kelemahan akses kepada pengelola sistem, membatasi penggunaan data tersebut, dan tidak menyebarkannya",5,5,5,4|2|3|1|5,Skor 4|Skor 2|Skor 3|Skor 1|Skor 5,108,OK
+CPNS-HOTS-TWK-PAN-T17-01-056,HOTS-050-T17,1,TWK,TWK-PAN,SINGLE_CHOICE,D,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-PEMDA-T17-02-049,HOTS-050-T17,2,TWK,TWK-PEMDA,SINGLE_CHOICE,C,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-PEMDA-T17-03-050,HOTS-050-T17,3,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-BTK-T17-04-033,HOTS-050-T17,4,TWK,TWK-BTK,SINGLE_CHOICE,B,"Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",,,5,,,153,OK
+CPNS-HOTS-TWK-UUD-T17-05-077,HOTS-050-T17,5,TWK,TWK-UUD,SINGLE_CHOICE,C,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-UUD-T17-06-078,HOTS-050-T17,6,TWK,TWK-UUD,SINGLE_CHOICE,C,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T17-07-057,HOTS-050-T17,7,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-UUD-T17-08-079,HOTS-050-T17,8,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-TANTANGAN-T17-09-032,HOTS-050-T17,9,TWK,TWK-TANTANGAN,SINGLE_CHOICE,D,"Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",,,5,,,115,OK
+CPNS-HOTS-TWK-PEMDA-T17-10-051,HOTS-050-T17,10,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-NAS-T17-11-048,HOTS-050-T17,11,TWK,TWK-NAS,SINGLE_CHOICE,D,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-NAS-T17-12-049,HOTS-050-T17,12,TWK,TWK-NAS,SINGLE_CHOICE,D,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-NAS-T17-13-050,HOTS-050-T17,13,TWK,TWK-NAS,SINGLE_CHOICE,C,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-PKN-T17-14-032,HOTS-050-T17,14,TWK,TWK-PKN,SINGLE_CHOICE,A,"Menambahkan materi keamanan data, pengenalan modus penipuan, dan kanal bantuan pelaporan",,,5,,,125,OK
+CPNS-HOTS-TWK-TANTANGAN-T17-15-033,HOTS-050-T17,15,TWK,TWK-TANTANGAN,SINGLE_CHOICE,B,"Memverifikasi fakta, menyampaikan klarifikasi resmi berbasis data, dan menyediakan kanal tanya jawab warga",,,5,,,106,OK
+CPNS-HOTS-TWK-BTK-T17-16-034,HOTS-050-T17,16,TWK,TWK-BTK,SINGLE_CHOICE,B,"Teguran tidak tepat bila hanya karena bahasa daerah; yang perlu dibenahi adalah cara berkomunikasi, bukan identitas bahasanya",,,5,,,139,OK
+CPNS-HOTS-TWK-NAS-T17-17-051,HOTS-050-T17,17,TWK,TWK-NAS,SINGLE_CHOICE,E,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-UUD-T17-18-080,HOTS-050-T17,18,TWK,TWK-UUD,SINGLE_CHOICE,E,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-PEMDA-T17-19-052,HOTS-050-T17,19,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-NAS-T17-20-052,HOTS-050-T17,20,TWK,TWK-NAS,SINGLE_CHOICE,A,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TIU-PROPORSI-T17-21-017,HOTS-050-T17,21,TIU,TIU-PROPORSI,SINGLE_CHOICE,E,Rp72000,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T17-22-029,HOTS-050-T17,22,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,C,1652,,,5,,,132,OK
+CPNS-HOTS-TIU-BACAAN-T17-23-067,HOTS-050-T17,23,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Bergantung pada dukungan,,,5,,,63,OK
+CPNS-HOTS-TIU-SILOGISME-T17-24-041,HOTS-050-T17,24,TIU,TIU-SILOGISME,SINGLE_CHOICE,C,prosedur keselamatan pasien pada berkas tersebut lengkap.,,,5,,,260,OK
+CPNS-HOTS-TIU-SILOGISME-T17-25-042,HOTS-050-T17,25,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian mahasiswa praktik memahami prosedur keselamatan pasien bila mereka perawat.,,,5,,,217,OK
+CPNS-HOTS-TIU-SILOGISME-T17-26-043,HOTS-050-T17,26,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian petugas loket menguasai perlindungan data pribadi.,,,5,,,190,OK
+CPNS-HOTS-TIU-MAKNA-T17-27-025,HOTS-050-T17,27,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Besarnya anggaran bukan penentu utama keberhasilan program,,,5,,,69,OK
+CPNS-HOTS-TIU-BACAAN-T17-28-068,HOTS-050-T17,28,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Konservasi hanya memerlukan pengawasan ketat tanpa kesepakatan warga,,,5,,,88,OK
+CPNS-HOTS-TIU-MAKNA-T17-29-026,HOTS-050-T17,29,TIU,TIU-MAKNA,SINGLE_CHOICE,D,Ada laporan terverifikasi yang tidak disetujui,,,5,,,103,OK
+CPNS-HOTS-TIU-ANALOGI-T17-30-033,HOTS-050-T17,30,TIU,TIU-ANALOGI,SINGLE_CHOICE,A,Kerusakan,,,5,,,121,OK
+CPNS-HOTS-TIU-PROPORSI-T17-31-018,HOTS-050-T17,31,TIU,TIU-PROPORSI,SINGLE_CHOICE,E,Rp111000,,,5,,,95,OK
+CPNS-HOTS-TIU-PROPORSI-T17-32-019,HOTS-050-T17,32,TIU,TIU-PROPORSI,SINGLE_CHOICE,B,Rp152000,,,5,,,95,OK
+CPNS-HOTS-TIU-SILOGISME-T17-33-044,HOTS-050-T17,33,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Tidak ada peserta petugas loket yang mengabaikan perlindungan data pribadi.,,,5,,,207,OK
+CPNS-HOTS-TIU-FIGURAL-T17-34-050,HOTS-050-T17,34,TIU,TIU-FIGURAL,SINGLE_CHOICE,B,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-FIGURAL-T17-35-051,HOTS-050-T17,35,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,12,,,5,,,153,OK
+CPNS-HOTS-TIU-FIGURAL-T17-36-052,HOTS-050-T17,36,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kiri bawah,,,5,,,171,OK
+CPNS-HOTS-TIU-DERET-T17-37-044,HOTS-050-T17,37,TIU,TIU-DERET,SINGLE_CHOICE,D,25,,,5,,,53,OK
+CPNS-HOTS-TIU-ARITMATIKA-T17-38-030,HOTS-050-T17,38,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,1763,,,5,,,132,OK
+CPNS-HOTS-TIU-ANALOGI-T17-39-034,HOTS-050-T17,39,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Kalimat,,,5,,,108,OK
+CPNS-HOTS-TIU-SILOGISME-T17-40-045,HOTS-050-T17,40,TIU,TIU-SILOGISME,SINGLE_CHOICE,A,Sebagian petugas loket bukan pengelola yang mengikuti pelatihan data.,,,5,,,195,OK
+CPNS-HOTS-TKP-PELAYANAN-T17-41-034,HOTS-050-T17,41,TKP,TKP-PELAYANAN,TKP,D,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,1|4|3|5|2,Skor 1|Skor 4|Skor 3|Skor 5|Skor 2,173,OK
+CPNS-HOTS-TKP-ETOS-T17-42-029,HOTS-050-T17,42,TKP,TKP-ETOS,TKP,A,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,5|2|1|4|3,Skor 5|Skor 2|Skor 1|Skor 4|Skor 3,124,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T17-43-023,HOTS-050-T17,43,TKP,TKP-KEPUTUSAN,TKP,C,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,4|1|5|3|2,Skor 4|Skor 1|Skor 5|Skor 3|Skor 2,113,OK
+CPNS-HOTS-TKP-ETOS-T17-44-030,HOTS-050-T17,44,TKP,TKP-ETOS,TKP,D,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,2|3|1|5|4,Skor 2|Skor 3|Skor 1|Skor 5|Skor 4,124,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T17-45-024,HOTS-050-T17,45,TKP,TKP-KEPUTUSAN,TKP,C,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,2|1|5|3|4,Skor 2|Skor 1|Skor 5|Skor 3|Skor 4,150,OK
+CPNS-HOTS-TKP-KERJASAMA-T17-46-031,HOTS-050-T17,46,TKP,TKP-KERJASAMA,TKP,E,"Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",5,5,5,1|2|4|3|5,Skor 1|Skor 2|Skor 4|Skor 3|Skor 5,119,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T17-47-015,HOTS-050-T17,47,TKP,TKP-TEKNOLOGI,TKP,E,"Menyampaikan data sementara dengan label jelas, menyebutkan batas validitasnya, dan mengirim versi final setelah tervalidasi",5,5,5,1|3|2|4|5,Skor 1|Skor 3|Skor 2|Skor 4|Skor 5,119,OK
+CPNS-HOTS-TKP-ETOS-T17-48-031,HOTS-050-T17,48,TKP,TKP-ETOS,TKP,A,"Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,139,OK
+CPNS-HOTS-TKP-INTEGRITAS-T17-49-034,HOTS-050-T17,49,TKP,TKP-INTEGRITAS,TKP,B,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,1|5|4|3|2,Skor 1|Skor 5|Skor 4|Skor 3|Skor 2,170,OK
+CPNS-HOTS-TKP-INTEGRITAS-T17-50-035,HOTS-050-T17,50,TKP,TKP-INTEGRITAS,TKP,B,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,1|5|3|4|2,Skor 1|Skor 5|Skor 3|Skor 4|Skor 2,140,OK
+CPNS-HOTS-TWK-UUD-T18-01-081,HOTS-050-T18,1,TWK,TWK-UUD,SINGLE_CHOICE,B,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T18-02-053,HOTS-050-T18,2,TWK,TWK-PEMDA,SINGLE_CHOICE,D,"Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",,,5,,,116,OK
+CPNS-HOTS-TWK-NAS-T18-03-053,HOTS-050-T18,3,TWK,TWK-NAS,SINGLE_CHOICE,A,Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku,,,5,,,133,OK
+CPNS-HOTS-TWK-TANTANGAN-T18-04-034,HOTS-050-T18,4,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,Bermanfaat bila disertai dialog dan aturan yang menyetarakan semua kelompok,,,5,,,115,OK
+CPNS-HOTS-TWK-PKN-T18-05-033,HOTS-050-T18,5,TWK,TWK-PKN,SINGLE_CHOICE,A,Melaporkan melalui kanal pengaduan resmi dengan bukti yang dimiliki,,,5,,,119,OK
+CPNS-HOTS-TWK-UUD-T18-06-082,HOTS-050-T18,6,TWK,TWK-UUD,SINGLE_CHOICE,B,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T18-07-058,HOTS-050-T18,7,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-PEMDA-T18-08-054,HOTS-050-T18,8,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Publikasi dapat dilakukan bertahap selama tahun anggaran agar pengawasan masyarakat berjalan efektif,,,5,,,122,OK
+CPNS-HOTS-TWK-BTK-T18-09-035,HOTS-050-T18,9,TWK,TWK-BTK,SINGLE_CHOICE,D,Memisahkan kritik kebijakan yang sah dari ujaran kebencian dan menindak yang melanggar hukum,,,5,,,133,OK
+CPNS-HOTS-TWK-PAN-T18-10-059,HOTS-050-T18,10,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-PEMDA-T18-11-055,HOTS-050-T18,11,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Perlu evaluasi kewajaran harga dan persaingan usaha, serta pembukaan kesempatan bagi penyedia lain",,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T18-12-083,HOTS-050-T18,12,TWK,TWK-UUD,SINGLE_CHOICE,A,DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku,,,5,,,142,OK
+CPNS-HOTS-TWK-TANTANGAN-T18-13-035,HOTS-050-T18,13,TWK,TWK-TANTANGAN,SINGLE_CHOICE,E,"Pencadangan data, pemantauan akses, dan prosedur tanggap insiden yang diuji",,,5,,,143,OK
+CPNS-HOTS-TWK-PAN-T18-14-060,HOTS-050-T18,14,TWK,TWK-PAN,SINGLE_CHOICE,B,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-PAN-T18-15-061,HOTS-050-T18,15,TWK,TWK-PAN,SINGLE_CHOICE,E,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-UUD-T18-16-084,HOTS-050-T18,16,TWK,TWK-UUD,SINGLE_CHOICE,B,Peraturan tersebut tidak dapat diberlakukan karena bertentangan dengan norma yang lebih tinggi,,,5,,,135,OK
+CPNS-HOTS-TWK-PAN-T18-17-062,HOTS-050-T18,17,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-PKN-T18-18-034,HOTS-050-T18,18,TWK,TWK-PKN,SINGLE_CHOICE,C,Memberikan izin dengan pengaturan waktu dan jalur agar hak menyampaikan pendapat dan akses layanan tetap terpenuhi,,,5,,,120,OK
+CPNS-HOTS-TWK-PAN-T18-19-063,HOTS-050-T18,19,TWK,TWK-PAN,SINGLE_CHOICE,D,Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen,,,5,,,153,OK
+CPNS-HOTS-TWK-BTK-T18-20-036,HOTS-050-T18,20,TWK,TWK-BTK,SINGLE_CHOICE,D,Mengakomodasi usulan dengan jadwal dan anggaran yang adil bagi semua kelompok,,,5,,,127,OK
+CPNS-HOTS-TIU-ANALOGI-T18-21-035,HOTS-050-T18,21,TIU,TIU-ANALOGI,SINGLE_CHOICE,B,Mendiagnosis,,,5,,,124,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-22-031,HOTS-050-T18,22,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,B,1540,,,5,,,134,OK
+CPNS-HOTS-TIU-DATA-T18-23-023,HOTS-050-T18,23,TIU,TIU-DATA,SINGLE_CHOICE,C,120.0,,,5,,,204,OK
+CPNS-HOTS-TIU-BACAAN-T18-24-069,HOTS-050-T18,24,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Kebijakan konservasi perlu dirancang bersama warga dengan jaminan penghidupan,,,5,,,76,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-25-032,HOTS-050-T18,25,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,A,1602,,,5,,,134,OK
+CPNS-HOTS-TIU-SILOGISME-T18-26-046,HOTS-050-T18,26,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Rina menggunakan perlindungan data pribadi.,,,5,,,169,OK
+CPNS-HOTS-TIU-DATA-T18-27-024,HOTS-050-T18,27,TIU,TIU-DATA,SINGLE_CHOICE,A,533.3,,,5,,,210,OK
+CPNS-HOTS-TIU-FIGURAL-T18-28-053,HOTS-050-T18,28,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-29-033,HOTS-050-T18,29,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1932,,,5,,,132,OK
+CPNS-HOTS-TIU-ANALOGI-T18-30-036,HOTS-050-T18,30,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Wilayah,,,5,,,113,OK
+CPNS-HOTS-TIU-DATA-T18-31-025,HOTS-050-T18,31,TIU,TIU-DATA,SINGLE_CHOICE,E,3.3,,,5,,,202,OK
+CPNS-HOTS-TIU-SILOGISME-T18-32-047,HOTS-050-T18,32,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,perlindungan data pribadi pada berkas tersebut lengkap.,,,5,,,258,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-33-034,HOTS-050-T18,33,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,C,2033,,,5,,,134,OK
+CPNS-HOTS-TIU-FIGURAL-T18-34-054,HOTS-050-T18,34,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,16,,,5,,,153,OK
+CPNS-HOTS-TIU-FIGURAL-T18-35-055,HOTS-050-T18,35,TIU,TIU-FIGURAL,SINGLE_CHOICE,A,kanan bawah,,,5,,,172,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-36-035,HOTS-050-T18,36,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,C,1860,,,5,,,134,OK
+CPNS-HOTS-TIU-ARITMATIKA-T18-37-036,HOTS-050-T18,37,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,1921,,,5,,,134,OK
+CPNS-HOTS-TIU-MAKNA-T18-38-027,HOTS-050-T18,38,TIU,TIU-MAKNA,SINGLE_CHOICE,E,Sebagian besar penumpang tetap memakai angkutan umum meski layanan belum membaik,,,5,,,78,OK
+CPNS-HOTS-TIU-FIGURAL-T18-39-056,HOTS-050-T18,39,TIU,TIU-FIGURAL,SINGLE_CHOICE,D,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-FIGURAL-T18-40-057,HOTS-050-T18,40,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,12,,,5,,,153,OK
+CPNS-HOTS-TKP-KERJASAMA-T18-41-032,HOTS-050-T18,41,TKP,TKP-KERJASAMA,TKP,B,"Membuka ruang masukan, menjelaskan batas kewenangan, dan menyepakati peran serta tenggat bersama",5,5,5,2|5|1|4|3,Skor 2|Skor 5|Skor 1|Skor 4|Skor 3,118,OK
+CPNS-HOTS-TKP-PELAYANAN-T18-42-035,HOTS-050-T18,42,TKP,TKP-PELAYANAN,TKP,D,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,2|4|1|5|3,Skor 2|Skor 4|Skor 1|Skor 5|Skor 3,153,OK
+CPNS-HOTS-TKP-PELAYANAN-T18-43-036,HOTS-050-T18,43,TKP,TKP-PELAYANAN,TKP,C,"Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",5,5,5,1|4|5|3|2,Skor 1|Skor 4|Skor 5|Skor 3|Skor 2,148,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T18-44-025,HOTS-050-T18,44,TKP,TKP-KEPUTUSAN,TKP,A,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,5|1|3|4|2,Skor 5|Skor 1|Skor 3|Skor 4|Skor 2,102,OK
+CPNS-HOTS-TKP-INTEGRITAS-T18-45-036,HOTS-050-T18,45,TKP,TKP-INTEGRITAS,TKP,D,"Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",5,5,5,1|2|3|5|4,Skor 1|Skor 2|Skor 3|Skor 5|Skor 4,230,OK
+CPNS-HOTS-TKP-ETOS-T18-46-032,HOTS-050-T18,46,TKP,TKP-ETOS,TKP,E,"Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim",5,5,5,1|2|3|4|5,Skor 1|Skor 2|Skor 3|Skor 4|Skor 5,109,OK
+CPNS-HOTS-TKP-ETOS-T18-47-033,HOTS-050-T18,47,TKP,TKP-ETOS,TKP,E,"Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",5,5,5,2|1|4|3|5,Skor 2|Skor 1|Skor 4|Skor 3|Skor 5,118,OK
+CPNS-HOTS-TKP-ETOS-T18-48-034,HOTS-050-T18,48,TKP,TKP-ETOS,TKP,B,Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban,5,5,5,2|5|1|4|3,Skor 2|Skor 5|Skor 1|Skor 4|Skor 3,124,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T18-49-026,HOTS-050-T18,49,TKP,TKP-KEPUTUSAN,TKP,A,"Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",5,5,5,5|1|2|4|3,Skor 5|Skor 1|Skor 2|Skor 4|Skor 3,136,OK
+CPNS-HOTS-TKP-PELAYANAN-T18-50-037,HOTS-050-T18,50,TKP,TKP-PELAYANAN,TKP,C,"Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar",5,5,5,3|4|5|1|2,Skor 3|Skor 4|Skor 5|Skor 1|Skor 2,165,OK
+CPNS-HOTS-TWK-NAS-T19-01-054,HOTS-050-T19,1,TWK,TWK-NAS,SINGLE_CHOICE,D,Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter,,,5,,,140,OK
+CPNS-HOTS-TWK-PKN-T19-02-035,HOTS-050-T19,2,TWK,TWK-PKN,SINGLE_CHOICE,E,Studi kasus disajikan tanpa data dan tanpa ruang menilai alternatif solusi,,,5,,,127,OK
+CPNS-HOTS-TWK-TANTANGAN-T19-03-036,HOTS-050-T19,3,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Melibatkan tokoh setempat, menjelaskan bukti ilmiah, dan membuka ruang tanya jawab tanpa stigma",,,5,,,130,OK
+CPNS-HOTS-TWK-PEMDA-T19-04-056,HOTS-050-T19,4,TWK,TWK-PEMDA,SINGLE_CHOICE,A,Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan,,,5,,,135,OK
+CPNS-HOTS-TWK-BTK-T19-05-037,HOTS-050-T19,5,TWK,TWK-BTK,SINGLE_CHOICE,B,Mengusulkan penyesuaian akomodasi yang wajar dan menyesuaikan lokasi rapat sementara,,,5,,,128,OK
+CPNS-HOTS-TWK-UUD-T19-06-085,HOTS-050-T19,6,TWK,TWK-UUD,SINGLE_CHOICE,A,"Mengoordinasikan urusan sesuai pembagian kewenangan, bukan membentuk lembaga yang tumpang tindih",,,5,,,132,OK
+CPNS-HOTS-TWK-PKN-T19-07-036,HOTS-050-T19,7,TWK,TWK-PKN,SINGLE_CHOICE,D,Menjelaskan bahwa kebersihan lingkungan adalah tanggung jawab bersama dan mengajak berpartisipasi sesuai kemampuan,,,5,,,142,OK
+CPNS-HOTS-TWK-PEMDA-T19-08-057,HOTS-050-T19,8,TWK,TWK-PEMDA,SINGLE_CHOICE,A,"Meninjau pembagian kewenangan, menyatukan alur layanan, dan menetapkan satu pintu dengan indikator waktu layanan",,,5,,,135,OK
+CPNS-HOTS-TWK-PEMDA-T19-09-058,HOTS-050-T19,9,TWK,TWK-PEMDA,SINGLE_CHOICE,B,Tidak memiliki dasar objektif sehingga berpotensi mengabaikan daerah dengan kebutuhan tertinggi,,,5,,,110,OK
+CPNS-HOTS-TWK-PKN-T19-10-037,HOTS-050-T19,10,TWK,TWK-PKN,SINGLE_CHOICE,B,Memverifikasi data ke sumber resmi dan menolak menyebarkan informasi yang belum terkonfirmasi,,,5,,,110,OK
+CPNS-HOTS-TWK-PKN-T19-11-038,HOTS-050-T19,11,TWK,TWK-PKN,SINGLE_CHOICE,E,Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu,,,5,,,133,OK
+CPNS-HOTS-TWK-BTK-T19-12-038,HOTS-050-T19,12,TWK,TWK-BTK,SINGLE_CHOICE,D,Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain,,,5,,,119,OK
+CPNS-HOTS-TWK-NAS-T19-13-055,HOTS-050-T19,13,TWK,TWK-NAS,SINGLE_CHOICE,C,Penolakan pajak tidak dapat dibenarkan; perbaikan layanan ditempuh melalui pengaduan dan pengawasan publik,,,5,,,158,OK
+CPNS-HOTS-TWK-NAS-T19-14-056,HOTS-050-T19,14,TWK,TWK-NAS,SINGLE_CHOICE,E,Menampilkan unsur budaya yang tidak menimbulkan perdebatan dan melibatkan tokoh masyarakat dalam penyaringan,,,5,,,139,OK
+CPNS-HOTS-TWK-TANTANGAN-T19-15-037,HOTS-050-T19,15,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,Menegakkan aturan secara proporsional sambil membuka dialog dan edukasi tentang makna simbol negara,,,5,,,106,OK
+CPNS-HOTS-TWK-TANTANGAN-T19-16-038,HOTS-050-T19,16,TWK,TWK-TANTANGAN,SINGLE_CHOICE,C,"Menarik daftar tersebut, mengumumkan data secara agregat, dan melindungi identitas penerima",,,5,,,116,OK
+CPNS-HOTS-TWK-PAN-T19-17-064,HOTS-050-T19,17,TWK,TWK-PAN,SINGLE_CHOICE,A,Menolak menandatangani laporan yang tidak benar dan melaporkan temuan melalui jalur resmi,,,5,,,152,OK
+CPNS-HOTS-TWK-BTK-T19-18-039,HOTS-050-T19,18,TWK,TWK-BTK,SINGLE_CHOICE,B,Diskriminatif karena kriteria yang tidak relevan harus dihapus dan seleksi didasarkan kebutuhan objektif,,,5,,,136,OK
+CPNS-HOTS-TWK-PEMDA-T19-19-059,HOTS-050-T19,19,TWK,TWK-PEMDA,SINGLE_CHOICE,E,Menguatkan kapasitas pelaporan dan menyusun jadwal pengendalian agar dana dapat dipakai sesuai syarat,,,5,,,142,OK
+CPNS-HOTS-TWK-TANTANGAN-T19-20-039,HOTS-050-T19,20,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,Mengembangkan sumber pasokan alternatif dan meningkatkan kapasitas produksi dalam negeri secara bertahap,,,5,,,125,OK
+CPNS-HOTS-TIU-MAKNA-T19-21-028,HOTS-050-T19,21,TIU,TIU-MAKNA,SINGLE_CHOICE,C,Kelompok pembanding memiliki karakteristik awal yang sebanding,,,5,,,79,OK
+CPNS-HOTS-TIU-BACAAN-T19-22-070,HOTS-050-T19,22,TIU,TIU-BACAAN,SINGLE_CHOICE,E,Menetapkan larangan bertahap sambil menyiapkan pekerjaan sementara dan pasar hasil olahan,,,5,,,72,OK
+CPNS-HOTS-TIU-SILOGISME-T19-23-048,HOTS-050-T19,23,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian petugas loket memahami perlindungan data pribadi bila mereka pengelola.,,,5,,,215,OK
+CPNS-HOTS-TIU-PROPORSI-T19-24-020,HOTS-050-T19,24,TIU,TIU-PROPORSI,SINGLE_CHOICE,C,Rp195000,,,5,,,97,OK
+CPNS-HOTS-TIU-BACAAN-T19-25-071,HOTS-050-T19,25,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Penilaian energi terbarukan perlu memuat biaya eksternal dan perencanaan transisi pekerja,,,5,,,69,OK
+CPNS-HOTS-TIU-DERET-T19-26-045,HOTS-050-T19,26,TIU,TIU-DERET,SINGLE_CHOICE,C,76,,,5,,,69,OK
+CPNS-HOTS-TIU-BACAAN-T19-27-072,HOTS-050-T19,27,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Biaya kesehatan akibat polusi dan penanganan perubahan iklim,,,5,,,44,OK
+CPNS-HOTS-TIU-PROPORSI-T19-28-021,HOTS-050-T19,28,TIU,TIU-PROPORSI,SINGLE_CHOICE,B,Rp80000,,,5,,,94,OK
+CPNS-HOTS-TIU-ANALOGI-T19-29-037,HOTS-050-T19,29,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Karat,,,5,,,107,OK
+CPNS-HOTS-TIU-PROPORSI-T19-30-022,HOTS-050-T19,30,TIU,TIU-PROPORSI,SINGLE_CHOICE,B,Rp123000,,,5,,,95,OK
+CPNS-HOTS-TIU-PROPORSI-T19-31-023,HOTS-050-T19,31,TIU,TIU-PROPORSI,SINGLE_CHOICE,D,Rp168000,,,5,,,97,OK
+CPNS-HOTS-TIU-DERET-T19-32-046,HOTS-050-T19,32,TIU,TIU-DERET,SINGLE_CHOICE,D,92,,,5,,,92,OK
+CPNS-HOTS-TIU-FIGURAL-T19-33-058,HOTS-050-T19,33,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,kanan atas,,,5,,,171,OK
+CPNS-HOTS-TIU-BACAAN-T19-34-073,HOTS-050-T19,34,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Karena biaya transisi ditanggung kelompok yang paling tidak siap,,,5,,,91,OK
+CPNS-HOTS-TIU-BACAAN-T19-35-074,HOTS-050-T19,35,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Biaya eksternal polusi dapat diestimasi secara cukup andal,,,5,,,93,OK
+CPNS-HOTS-TIU-ARITMATIKA-T19-36-037,HOTS-050-T19,36,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,2034,,,5,,,134,OK
+CPNS-HOTS-TIU-BACAAN-T19-37-075,HOTS-050-T19,37,TIU,TIU-BACAAN,SINGLE_CHOICE,B,Perhitungan biaya eksternal sangat tidak pasti sehingga tidak dapat dijadikan dasar kebijakan,,,5,,,104,OK
+CPNS-HOTS-TIU-ANALOGI-T19-38-038,HOTS-050-T19,38,TIU,TIU-ANALOGI,SINGLE_CHOICE,E,Laut,,,5,,,121,OK
+CPNS-HOTS-TIU-BACAAN-T19-39-076,HOTS-050-T19,39,TIU,TIU-BACAAN,SINGLE_CHOICE,D,Mendukung dengan syarat perhitungan biaya dan transisi dikelola adil,,,5,,,82,OK
+CPNS-HOTS-TIU-ANALOGI-T19-40-039,HOTS-050-T19,40,TIU,TIU-ANALOGI,SINGLE_CHOICE,D,Sakit,,,5,,,118,OK
+CPNS-HOTS-TKP-KERJASAMA-T19-41-033,HOTS-050-T19,41,TKP,TKP-KERJASAMA,TKP,E,"Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim",5,5,5,4|1|3|2|5,Skor 4|Skor 1|Skor 3|Skor 2|Skor 5,121,OK
+CPNS-HOTS-TKP-INTEGRITAS-T19-42-037,HOTS-050-T19,42,TKP,TKP-INTEGRITAS,TKP,D,"Menolak hadiah, mencatat tawaran tersebut, dan memproses berkas sesuai kelengkapan yang berlaku",5,5,5,3|4|1|5|2,Skor 3|Skor 4|Skor 1|Skor 5|Skor 2,151,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T19-43-027,HOTS-050-T19,43,TKP,TKP-KEPUTUSAN,TKP,D,Mengikuti prosedur yang berlaku sambil mengusulkan percepatan resmi dan menjelaskan situasi kepada warga,5,5,5,2|4|3|5|1,Skor 2|Skor 4|Skor 3|Skor 5|Skor 1,111,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T19-44-016,HOTS-050-T19,44,TKP,TKP-TEKNOLOGI,TKP,A,"Menginformasikan gangguan, memulihkan data dari cadangan, mencatat permohonan yang hilang, dan memberi kepastian waktu penyelesaian",5,5,5,5|1|4|2|3,Skor 5|Skor 1|Skor 4|Skor 2|Skor 3,113,OK
+CPNS-HOTS-TKP-ETOS-T19-45-035,HOTS-050-T19,45,TKP,TKP-ETOS,TKP,A,"Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja",5,5,5,5|3|2|4|1,Skor 5|Skor 3|Skor 2|Skor 4|Skor 1,124,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T19-46-017,HOTS-050-T19,46,TKP,TKP-TEKNOLOGI,TKP,C,"Tidak mengklik tautan, memverifikasi melalui kanal resmi, dan melaporkan surel tersebut ke tim keamanan informasi",5,5,5,2|4|5|1|3,Skor 2|Skor 4|Skor 5|Skor 1|Skor 3,133,OK
+CPNS-HOTS-TKP-PELAYANAN-T19-47-038,HOTS-050-T19,47,TKP,TKP-PELAYANAN,TKP,B,"Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",5,5,5,1|5|3|2|4,Skor 1|Skor 5|Skor 3|Skor 2|Skor 4,157,OK
+CPNS-HOTS-TKP-KERJASAMA-T19-48-034,HOTS-050-T19,48,TKP,TKP-KERJASAMA,TKP,B,"Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",5,5,5,4|5|1|3|2,Skor 4|Skor 5|Skor 1|Skor 3|Skor 2,126,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T19-49-018,HOTS-050-T19,49,TKP,TKP-TEKNOLOGI,TKP,C,"Menolak penggunaan kanal pribadi, menjelaskan risiko kebocoran data, dan mengusulkan kanal resmi yang disetujui organisasi",5,5,5,2|4|5|3|1,Skor 2|Skor 4|Skor 5|Skor 3|Skor 1,151,OK
+CPNS-HOTS-TKP-PELAYANAN-T19-50-039,HOTS-050-T19,50,TKP,TKP-PELAYANAN,TKP,E,"Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat",5,5,5,1|4|3|2|5,Skor 1|Skor 4|Skor 3|Skor 2|Skor 5,173,OK
+CPNS-HOTS-TWK-PKN-T20-01-039,HOTS-050-T20,1,TWK,TWK-PKN,SINGLE_CHOICE,C,Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban,,,5,,,126,OK
+CPNS-HOTS-TWK-NAS-T20-02-057,HOTS-050-T20,2,TWK,TWK-NAS,SINGLE_CHOICE,D,"Memilih penyedia lokal setelah menilai kualitas, total biaya, dan kemampuan pasok",,,5,,,201,OK
+CPNS-HOTS-TWK-PAN-T20-03-065,HOTS-050-T20,3,TWK,TWK-PAN,SINGLE_CHOICE,C,"Menegakkan kembali aturan antrean, menindak pelanggaran secara proporsional, dan membuka kanal pengaduan",,,5,,,135,OK
+CPNS-HOTS-TWK-TANTANGAN-T20-04-040,HOTS-050-T20,4,TWK,TWK-TANTANGAN,SINGLE_CHOICE,A,"Membuka kriteria dan data sasaran, mengevaluasi ketepatan penerima, serta memperbaiki mekanisme pengaduan",,,5,,,115,OK
+CPNS-HOTS-TWK-PAN-T20-05-066,HOTS-050-T20,5,TWK,TWK-PAN,SINGLE_CHOICE,B,"Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",,,5,,,156,OK
+CPNS-HOTS-TWK-NAS-T20-06-058,HOTS-050-T20,6,TWK,TWK-NAS,SINGLE_CHOICE,D,Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan,,,5,,,168,OK
+CPNS-HOTS-TWK-BTK-T20-07-040,HOTS-050-T20,7,TWK,TWK-BTK,SINGLE_CHOICE,A,Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua,,,5,,,138,OK
+CPNS-HOTS-TWK-PAN-T20-08-067,HOTS-050-T20,8,TWK,TWK-PAN,SINGLE_CHOICE,D,"Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar",,,5,,,128,OK
+CPNS-HOTS-TWK-NAS-T20-09-059,HOTS-050-T20,9,TWK,TWK-NAS,SINGLE_CHOICE,B,Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi,,,5,,,151,OK
+CPNS-HOTS-TWK-UUD-T20-10-086,HOTS-050-T20,10,TWK,TWK-UUD,SINGLE_CHOICE,D,Dasar konstitusional dan jenis produk hukum yang digunakan,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T20-11-068,HOTS-050-T20,11,TWK,TWK-PAN,SINGLE_CHOICE,C,"Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",,,5,,,118,OK
+CPNS-HOTS-TWK-UUD-T20-12-087,HOTS-050-T20,12,TWK,TWK-UUD,SINGLE_CHOICE,D,Mahkamah Agung,,,5,,,145,OK
+CPNS-HOTS-TWK-UUD-T20-13-088,HOTS-050-T20,13,TWK,TWK-UUD,SINGLE_CHOICE,C,"Pembahasan bersama untuk mencapai persetujuan; bila gagal, rancangan tidak disahkan pada masa sidang itu",,,5,,,130,OK
+CPNS-HOTS-TWK-PAN-T20-14-069,HOTS-050-T20,14,TWK,TWK-PAN,SINGLE_CHOICE,D,Menyediakan kanal layanan alternatif bagi warga tanpa ponsel dan memantau cakupan penerima,,,5,,,129,OK
+CPNS-HOTS-TWK-PAN-T20-15-070,HOTS-050-T20,15,TWK,TWK-PAN,SINGLE_CHOICE,E,"Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",,,5,,,147,OK
+CPNS-HOTS-TWK-PKN-T20-16-040,HOTS-050-T20,16,TWK,TWK-PKN,SINGLE_CHOICE,B,"Menambahkan materi keamanan data, pengenalan modus penipuan, dan kanal bantuan pelaporan",,,5,,,125,OK
+CPNS-HOTS-TWK-UUD-T20-17-089,HOTS-050-T20,17,TWK,TWK-UUD,SINGLE_CHOICE,E,"Tidak sesuai karena pembatasan hak harus berdasar hukum, proporsional, dan dapat dipertanggungjawabkan",,,5,,,138,OK
+CPNS-HOTS-TWK-UUD-T20-18-090,HOTS-050-T20,18,TWK,TWK-UUD,SINGLE_CHOICE,B,Mahkamah Konstitusi,,,5,,,138,OK
+CPNS-HOTS-TWK-PEMDA-T20-19-060,HOTS-050-T20,19,TWK,TWK-PEMDA,SINGLE_CHOICE,B,"Melakukan pembinaan dan koordinasi sesuai kewenangan, disertai evaluasi yang terdokumentasi",,,5,,,123,OK
+CPNS-HOTS-TWK-NAS-T20-20-060,HOTS-050-T20,20,TWK,TWK-NAS,SINGLE_CHOICE,B,"Mengajak perbaikan mutu produk disertai kanal pengaduan, bukan boikot yang mengancam pekerja",,,5,,,137,OK
+CPNS-HOTS-TIU-MAKNA-T20-21-029,HOTS-050-T20,21,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Menggeneralisasi hasil satu konteks tanpa memeriksa perbedaan kondisi,,,5,,,88,OK
+CPNS-HOTS-TIU-SILOGISME-T20-22-049,HOTS-050-T20,22,TIU,TIU-SILOGISME,SINGLE_CHOICE,E,Sebagian staf sekretariat menguasai tata kelola arsip.,,,5,,,185,OK
+CPNS-HOTS-TIU-BACAAN-T20-23-077,HOTS-050-T20,23,TIU,TIU-BACAAN,SINGLE_CHOICE,E,"Biaya yang ditanggung pihak lain, bukan pengelola pembangkit",,,5,,,75,OK
+CPNS-HOTS-TIU-ARITMATIKA-T20-24-038,HOTS-050-T20,24,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,2149,,,5,,,134,OK
+CPNS-HOTS-TIU-ANALOGI-T20-25-040,HOTS-050-T20,25,TIU,TIU-ANALOGI,SINGLE_CHOICE,C,Film,,,5,,,112,OK
+CPNS-HOTS-TIU-BACAAN-T20-26-078,HOTS-050-T20,26,TIU,TIU-BACAAN,SINGLE_CHOICE,C,Penolakan terhadap energi terbarukan murni karena teknologinya buruk,,,5,,,67,OK
+CPNS-HOTS-TIU-MAKNA-T20-27-030,HOTS-050-T20,27,TIU,TIU-MAKNA,SINGLE_CHOICE,A,Mengaitkan sebab yang salah pada akibat yang diamati,,,5,,,94,OK
+CPNS-HOTS-TIU-ARITMATIKA-T20-28-039,HOTS-050-T20,28,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,E,1918,,,5,,,134,OK
+CPNS-HOTS-TIU-ARITMATIKA-T20-29-040,HOTS-050-T20,29,TIU,TIU-ARITMATIKA,SINGLE_CHOICE,D,1983,,,5,,,134,OK
+CPNS-HOTS-TIU-DERET-T20-30-047,HOTS-050-T20,30,TIU,TIU-DERET,SINGLE_CHOICE,E,891,,,5,,,48,OK
+CPNS-HOTS-TIU-DERET-T20-31-048,HOTS-050-T20,31,TIU,TIU-DERET,SINGLE_CHOICE,A,275,,,5,,,64,OK
+CPNS-HOTS-TIU-BACAAN-T20-32-079,HOTS-050-T20,32,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Kebijakan energi perlu menilai biaya menyeluruh dan menyiapkan dukungan bagi pekerja terdampak,,,5,,,64,OK
+CPNS-HOTS-TIU-SILOGISME-T20-33-050,HOTS-050-T20,33,TIU,TIU-SILOGISME,SINGLE_CHOICE,B,Tidak ada peserta staf sekretariat yang mengabaikan tata kelola arsip.,,,5,,,202,OK
+CPNS-HOTS-TIU-DERET-T20-34-049,HOTS-050-T20,34,TIU,TIU-DERET,SINGLE_CHOICE,E,30,,,5,,,53,OK
+CPNS-HOTS-TIU-FIGURAL-T20-35-059,HOTS-050-T20,35,TIU,TIU-FIGURAL,SINGLE_CHOICE,E,kanan,,,5,,,148,OK
+CPNS-HOTS-TIU-PROPORSI-T20-36-024,HOTS-050-T20,36,TIU,TIU-PROPORSI,SINGLE_CHOICE,A,Rp215000,,,5,,,97,OK
+CPNS-HOTS-TIU-BACAAN-T20-37-080,HOTS-050-T20,37,TIU,TIU-BACAAN,SINGLE_CHOICE,A,Menyusun kajian biaya menyeluruh sambil menyiapkan pelatihan ulang bagi pekerja pembangkit fosil,,,5,,,78,OK
+CPNS-HOTS-TIU-PROPORSI-T20-38-025,HOTS-050-T20,38,TIU,TIU-PROPORSI,SINGLE_CHOICE,B,Rp88000,,,5,,,94,OK
+CPNS-HOTS-TIU-FIGURAL-T20-39-060,HOTS-050-T20,39,TIU,TIU-FIGURAL,SINGLE_CHOICE,C,16,,,5,,,153,OK
+CPNS-HOTS-TIU-DERET-T20-40-050,HOTS-050-T20,40,TIU,TIU-DERET,SINGLE_CHOICE,C,77,,,5,,,69,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T20-41-028,HOTS-050-T20,41,TKP,TKP-KEPUTUSAN,TKP,E,Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak,5,5,5,4|2|3|1|5,Skor 4|Skor 2|Skor 3|Skor 1|Skor 5,113,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T20-42-019,HOTS-050-T20,42,TKP,TKP-TEKNOLOGI,TKP,D,"Melaporkan kelemahan akses kepada pengelola sistem, membatasi penggunaan data tersebut, dan tidak menyebarkannya",5,5,5,3|4|1|5|2,Skor 3|Skor 4|Skor 1|Skor 5|Skor 2,108,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T20-43-029,HOTS-050-T20,43,TKP,TKP-KEPUTUSAN,TKP,B,"Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil",5,5,5,4|5|2|1|3,Skor 4|Skor 5|Skor 2|Skor 1|Skor 3,150,OK
+CPNS-HOTS-TKP-INTEGRITAS-T20-44-038,HOTS-050-T20,44,TKP,TKP-INTEGRITAS,TKP,A,"Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",5,5,5,5|3|1|4|2,Skor 5|Skor 3|Skor 1|Skor 4|Skor 2,157,OK
+CPNS-HOTS-TKP-INTEGRITAS-T20-45-039,HOTS-050-T20,45,TKP,TKP-INTEGRITAS,TKP,C,Menyampaikan konflik kepentingan dalam rapat dan mengusulkan peserta tersebut tidak ikut menilai,5,5,5,4|3|5|2|1,Skor 4|Skor 3|Skor 5|Skor 2|Skor 1,170,OK
+CPNS-HOTS-TKP-PELAYANAN-T20-46-040,HOTS-050-T20,46,TKP,TKP-PELAYANAN,TKP,E,"Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",5,5,5,4|3|2|1|5,Skor 4|Skor 3|Skor 2|Skor 1|Skor 5,153,OK
+CPNS-HOTS-TKP-TEKNOLOGI-T20-47-020,HOTS-050-T20,47,TKP,TKP-TEKNOLOGI,TKP,C,"Menyampaikan data sementara dengan label jelas, menyebutkan batas validitasnya, dan mengirim versi final setelah tervalidasi",5,5,5,3|1|5|2|4,Skor 3|Skor 1|Skor 5|Skor 2|Skor 4,119,OK
+CPNS-HOTS-TKP-KERJASAMA-T20-48-035,HOTS-050-T20,48,TKP,TKP-KERJASAMA,TKP,A,"Membicarakan peran baru secara terbuka, menjelaskan dasar penugasan, dan melibatkan pengalamannya dalam perencanaan",5,5,5,5|1|3|2|4,Skor 5|Skor 1|Skor 3|Skor 2|Skor 4,140,OK
+CPNS-HOTS-TKP-KEPUTUSAN-T20-49-030,HOTS-050-T20,49,TKP,TKP-KEPUTUSAN,TKP,B,"Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",5,5,5,4|5|2|1|3,Skor 4|Skor 5|Skor 2|Skor 1|Skor 3,102,OK
+CPNS-HOTS-TKP-INTEGRITAS-T20-50-040,HOTS-050-T20,50,TKP,TKP-INTEGRITAS,TKP,D,"Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",5,5,5,3|1|4|5|2,Skor 3|Skor 1|Skor 4|Skor 5|Skor 2,140,OK

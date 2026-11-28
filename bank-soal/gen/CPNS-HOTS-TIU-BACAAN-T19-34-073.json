@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T19-34-073",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 34,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Bacalah wacana berikut.\n\nPerdebatan energi terbarukan sering berhenti pada angka biaya awal yang lebih tinggi dibandingkan pembangkit fosil. Cara membaca angka itu perlu diperbaiki: biaya pembangkit fosil belum memuat biaya kesehatan akibat polusi dan biaya penanganan perubahan iklim. Bila biaya tersebut diperhitungkan, selisihnya menyempit dan pada beberapa wilayah terbalik. Persoalan berikutnya adalah transisi: pekerja di sektor fosil membutuhkan pelatihan ulang dan jaminan masa peralihan. Tanpa perencanaan itu, penolakan terhadap energi terbarukan menguat bukan karena teknologinya buruk, melainkan karena biaya transisi ditanggung kelompok yang paling tidak siap.\n\nMengapa penolakan terhadap energi terbarukan dapat menguat?",
+  "explanation": "Kalimat terakhir menyebut penyebabnya: beban transisi pada kelompok yang paling tidak siap.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Baca kalimat terakhir secara utuh"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Karena biaya transisi ditanggung kelompok yang paling tidak siap",
+    "B": "Karena biaya awal selalu lebih murah",
+    "C": "Karena pekerja menolak pelatihan ulang",
+    "D": "Karena polusi menurun drastis",
+    "E": "Karena teknologinya terbukti tidak bekerja"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

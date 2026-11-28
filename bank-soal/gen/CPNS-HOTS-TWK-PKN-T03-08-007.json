@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PKN-T03-08-007",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_code": "HOTS-050-T03",
+  "package_position": 8,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Warga di pemerintah kabupaten menolak membayar iuran sampah karena menilai petugas tidak memilah limbah. Mekanisme penyelesaian yang paling sesuai peran warga negara adalah ...",
+  "explanation": "Keberatan warga disalurkan melalui dialog dan kesepakatan standar layanan, bukan dengan menghentikan kewajiban secara sepihak.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.5",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Menuntut petugas secara pribadi",
+    "B": "Menyampaikan keberatan melalui forum warga dan bersama pemerintah menyepakati standar layanan serta kewajiban",
+    "C": "Berhenti membayar tanpa memberi tahu",
+    "D": "Membuang sampah ke lahan kosong",
+    "E": "Menunggu sampai layanan membaik tanpa menyampaikan keberatan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

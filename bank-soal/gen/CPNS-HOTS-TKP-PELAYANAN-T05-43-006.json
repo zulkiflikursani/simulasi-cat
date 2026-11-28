@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-T05-43-006",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T05",
+  "package_position": 43,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Warga datang ke loket bantuan sosial di pemerintah provinsi menjelang jam tutup. Petugas menyatakan sistem sudah ditutup dan meminta warga datang besok, padahal warga datang dari jauh. Tindakan paling tepat adalah ...",
+  "explanation": "Pelayanan yang baik menggabungkan kejujuran prosedural dengan solusi nyata bagi warga, disertai pencatatan agar janji layanan dapat ditindaklanjuti.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menjelaskan batas waktu sistem, memberikan prioritas antrean pada jam layanan berikutnya, dan mencatat kontak warga",
+    "B": "Mengalihkan warga ke petugas lain tanpa menjelaskan alasan",
+    "C": "Menerima berkas secara paksa tanpa memeriksa kelengkapan",
+    "D": "Menerima berkas dengan meminta biaya tambahan untuk layanan cepat",
+    "E": "Meminta warga datang besok tanpa prioritas atau kontak lanjutan"
+  },
+  "answer_key": {
+    "score_a": 5,
+    "score_b": 3,
+    "score_c": 2,
+    "score_d": 1,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 5: jujur soal batas sistem, memberi solusi konkret, dan mendokumentasikan.",
+    "B": "Skor 3: menghindari tanggung jawab dan memberatkan warga.",
+    "C": "Skor 2: melanggar prosedur dan berpotensi pungli.",
+    "D": "Skor 1: memungut biaya tidak resmi.",
+    "E": "Skor 4: jujur, tetapi tidak memberi solusi yang cukup."
+  }
+}

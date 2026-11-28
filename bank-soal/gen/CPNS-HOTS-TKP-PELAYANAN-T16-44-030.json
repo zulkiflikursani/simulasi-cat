@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-T16-44-030",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T16",
+  "package_position": 44,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Setelah layanan angkutan umum di dinas perhubungan daerah selesai, warga mengeluh bahwa dokumen yang diterima salah nama. Petugas yang menangani sudah pulang. Tindakan paling tepat adalah ...",
+  "explanation": "Keluhan yang sah diselesaikan dengan verifikasi, perbaikan terdokumentasi, dan kepastian waktu. Mengubah data tanpa pencatatan menghilangkan jejak audit.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta warga menunggu sampai petugas tersebut masuk kerja tanpa kejelasan",
+    "B": "Mencatat keluhan, memverifikasi data, memproses perbaikan melalui prosedur, dan memberi tahu warga jadwal penyelesaian",
+    "C": "Menyalahkan petugas lain di depan warga",
+    "D": "Memperbaiki data langsung pada sistem tanpa pencatatan",
+    "E": "Meminta warga mengurus sendiri ke bagian lain"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 5,
+    "score_c": 1,
+    "score_d": 4,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 2: menunda tanpa kepastian.",
+    "B": "Skor 5: keluhan ditangani tuntas, terdokumentasi, dan ada kepastian waktu.",
+    "C": "Skor 1: menyalahkan rekan tanpa menyelesaikan masalah.",
+    "D": "Skor 4: memperbaiki data tanpa jejak audit.",
+    "E": "Skor 3: melempar tanggung jawab kepada warga."
+  }
+}

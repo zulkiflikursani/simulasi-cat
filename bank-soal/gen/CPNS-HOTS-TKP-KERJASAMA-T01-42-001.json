@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KERJASAMA-T01-42-001",
+  "category": "TKP",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_code": "HOTS-050-T01",
+  "package_position": 42,
+  "cognitive_level": "L3",
+  "difficulty": "EASY",
+  "stem": "Dua anggota tim di pemerintah kabupaten berselisih soal pembagian tugas pada program perizinan usaha. Keduanya menolak bekerja sama sehingga target tertunda. Sebagai ketua tim, tindakan paling tepat adalah ...",
+  "explanation": "Konflik tim diselesaikan dengan mediasi, penegasan tujuan bersama, dan kesepakatan kerja yang jelas dan dapat dipantau.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mempertemukan keduanya, menegaskan tujuan bersama, dan menyusun pembagian tugas tertulis yang disepakati",
+    "B": "Mengambil alih seluruh pekerjaan agar cepat selesai",
+    "C": "Membiarkan karena perselisihan adalah urusan pribadi",
+    "D": "Memindahkan salah satu anggota tanpa membahas masalahnya",
+    "E": "Melaporkan keduanya ke atasan tanpa upaya penyelesaian"
+  },
+  "answer_key": {
+    "score_a": 5,
+    "score_b": 2,
+    "score_c": 1,
+    "score_d": 4,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 5: menyelesaikan akar konflik dan mengunci kesepakatan tertulis.",
+    "B": "Skor 2: mengambil alih tugas tidak membangun kapasitas tim.",
+    "C": "Skor 1: membiarkan konflik merusak target.",
+    "D": "Skor 4: mengurangi gejala, tetapi tidak menyelesaikan penyebab.",
+    "E": "Skor 3: eskalasi tanpa upaya penyelesaian internal."
+  }
+}

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>CAT CPNS Promo Reel</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body {
+    width:1080px; height:1920px;
+    overflow:hidden;
+    background:#0B1220;
+    font-family:'Inter', system-ui, -apple-system, sans-serif;
+    touch-action:none;
+    user-select:none;
+  }
+  #canvas { display:block; background:#0B1220; }
+
+  /* Fallback: CSS-only animation for elements that don't need canvas */
+  .scene { position:absolute; inset:0; opacity:0; pointer-events:none;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:120px; text-align:center; transition:opacity 0.8s cubic-bezier(0.25,0.46,0.45,0.94), transform 0.8s cubic-bezier(0.25,0.46,0.45,0.94); }
+  .scene.active { opacity:1; transform:none; pointer-events:auto; }
+
+  .kicker { font-size:28px; font-weight:700; letter-spacing:4px; text-transform:uppercase; color:#F5B841; margin-bottom:24px; opacity:0; transform:translateY(20px); }
+  .scene.active .kicker { animation:popIn 0.6s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.1s; }
+  @keyframes popIn { to { opacity:1; transform:none; } }
+
+  h1 { font-size:72px; line-height:1.15; font-weight:800; color:#F4F6FB; letter-spacing:-1px; max-width:900px; opacity:0; transform:translateY(30px); }
+  .scene.active h1 { animation:popIn 0.7s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.2s; }
+  .amber { color:#F5B841; }
+  .muted { color:#9AA5B8; }
+
+  .sub { font-size:32px; line-height:1.5; color:#A8B2C6; margin-top:36px; opacity:0; transform:translateY(20px); }
+  .scene.active .sub { animation:popIn 0.6s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.35s; }
+
+  .bignums { display:flex; gap:40px; margin-top:50px; opacity:0; transform:translateY(40px); }
+  .scene.active .bignums { animation:popIn 0.8s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.2s; }
+  .bignum { text-align:center; }
+  .bignum .num { font-size:120px; font-weight:800; color:#F5B841; line-height:1; font-variant-numeric:tabular-nums; }
+  .bignum .lbl { font-size:28px; font-weight:700; color:#C6CEDC; margin-top:16px; }
+
+  .timer-ring { width:180px; height:180px; margin-top:40px; opacity:0; transform:scale(0.8); }
+  .scene.active .timer-ring { animation:popIn 0.8s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.4s; }
+  .timer-ring svg { width:100%; height:100%; transform:rotate(-90deg); }
+  .timer-ring circle.bg { fill:none; stroke:#1E2A44; stroke-width:12; }
+  .timer-ring circle.fg { fill:none; stroke:#F5B841; stroke-width:12; stroke-linecap:round; stroke-dasharray:502; stroke-dashoffset:502;
+    transition:stroke-dashoffset 2s cubic-bezier(0.25,0.46,0.45,0.94); }
+  .scene.active .timer-ring circle.fg { stroke-dashoffset:0; }
+
+  .btn { width:520px; height:110px; border-radius:55px; background:#F5B841; color:#0B1220; font-size:38px; font-weight:700;
+    border:none; cursor:pointer; margin-top:30px; opacity:0; transform:scale(0.85); }
+  .scene.active .btn { animation:bounceIn 0.7s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.4s; }
+  @keyframes bounceIn { to { opacity:1; transform:none; } }
+
+  .progress-ring { width:140px; height:140px; margin-top:40px; opacity:0; }
+  .scene.active .progress-ring { animation:popIn 0.7s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.5s; }
+  .progress-ring svg { width:100%; height:100%; transform:rotate(-90deg); }
+  .progress-ring circle.bg { fill:none; stroke:#1E2A44; stroke-width:10; }
+  .progress-ring circle.fg { fill:none; stroke:#3AAFA9; stroke-width:10; stroke-linecap:round; stroke-dasharray:377; stroke-dashoffset:377;
+    transition:stroke-dashoffset 2s cubic-bezier(0.25,0.46,0.45,0.94); }
+  .scene.active .progress-ring circle.fg { stroke-dashoffset:0; }
+  .progress-ring text { font-size:30px; font-weight:800; fill:#F5B841; font-family:inherit; dominant-baseline:middle; text-anchor:middle; }
+
+  .cta-group { display:flex; flex-direction:column; gap:24px; align-items:center; margin-top:20px; opacity:0; transform:translateY(20px); }
+  .scene.active .cta-group { animation:popIn 0.6s cubic-bezier(0.34,1.56,0.64,1) forwards; animation-delay:0.2s; }
+  .cta-group .logo { display:flex; align-items:center; gap:8px; font-size:48px; font-weight:800; }
+  .cta-group .logo .cat { color:#F5B841; }
+  .cta-group .logo .cpns { color:#F4F6FB; }
+  .cta-group .share { display:flex; align-items:center; gap:12px; color:#3AAFA9; font-size:28px; font-weight:700; cursor:pointer; }
+  .cta-group .share svg { width:32px; height:32px; animation:wag 1.2s ease-in-out infinite; transform-origin:center; }
+  @keyframes wag { 0%,100% { transform:rotate(-15deg); } 50% { transform:rotate(15deg); } }
+
+  .tagline { position:absolute; bottom:60px; left:50%; transform:translateX(-50%); font-size:22px; color:#9AA5B8; text-align:center; opacity:0; }
+  .scene.active .tagline { animation:fadeIn 1s ease forwards; animation-delay:1s; }
+  @keyframes fadeIn { to { opacity:1; } }
+
+  /* Particles container */
+  #particles { position:absolute; inset:0; pointer-events:none; z-index:1; }
+  .particle { position:absolute; border-radius:50%; background:rgba(245,184,65,0.4); filter:blur(1px); animation:drift linear infinite; }
+  @keyframes drift {
+    0% { transform:translateY(1920px) scale(0); opacity:0; }
+    10% { opacity:0.4; }
+    90% { opacity:0.4; }
+    100% { transform:translateY(-100px) scale(1); opacity:0; }
+  }
+
+  /* Mascot */
+  #mascot { position:absolute; width:120px; height:120px; pointer-events:none; z-index:10; transition:transform 0.4s cubic-bezier(0.34,1.56,0.64,1); }
+  .mascot-body { width:100%; height:100%; border-radius:50%; background:linear-gradient(135deg,#F5B841 0%,#FFD06B 100%);
+    box-shadow:0 20px 60px rgba(245,184,65,0.3), inset 0 -20px 40px rgba(0,0,0,0.1);
+    position:relative; animation:bob 2.5s ease-in-out infinite; }
+  @keyframes bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-12px); } }
+  .mascot-face { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); }
+  .mascot-eye { width:18px; height:18px; border-radius:50%; background:#0B1220; position:absolute; top:0;
+    animation:blink 4s ease-in-out infinite; }
+  .mascot-eye.left { left:20px; }
+  .mascot-eye.right { right:20px; }
+  @keyframes blink { 0%,90%,100% { height:18px; } 93%,97% { height:3px; } }
+  .mascot-mouth { position:absolute; bottom:-20px; left:50%; transform:translateX(-50%); width:24px; height:10px;
+    border-bottom:3px solid #0B1220; border-radius:0 0 12px 12px; opacity:0.8; }
+  .mascot-cheek { width:14px; height:14px; border-radius:50%; background:rgba(255,255,255,0.3); position:absolute; bottom:10px; }
+  .mascot-cheek.left { left:14px; } .mascot-cheek.right { right:14px; }
+</style>
+</head>
+<body>
+<canvas id="canvas" width="1080" height="1920"></canvas>
+<div id="particles"></div>
+<div id="mascot" style="left:480px; top:1700px;">
+  <div class="mascot-body">
+    <div class="mascot-face">
+      <div class="mascot-eye left"></div>
+      <div class="mascot-eye right"></div>
+      <div class="mascot-mouth"></div>
+      <div class="mascot-cheek left"></div>
+      <div class="mascot-cheek right"></div>
+    </div>
+  </div>
+</div>
+
+<div class="scene" id="s1" data-t="0">
+  <div class="kicker">Realita</div>
+  <h1>Tidak ada aplikasi yang bisa <span class="amber">janjiin</span> kamu lolos CPNS.</h1>
+  <p class="sub">Yang bisa kami janjikan: latihannya tidak bohong.</p>
+</div>
+
+<div class="scene" id="s2" data-t="3.5">
+  <div class="kicker">Materi</div>
+  <h1><span class="amber">1.000</span> soal HOTS.</h1>
+  <div class="bignums">
+    <div class="bignum"><div class="num" data-target="400">0</div><div class="lbl">TWK</div></div>
+    <div class="bignum"><div class="num" data-target="400">0</div><div class="lbl">TIU</div></div>
+    <div class="bignum"><div class="num" data-target="200">0</div><div class="lbl">TKP</div></div>
+  </div>
+  <div class="timer-ring">
+    <svg viewBox="0 0 180 180"><circle class="bg" cx="90" cy="90" r="80"/><circle class="fg" cx="90" cy="90" r="80"/></svg>
+  </div>
+  <p class="sub">Timer jalan. Waktu habis, terkirim otomatis. Sama seperti hari H.</p>
+</div>
+
+<div class="scene" id="s3" data-t="8.5">
+  <div class="kicker">Mulai</div>
+  <h1>Trial <span class="amber">10 soal gratis</span>.</h1>
+  <p class="sub">Cek levelmu sekarang, sebelum keluar uang.</p>
+  <button class="btn">Mulai Trial</button>
+  <div class="progress-ring">
+    <svg viewBox="0 0 140 140"><circle class="bg" cx="70" cy="70" r="60"/><circle class="fg" cx="70" cy="70" r="60"/><text x="70" y="72">10/10</text></svg>
+  </div>
+</div>
+
+<div class="scene" id="s4" data-t="11.2">
+  <div class="kicker">Ayo</div>
+  <h1>Coba <span class="amber">trial gratisnya</span> sekarang.</h1>
+  <p class="sub">Link di bio.</p>
+  <div class="cta-group">
+    <div class="logo"><span class="cat">CAT</span><span class="cpns"> CPNS</span></div>
+    <div class="share">Kirim ke teman satu angkatan
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+    </div>
+  </div>
+</div>
+
+<p class="tagline">Cat CPNS — Simulasi Ujian Honesty First</p>
+
+<script>
+/* ── CONFIG ── */
+const TOTAL_DURATION = 13.0;   // seconds
+const FPS = 30;
+const SCENES = [
+  { id:'s1', start:0.0,   end:3.5,  cross:0.8 },
+  { id:'s2', start:3.5,  end:8.5,  cross:0.8 },
+  { id:'s3', start:8.5,  end:11.2, cross:0.8 },
+  { id:'s4', start:11.2, end:13.0, cross:0.0 },
+];
+const EASE = t => 1 - Math.pow(1 - t, 3);              // easeOutCubic
+const EASE_SPRING = t => 1 - Math.pow(2, -10 * t);     // easeOutExpo-ish
+const EASE_BOUNCE = t => { const p = 1 - Math.cos(t * Math.PI / 2); return p * p * (3 - 2 * p); };
+
+/* ── STATE ── */
+let currentScene = 0;
+let animStart = performance.now();
+let frameCount = 0;
+const particlesEl = document.getElementById('particles');
+const mascotEl = document.getElementById('mascot');
+const scenes = document.querySelectorAll('.scene');
+const taglineEl = document.querySelector('.tagline');
+const nums = document.querySelectorAll('.bignum .num');
+let numsAnimated = false;
+
+/* ── PARTICLES ── */
+function spawnParticles() {
+  for (let i = 0; i < 18; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const size = 6 + Math.random() * 10;
+    p.style.width = p.style.height = size + 'px';
+    p.style.left = (80 + Math.random() * 920) + 'px';
+    p.style.animationDuration = (12 + Math.random() * 8) + 's';
+    p.style.animationDelay = (Math.random() * 5) + 's';
+    p.style.opacity = 0.15 + Math.random() * 0.25;
+    particlesEl.appendChild(p);
+  }
+}
+
+/* ── MASCOT MOVEMENT ── */
+function updateMascot(t) {
+  // Horizontal: follows scene progression
+  const prog = Math.min(t / TOTAL_DURATION, 1);
+  const targetX = 100 + prog * 880;
+  // Vertical: bobs near bottom, lifts slightly during scene changes
+  let targetY = 1700;
+  // Add gentle horizontal wobble
+  const wobble = Math.sin(t * 1.7) * 15;
+  mascotEl.style.transform = `translate(${targetX + wobble}px, ${targetY}px)`;
+}
+
+/* ── COUNT-UP NUMBERS ── */
+function animateCountUp() {
+  nums.forEach(el => {
+    const target = +el.dataset.target;
+    const duration = 1.8;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / (duration * 1000), 1);
+      const eased = EASE_SPRING(p);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+}
+
+/* ── SCENE CROSSFADE ── */
+function updateScenes(t) {
+  let prevIdx = -1, nextIdx = -1;
+  for (let i = 0; i < SCENES.length; i++) {
+    if (t >= SCENES[i].start && t < SCENES[i].end) { nextIdx = i; }
+    if (t >= SCENES[i].end) { prevIdx = i; }
+  }
+  scenes.forEach((el, i) => {
+    const s = SCENES[i];
+    let opacity = 0, ty = 0;
+    if (i === nextIdx) {
+      // fading in / visible
+      if (t < s.start + s.cross) {
+        const p = (t - s.start) / s.cross;
+        opacity = EASE(p);
+        ty = (1 - p) * 30;
+      } else {
+        opacity = 1;
+        ty = 0;
+      }
+    } else if (i === prevIdx) {
+      // fading out
+      const p = (t - s.end) / s.cross;
+      opacity = 1 - EASE(Math.min(p, 1));
+      ty = -p * 30;
+    }
+    el.style.opacity = opacity;
+    el.style.transform = `translateY(${ty}px)`;
+  });
+  taglineEl.style.opacity = (t > 1) ? Math.min(1, (t - 1)) : 0;
+}
+
+/* ── MAIN LOOP ── */
+function frame(now) {
+  const t = (now - animStart) / 1000;
+  if (t > TOTAL_DURATION + 0.5) return; // end
+
+  updateScenes(t);
+  updateMascot(t);
+
+  // trigger count-up once when scene 2 becomes active
+  if (!numsAnimated && t >= SCENES[1].start && t < SCENES[1].start + 0.3) {
+    numsAnimated = true;
+    animateCountUp();
+  }
+
+  requestAnimationFrame(frame);
+}
+
+/* ── INIT ── */
+spawnParticles();
+requestAnimationFrame(frame);
+
+// expose for debugging
+window.__getT = () => (performance.now() - animStart) / 1000;
+</script>
+</body>
+</html>

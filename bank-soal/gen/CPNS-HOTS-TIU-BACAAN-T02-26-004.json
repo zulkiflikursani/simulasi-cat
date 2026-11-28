@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T02-26-004",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T02",
+  "package_position": 26,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Bacalah wacana berikut.\n\nPemotongan anggaran perjalanan dinas dan rapat sering dipakai sebagai bukti efisiensi. Namun efisiensi sejati bukan sekadar menurunkan belanja, melainkan perbandingan antara hasil layanan dan sumber daya yang dipakai. Sebuah dinas dapat memangkas anggaran pelatihan hingga sepertiga, tetapi jika kesalahan layanan meningkat dan warga harus mengulang pengurusan, biaya sosial yang muncul justru lebih besar. Karena itu, ukuran efisiensi perlu memuat mutu layanan, waktu penyelesaian, dan jumlah keluhan. Tanpa ukuran hasil, pemotongan anggaran hanya memindahkan beban: dari kas negara ke waktu dan biaya warga. Efisiensi yang dihitung secara sempit juga mendorong unit kerja menunda pemeliharaan, yang biayanya muncul lebih besar pada tahun berikutnya.\n\nAsumsi yang mendasari argumen penulis adalah ...",
+  "explanation": "Penulis menuntut ukuran hasil berupa mutu, waktu, dan keluhan; hal itu mengandalkan asumsi bahwa ketiganya dapat diukur.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Uji negasi: bila mutu tidak dapat diukur, usulan penulis runtuh"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Mutu layanan dan keluhan warga dapat diukur secara cukup andal",
+    "B": "Warga selalu mengeluh terhadap layanan publik",
+    "C": "Semua pemotongan anggaran selalu salah",
+    "D": "Pemeliharaan gedung tidak memerlukan biaya",
+    "E": "Anggaran pelatihan tidak pernah bermanfaat"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-PROPORSI-T20-38-025",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_code": "HOTS-050-T20",
+  "package_position": 38,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Perbandingan uang A dan B adalah 2 : 3. Jika jumlah uang keduanya Rp220000, berapa uang A?",
+  "explanation": "Total bagian = 2 + 3 = 5. Nilai per bagian = 220000 / 5 = 44000. Bagian 2 = 2 x 44000 = 88000.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Jumlahkan bagian rasio.",
+      "Hitung nilai per bagian dari total.",
+      "Kalikan nilai per bagian dengan bagian yang ditanya."
+    ],
+    "rule_or_formula": "Nilai per bagian = total / jumlah bagian rasio.",
+    "elimination": "Buang opsi yang bila dijumlahkan dengan pasangannya tidak sama dengan total.",
+    "traps": [
+      "Menganggap selisih rasio sama dengan selisih nilai.",
+      "Menjawab bagian yang salah."
+    ],
+    "check_10_detik": "Apakah A + B pada opsi menghasilkan total yang disebut soal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Rp88001",
+    "B": "Rp88000",
+    "C": "Rp44000",
+    "D": "Rp132000",
+    "E": "Rp176000"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

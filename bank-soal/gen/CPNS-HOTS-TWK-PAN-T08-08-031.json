@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-T08-08-031",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T08",
+  "package_position": 8,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Di dinas pendidikan daerah pada layanan beasiswa daerah, Warga menuntut hak atas informasi anggaran beasiswa daerah, namun dokumen masih berstatus draf internal. Permintaan yang paling sesuai prinsip keterbukaan yang bertanggung jawab adalah ...",
+  "explanation": "Keterbukaan publik dijalankan dengan memberi informasi yang sah dan menjelaskan batasannya, bukan menolak mentah-mentah atau menyebar draf tanpa konteks.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Membagikan seluruh draf tanpa penjelasan konteks",
+    "B": "Menolak seluruh permintaan karena dokumen masih draf",
+    "C": "Mengarahkan warga untuk mencari sendiri di internet",
+    "D": "Meminta warga mengurus surat izin kepada atasan",
+    "E": "Memberikan ringkasan informasi yang sudah final dan menjelaskan jadwal publikasi dokumen"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T19-37-075",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 37,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPerdebatan energi terbarukan sering berhenti pada angka biaya awal yang lebih tinggi dibandingkan pembangkit fosil. Cara membaca angka itu perlu diperbaiki: biaya pembangkit fosil belum memuat biaya kesehatan akibat polusi dan biaya penanganan perubahan iklim. Bila biaya tersebut diperhitungkan, selisihnya menyempit dan pada beberapa wilayah terbalik. Persoalan berikutnya adalah transisi: pekerja di sektor fosil membutuhkan pelatihan ulang dan jaminan masa peralihan. Tanpa perencanaan itu, penolakan terhadap energi terbarukan menguat bukan karena teknologinya buruk, melainkan karena biaya transisi ditanggung kelompok yang paling tidak siap.\n\nInformasi berikut paling melemahkan argumen penulis, yaitu ...",
+  "explanation": "Bila estimasi tidak dapat diandalkan, usulan memasukkan biaya eksternal ke kebijakan kehilangan pijakan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Serang asumsi kualitas data, bukan fakta pendukung"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Biaya kesehatan polusi meningkat",
+    "B": "Perhitungan biaya eksternal sangat tidak pasti sehingga tidak dapat dijadikan dasar kebijakan",
+    "C": "Pekerja sektor fosil membutuhkan pelatihan",
+    "D": "Sebagian wilayah sudah beralih ke energi terbarukan",
+    "E": "Selisih biaya awal menyempit di beberapa wilayah"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

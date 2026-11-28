@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PEMDA-T08-03-024",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_code": "HOTS-050-T08",
+  "package_position": 3,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Dua pemerintah kota berebut kewenangan atas pengelolaan layanan kesehatan yang menghasilkan pendapatan. Penyelesaian paling tepat adalah ...",
+  "explanation": "Sengketa kewenangan diselesaikan dengan menegaskan dasar hukum dan kesepakatan kerja sama, bukan pemungutan ganda yang merugikan warga.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UU 23/2014; FAST-TRACK-HOTS-CPNS.md bab 6.1",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Membiarkan keduanya memungut agar pendapatan daerah naik",
+    "B": "Menghentikan layanan sampai sengketa selesai",
+    "C": "Menunggu keputusan pengadilan tanpa upaya koordinasi",
+    "D": "Menyerahkan pengelolaan kepada pihak swasta",
+    "E": "Menegaskan pembagian kewenangan berdasarkan peraturan dan menyusun kesepakatan kerja sama yang transparan"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

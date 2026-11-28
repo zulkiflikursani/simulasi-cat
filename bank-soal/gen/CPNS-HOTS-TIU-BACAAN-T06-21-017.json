@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T06-21-017",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T06",
+  "package_position": 21,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nDigitalisasi layanan publik sering dipromosikan sebagai jalan pintas menuju efisiensi. Antrean berkurang, berkas tercatat, dan biaya administrasi turun. Namun data partisipasi menunjukkan bahwa kelompok lanjut usia, warga berpenghasilan rendah, dan penduduk daerah terpencil tetap bergantung pada layanan tatap muka. Ketika loket ditutup dengan alasan seluruh proses sudah daring, kelompok tersebut kehilangan akses, bukan mendapat kemudahan. Persoalan ini bukan alasan untuk menunda digitalisasi, melainkan alasan untuk merancang kanal ganda: layanan daring untuk yang siap, pendampingan dan loket terbatas untuk yang membutuhkan. Keberhasilan digitalisasi sebaiknya diukur dari bertambahnya warga yang terlayani, bukan dari jumlah aplikasi yang diluncurkan.\n\nSikap penulis terhadap digitalisasi layanan publik adalah ...",
+  "explanation": "Penulis menyebut digitalisasi bukan alasan untuk ditunda, tetapi harus dirancang inklusif.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Perhatikan struktur 'bukan ... melainkan ...'"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Mendukung penuh tanpa catatan",
+    "B": "Ragu karena data partisipasi tidak jelas",
+    "C": "Netral tanpa penilaian",
+    "D": "Menolak karena merugikan warga miskin",
+    "E": "Mendukung dengan syarat inklusivitas akses dijaga"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

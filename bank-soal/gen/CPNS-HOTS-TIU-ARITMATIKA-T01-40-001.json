@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ARITMATIKA-T01-40-001",
+  "category": "TIU",
+  "subtopic_code": "TIU-ARITMATIKA",
+  "package_code": "HOTS-050-T01",
+  "package_position": 40,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Pada suatu seleksi, 700 orang mendaftar. Sebanyak 40% lulus seleksi administrasi. Dari yang lulus administrasi, 2/3 lulus seleksi kompetensi. Dari yang lulus kompetensi, 60% lulus seleksi akhir. Berapa orang yang TIDAK lulus seleksi akhir?",
+  "explanation": "Lolos administrasi 700 x 40% = 280. Lolos kompetensi 280 x 2/3 = 186. Lolos akhir 186 x 60% = 112. Tidak lolos = 700 - 112 = 588.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Terapkan setiap tahap berurutan, bukan persen dari total awal.",
+      "Kalikan hasil tahap sebelumnya dengan pecahan/persen berikutnya.",
+      "Kurangi hasil akhir dari jumlah awal untuk yang tidak lolos."
+    ],
+    "rule_or_formula": "Lolos akhir = total x p1 x f x p2; Tidak lolos = total - lolos akhir.",
+    "elimination": "Buang opsi yang lebih besar dari total atau bukan bilangan bulat.",
+    "traps": [
+      "Menghitung persen dari seluruh pendaftar, bukan sisa tahap sebelumnya.",
+      "Membalik urutan tahap."
+    ],
+    "check_10_detik": "Hasil akhir harus lebih kecil dari total dan konsisten dengan rantai tahap."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 9.1"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "638",
+    "B": "588",
+    "C": "514",
+    "D": "112",
+    "E": "420"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-T12-16-043",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T12",
+  "package_position": 16,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Pegawai dinas perhubungan daerah menolak melayani warga yang datang tanpa dokumen lengkap, tetapi warga tersebut buta huruf dan tidak memahami persyaratan. Sikap yang paling mencerminkan nilai kemanusiaan yang adil dan beradab adalah ...",
+  "explanation": "Kemanusiaan yang adil dan beradab tampak pada pelayanan yang tetap prosedural namun menghormati martabat dan keterbatasan warga.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Menolak tanpa penjelasan karena persyaratan sudah tertulis",
+    "B": "Meminta warga pulang dan kembali setelah belajar membaca",
+    "C": "Melayani tanpa dokumen agar warga tidak kecewa",
+    "D": "Mengalihkan warga ke petugas lain tanpa penjelasan",
+    "E": "Menjelaskan persyaratan dengan bahasa sederhana, membantu mengisi formulir, dan memberi tenggat yang wajar"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-DATA-T14-30-019",
+  "category": "TIU",
+  "subtopic_code": "TIU-DATA",
+  "package_code": "HOTS-050-T14",
+  "package_position": 30,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Perhatikan tabel berikut.\n\nProgram | Pagu | Realisasi | Sisa\nPelatihan | 800 | 640 | 160\nPendampingan | 500 | 450 | 50\nMonitoring | 300 | 210 | 90\n\nBerapa jumlah nilai kolom Pagu untuk seluruh baris pada tabel?",
+  "explanation": "Dari tabel, berapa jumlah nilai kolom pagu untuk seluruh baris pada tabel? Jawaban yang konsisten dengan data adalah 1600. Perhitungan dilakukan langsung pada baris/kolom yang diminta tanpa memakai nilai di luar tabel.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Baca satuan dan periode pada judul tabel.",
+      "Temukan baris/kolom yang diminta.",
+      "Hitung selisih atau perubahan relatif sesuai pertanyaan."
+    ],
+    "rule_or_formula": "Perubahan relatif = (baru - lama) / lama x 100%.",
+    "elimination": "Buang opsi yang jauh dari perkiraan kasar dan opsi dengan satuan berbeda.",
+    "traps": [
+      "Memakai nilai baru sebagai penyebut.",
+      "Salah membaca kolom periode."
+    ],
+    "check_10_detik": "Apakah satuan jawaban sama dengan satuan pada tabel?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.6",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "1610",
+    "B": "1605",
+    "C": "1590",
+    "D": "1600",
+    "E": "1595"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

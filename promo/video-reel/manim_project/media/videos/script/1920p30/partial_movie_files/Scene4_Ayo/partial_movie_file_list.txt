@@ -1,0 +1,9 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/f23eccf5af1ff5959c7d3a3d2869a4ddbafa777116afd7f76fbad90f458def60.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/0c42c6897c2a66626c57ca291da6c1e6e788b6e1815015d8fa747c1e31b75631.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/4a8837fb7ff0f8e12abbd6925c30a79e3e8e3246c3011f7bc13d8bbeb576a1df.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/b3f0f563a41302a2ab36db975f410a8ba480a9aebb0c44580b6339673bf2bfb3.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/affacb5c93d636f768fdcdce3e5570304397c7d28022df9c745b5edeed30358b.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/b1cff1a58a003da7bb64cb5abee30277db63a10d1e18ed5c289737fc16b0b88c.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/1a2c3a53db479a94087af3a62c360bc40afe74a826d3a990b8cd46fcc5757794.mp4'
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/script/1920p30/partial_movie_files/Scene4_Ayo/a245b16a91bf3b85757ec5cf7c9ad5ceeaac6c1d66e2f0344ea55dbf888b2829.mp4'

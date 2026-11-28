@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-PROPORSI-T03-26-005",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_code": "HOTS-050-T03",
+  "package_position": 26,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Perbandingan uang A dan B adalah 2 : 4. Jika jumlah uang keduanya Rp144000, berapa uang A?",
+  "explanation": "Total bagian = 2 + 4 = 6. Nilai per bagian = 144000 / 6 = 24000. Bagian 2 = 2 x 24000 = 48000.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Jumlahkan bagian rasio.",
+      "Hitung nilai per bagian dari total.",
+      "Kalikan nilai per bagian dengan bagian yang ditanya."
+    ],
+    "rule_or_formula": "Nilai per bagian = total / jumlah bagian rasio.",
+    "elimination": "Buang opsi yang bila dijumlahkan dengan pasangannya tidak sama dengan total.",
+    "traps": [
+      "Menganggap selisih rasio sama dengan selisih nilai.",
+      "Menjawab bagian yang salah."
+    ],
+    "check_10_detik": "Apakah A + B pada opsi menghasilkan total yang disebut soal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Rp72000",
+    "B": "Rp24000",
+    "C": "Rp96000",
+    "D": "Rp120000",
+    "E": "Rp48000"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-ETOS-T04-41-003",
+  "category": "TKP",
+  "subtopic_code": "TKP-ETOS",
+  "package_code": "HOTS-050-T04",
+  "package_position": 41,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Anda menemukan kesalahan pada pekerjaan perizinan usaha yang Anda selesaikan minggu lalu di pemerintah kabupaten. Belum ada yang menyadarinya dan memperbaikinya memerlukan waktu tambahan. Tindakan paling tepat adalah ...",
+  "explanation": "Etos kerja menuntut kejujuran atas kesalahan sendiri, perbaikan sesuai prosedur, dan pembelajaran agar tidak berulang.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menyalahkan data masukan dari unit lain",
+    "B": "Membiarkan karena belum ada yang menyadari",
+    "C": "Melaporkan kesalahan, memperbaiki sesuai prosedur, dan mencatat penyebabnya agar tidak terulang",
+    "D": "Menunggu ada yang menemukan lalu baru mengakui",
+    "E": "Memperbaiki diam-diam tanpa melaporkan"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 2,
+    "score_c": 5,
+    "score_d": 3,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: melempar kesalahan tanpa dasar.",
+    "B": "Skor 2: membiarkan kesalahan yang berdampak.",
+    "C": "Skor 5: jujur, memperbaiki, dan melakukan perbaikan proses.",
+    "D": "Skor 3: menunggu ketahuan.",
+    "E": "Skor 4: memperbaiki tetapi tanpa pelaporan dan pembelajaran."
+  }
+}

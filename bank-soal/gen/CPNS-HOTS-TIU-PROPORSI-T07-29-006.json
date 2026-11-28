@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-PROPORSI-T07-29-006",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_code": "HOTS-050-T07",
+  "package_position": 29,
+  "cognitive_level": "L3",
+  "difficulty": "EASY",
+  "stem": "Perbandingan uang A dan B adalah 3 : 6. Jika jumlah uang keduanya Rp225000, berapa uang A?",
+  "explanation": "Total bagian = 3 + 6 = 9. Nilai per bagian = 225000 / 9 = 25000. Bagian 3 = 3 x 25000 = 75000.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Jumlahkan bagian rasio.",
+      "Hitung nilai per bagian dari total.",
+      "Kalikan nilai per bagian dengan bagian yang ditanya."
+    ],
+    "rule_or_formula": "Nilai per bagian = total / jumlah bagian rasio.",
+    "elimination": "Buang opsi yang bila dijumlahkan dengan pasangannya tidak sama dengan total.",
+    "traps": [
+      "Menganggap selisih rasio sama dengan selisih nilai.",
+      "Menjawab bagian yang salah."
+    ],
+    "check_10_detik": "Apakah A + B pada opsi menghasilkan total yang disebut soal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Rp175000",
+    "B": "Rp100000",
+    "C": "Rp150000",
+    "D": "Rp75000",
+    "E": "Rp50000"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

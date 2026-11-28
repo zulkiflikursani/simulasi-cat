@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-T14-44-031",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T14",
+  "package_position": 44,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Rekan di badan layanan umum daerah meminta Anda memundurkan tanggal kehadiran pada laporan air bersih karena ia terlambat menginput data. Ia khawatir penilaian tim terdampak. Atasan mengetahui situasi ini tetapi belum memberi instruksi. Tindakan paling tepat adalah ...",
+  "explanation": "Kunci skor 5 menggabungkan kejujuran data, kepatuhan prosedur, dan tindak lanjut. Memalsukan tanggal merusak integritas; menegur di depan umum tidak proporsional; menghindar atau melempar ke pihak lain tidak menyelesaikan masalah.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengubah tanggal sesuai permintaan agar tim tidak terkena dampak",
+    "B": "Menolak perubahan yang tidak sesuai fakta, mengonfirmasi ketentuan kepada atasan, dan membantu koreksi transparan sesuai prosedur",
+    "C": "Menyerahkan masalah sepenuhnya kepada admin tanpa memastikan tindak lanjut",
+    "D": "Menghapus pesan rekan dan tidak terlibat lebih lanjut",
+    "E": "Memarahi rekan di depan tim agar menjadi pelajaran"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 4,
+    "score_d": 2,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 1: memalsukan data dan melanggar integritas laporan.",
+    "B": "Skor 5: menolak data tidak benar sekaligus memberi solusi koreksi yang sah.",
+    "C": "Skor 4: prosedural, tetapi kurang memiliki tanggung jawab menuntaskan.",
+    "D": "Skor 2: menghindari tanggung jawab dan membiarkan kesalahan berlanjut.",
+    "E": "Skor 3: benar menolak, tetapi cara menegur tidak proporsional."
+  }
+}

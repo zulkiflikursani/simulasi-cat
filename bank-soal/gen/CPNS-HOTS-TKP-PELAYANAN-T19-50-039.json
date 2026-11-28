@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-T19-50-039",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 50,
+  "cognitive_level": "L3",
+  "difficulty": "EASY",
+  "stem": "Anda bertugas di dinas sosial daerah dan menangani bantuan korban bencana. Seorang warga meminta percepatan bantuan korban bencana karena alasan keluarga mendesak, sementara antrean warga lain sudah panjang dan tidak ada ketentuan prioritas. Tindakan paling tepat adalah ...",
+  "explanation": "Percepatan layanan hanya boleh melalui jalur prioritas yang diatur. Empati diwujudkan dengan menjelaskan pilihan resmi, bukan dengan melompati antrean atau memungut imbalan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mempercepat dengan imbalan sukarela dari warga",
+    "B": "Mempercepat karena kasihan tanpa dasar ketentuan",
+    "C": "Menyarankan warga meminta bantuan orang lain yang dikenal petugas",
+    "D": "Menolak tanpa mendengarkan alasan warga",
+    "E": "Menjelaskan ketentuan yang ada, memeriksa kemungkinan jalur prioritas resmi, dan mencatat permintaan bila tidak memenuhi syarat"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 4,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 1: menerima imbalan dan melanggar integritas.",
+    "B": "Skor 4: melanggar keadilan antrean meskipun niatnya baik.",
+    "C": "Skor 3: menciptakan jalur khusus tanpa dasar.",
+    "D": "Skor 2: menolak tanpa memberi informasi yang berguna.",
+    "E": "Skor 5: empati disertai prosedur dan penelusuran jalur resmi."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-0001",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T01",
+  "package_position": 5,
+  "question_type": "SINGLE_CHOICE",
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Seorang pegawai negeri sipil menolak memberikan informasi publik kepada warga karena alasan 'tidak ada waktu'. Prinsip Pancasila yang paling terkait dengan kewajiban pelayanan yang adil tersebut adalah …",
+  "options": {
+    "A": "Kemanusiaan yang adil dan beradab",
+    "B": "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "C": "Persatuan Indonesia",
+    "D": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan",
+    "E": "Ketuhanan Yang Maha Esa"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pelayanan publik yang adil bagi seluruh warga tanpa diskriminasi terkait prinsip Keadilan sosial bagi seluruh rakyat Indonesia. Opsi A lebih pada perlakuan perorangan, C pada persatuan bangsa, D pada proses politik, E pada keyakinan.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Identifikasi inti kasus: pelayanan yang adil kepada seluruh warga.",
+      "Cocokkan dengan prinsip Pancasila yang membahas keadilan dan distribusi.",
+      "Pilih prinsip yang secara langsung menyebut keadilan bagi semua rakyat."
+    ],
+    "rule_or_formula": "Pancasila sil kedua: Keadilan sosial bagi seluruh rakyat Indonesia.",
+    "elimination": "Buang opsi yang bukan tentang distribusi keadilan pelayanan publik.",
+    "traps": [
+      "Memilih 'kerakyatan' karena terkait pemerintah, meskipun inti kasusnya keadilan pelayanan.",
+      "Memilih 'kemanusiaan' karena terkait perlakuan warga."
+    ],
+    "check_10_detik": "Pasti opsi terkait keadilan sosial bagi seluruh rakyat, bukan sekadar keterlibatan masyarakat."
+  },
+  "source_refs": ["FAST-TRACK-HOTS-CPNS.md bab 6.2"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

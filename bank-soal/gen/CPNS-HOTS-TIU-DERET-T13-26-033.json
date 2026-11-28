@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-DERET-T13-26-033",
+  "category": "TIU",
+  "subtopic_code": "TIU-DERET",
+  "package_code": "HOTS-050-T13",
+  "package_position": 26,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Perhatikan deret berikut: 8, 32, 72, 128, ... Suku berikutnya adalah ...",
+  "explanation": "Pola suku ke-n = 8 x n^2, sehingga suku kelima = 8 x 25 = 200.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Tulis selisih antarsuku.",
+      "Periksa selisih kedua atau rasio.",
+      "Terapkan pola yang konsisten pada suku terakhir."
+    ],
+    "rule_or_formula": "Selisih kedua konstan -> deret kuadratik; rasio tetap -> deret geometri.",
+    "elimination": "Buang opsi yang tidak memenuhi pola saat dimasukkan kembali ke deret.",
+    "traps": [
+      "Berhenti pada selisih pertama.",
+      "Memilih angka yang 'terlihat masuk akal'."
+    ],
+    "check_10_detik": "Masukkan jawaban ke deret; apakah selisihnya tetap mengikuti pola?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.1",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "198",
+    "B": "199",
+    "C": "202",
+    "D": "200",
+    "E": "201"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

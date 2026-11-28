@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T15-32-061",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T15",
+  "package_position": 32,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPenutupan kawasan tangkap untuk pemulihan stok ikan sering ditolak warga karena dianggap mematikan pendapatan. Penolakan itu masuk akal bila larangan tidak disertai alternatif penghidupan. Namun data beberapa daerah menunjukkan stok ikan pulih lebih cepat ketika larangan disertai program pekerjaan sementara, pelatihan pengolahan hasil, dan kepastian pasar. Sebaliknya, penutupan tanpa kompensasi justru mendorong penangkapan gelap karena warga tetap membutuhkan penghasilan. Kebijakan konservasi yang bertahan lama umumnya bersandar pada kesepakatan warga, bukan hanya pada pengawasan.\n\nIde pokok wacana tersebut adalah ...",
+  "explanation": "Wacana menekankan alternatif penghidupan dan kesepakatan warga sebagai syarat keberlanjutan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Baca kalimat 'Kebijakan konservasi yang bertahan lama'"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Penutupan kawasan tangkap selalu berhasil",
+    "B": "Stok ikan tidak dipengaruhi larangan menangkap",
+    "C": "Konservasi bertahan bila disertai alternatif penghidupan dan kesepakatan warga",
+    "D": "Warga pesisir menolak semua kebijakan pemerintah",
+    "E": "Pengawasan lebih penting daripada kesepakatan warga"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

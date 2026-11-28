@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KEPUTUSAN-T11-44-016",
+  "category": "TKP",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_code": "HOTS-050-T11",
+  "package_position": 44,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Program beasiswa daerah di dinas pendidikan daerah harus dilanjutkan atau dihentikan bulan ini. Data evaluasi baru tersedia sebagian dan anggaran tersisa terbatas. Tindakan paling tepat adalah ...",
+  "explanation": "Keputusan dengan informasi terbatas tetap dapat dipertanggungjawabkan bila kriterianya jelas, didokumentasikan, dan disertai pemantauan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menyerahkan keputusan kepada pihak yang paling berkepentingan",
+    "B": "Menghentikan program untuk menghemat anggaran",
+    "C": "Menunda keputusan sampai seluruh data lengkap tanpa batas waktu",
+    "D": "Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, dan memutuskan secara terdokumentasi dengan rencana pemantauan",
+    "E": "Melanjutkan program karena sudah berjalan sejak lama"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 2,
+    "score_c": 4,
+    "score_d": 5,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 1: melepas tanggung jawab keputusan.",
+    "B": "Skor 2: menghentikan tanpa menilai dampak.",
+    "C": "Skor 4: menunda tanpa batas waktu menghambat layanan.",
+    "D": "Skor 5: keputusan berbasis kriteria, terdokumentasi, dan dipantau.",
+    "E": "Skor 3: melanjutkan tanpa dasar evaluasi."
+  }
+}

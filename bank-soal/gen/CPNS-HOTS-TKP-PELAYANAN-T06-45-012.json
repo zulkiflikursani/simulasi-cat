@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-T06-45-012",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T06",
+  "package_position": 45,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Berkas layanan kesehatan yang diajukan warga di pemerintah kota tidak lengkap, sementara warga tersebut buta huruf dan tidak memahami persyaratan tertulis. Tindakan paling tepat adalah ...",
+  "explanation": "Pelayanan inklusif mempertemukan prosedur dengan kondisi warga: bantuan pengisian dan penjelasan sederhana, bukan penolakan formalistik atau pelanggaran persyaratan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta warga pulang dan kembali setelah ada yang mendampingi",
+    "B": "Menerima berkas tanpa dokumen agar warga tidak kecewa",
+    "C": "Menolak berkas karena persyaratan sudah tertulis di papan informasi",
+    "D": "Mengalihkan warga ke petugas lain tanpa penjelasan",
+    "E": "Menjelaskan persyaratan dengan bahasa sederhana, membantu pengisian formulir, dan memberi tenggat yang wajar"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 1,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 4: menunda tanpa solusi, warga tetap kesulitan.",
+    "B": "Skor 1: melanggar prosedur dan menimbulkan risiko hukum.",
+    "C": "Skor 3: formalitas tanpa empati, warga tetap tidak terlayani.",
+    "D": "Skor 2: mengalihkan tanpa penjelasan.",
+    "E": "Skor 5: membantu mengatasi hambatan tanpa melanggar persyaratan."
+  }
+}

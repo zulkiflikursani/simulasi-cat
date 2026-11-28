@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ANALOGI-T01-23-001",
+  "category": "TIU",
+  "subtopic_code": "TIU-ANALOGI",
+  "package_code": "HOTS-050-T01",
+  "package_position": 23,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Jari : Tangan :: Kelopak : ...",
+  "explanation": "Relasi bagian–keutuhan: Jari berkaitan dengan Tangan; maka Kelopak berkaitan dengan Bunga.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Ubah pasangan awal menjadi kalimat relasi.",
+      "Cari pasangan dengan relasi yang sama.",
+      "Uji relasi pada kedua arah."
+    ],
+    "rule_or_formula": "Relasi bagian-keutuhan harus berlaku konsisten pada kedua pasangan.",
+    "elimination": "Buang opsi yang hanya mirip secara makna tetapi tidak memenuhi relasi yang sama.",
+    "traps": [
+      "Membalik arah relasi.",
+      "Terpikat kesamaan bentuk kata."
+    ],
+    "check_10_detik": "Bacakan kalimat relasi untuk pasangan baru; apakah sejenis dengan pasangan awal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.1",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Akar",
+    "B": "Taman",
+    "C": "Serbuk",
+    "D": "Bunga",
+    "E": "Daun"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

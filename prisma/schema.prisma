@@ -1,0 +1,428 @@
+// Prisma schema — CAT CPNS (berdasarkan PRD-CAT-CPNS.md bagian 11 Model Data Minimum)
+// Jalankan: prisma migrate dev, prisma generate, prisma db push
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------- Akun & Autentikasi ----------
+
+model User {
+  id                String   @id @default(uuid())
+  email             String   @unique
+  name              String?
+  password_hash     String
+  status            String   @default("ACTIVE") // ACTIVE, BLOCKED, PENDING_VERIFICATION
+  role              String   @default("USER") // USER, ADMIN
+  email_verified_at DateTime?
+  created_at        DateTime @default(now())
+  updated_at        DateTime @updatedAt
+
+  free_grant        UserFreeGrant?
+  device_bindings   DeviceBinding[]
+  otp_codes         OtpCode[]
+  orders            Order[]
+  entitlements      Entitlement[]
+  attempts          Attempt[]
+  device_events     DeviceEvent[]
+  audit_logs        AuditLog[] @relation("AuditActor")
+  consents          Consent[]
+  importBatches     ImportBatch[]
+
+  @@index([email])
+  @@index([status])
+  @@index([role])
+}
+
+model UserFreeGrant {
+  id                String   @id @default(uuid())
+  user_id           String   @unique
+  user              User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  granted_attempts  Int      @default(1)
+  consumed_attempts Int      @default(0)
+  created_at        DateTime @default(now())
+  updated_at        DateTime @updatedAt
+
+  @@index([user_id])
+}
+
+// ---------- Perangkat & Binding ----------
+
+model Device {
+  id                String      @id @default(uuid())
+  token_hash        String      @unique // hash device token dari server
+  installation_id   String?     // ID instalasi aplikasi/PWA
+  os                String?
+  browser           String?
+  risk_flags        Json?       @default("{}")
+  created_at        DateTime    @default(now())
+  updated_at        DateTime    @updatedAt
+
+  bindings          DeviceBinding[]
+  signal_hashes     DeviceSignalHash[]
+  events            DeviceEvent[]
+
+  @@index([token_hash])
+  @@index([installation_id])
+}
+
+model DeviceBinding {
+  id                String     @id @default(uuid())
+  user_id           String
+  user              User       @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  device_id         String
+  device            Device     @relation(fields: [device_id], references: [id], onDelete: Cascade)
+  status            String     @default("ACTIVE") // ACTIVE, REVOKED, PENDING_SWITCH
+  bound_at          DateTime   @default(now())
+  revoked_at        DateTime?
+  revoke_reason     String?
+
+  @@index([user_id])
+  @@index([device_id])
+  @@index([status])
+  // Invariant: maksimal satu ACTIVE per user (ditangani di aplikasi + DB partial index jika didukung)
+}
+
+model DeviceSignalHash {
+  id                String   @id @default(uuid())
+  device_id         String
+  device            Device   @relation(fields: [device_id], references: [id], onDelete: Cascade)
+  signal_type       String   // MAC_NIC, USER_AGENT, IP, dll
+  hmac_value        String   // nilai ter-hash dengan kunci server, JANGAN raw MAC
+  created_at        DateTime @default(now())
+
+  @@index([device_id])
+  @@index([signal_type])
+}
+
+model DeviceEvent {
+  id                String   @id @default(uuid())
+  user_id           String?
+  user              User?    @relation(fields: [user_id], references: [id], onDelete: SetNull)
+  device_id         String?
+  device            Device?  @relation(fields: [device_id], references: [id], onDelete: SetNull)
+  event_type        String   // LOGIN, BOUND, SWITCH_REQUESTED, SWITCH_COMPLETED, REVOKED, ANOMALI
+  actor_id          String?
+  metadata          Json?    @default("{}")
+  created_at        DateTime @default(now())
+
+  @@index([created_at])
+  @@index([event_type])
+}
+
+// ---------- OTP ----------
+
+model OtpCode {
+  id         String     @id @default(uuid())
+  user_id    String?
+  user       User?      @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  email      String     // target email (untuk registrasi / reset password)
+  purpose    String     @default("EMAIL_VERIFY") // EMAIL_VERIFY, DEVICE_SWITCH, RESET_PASSWORD
+  code_hash  String     // hash OTP 6 digit
+  expires_at DateTime
+  attempts   Int        @default(0) // maksimal 5 percobaan
+  used_at    DateTime?
+  created_at DateTime @default(now())
+
+  @@index([email])
+  @@index([purpose])
+  @@index([expires_at])
+}
+
+// ---------- Import Soal ----------
+
+model ImportBatch {
+  id                String   @id @default(uuid())
+  file_key          String   // kunci penyimpanan file sumber (private storage)
+  mode              String   // CREATE_ONLY | UPSERT
+  status            String   // UPLOADED, VALIDATED, COMMITTED, ROLLED_BACK, FAILED
+  total_rows        Int
+  valid_rows        Int
+  invalid_rows      Int
+  idempotency_key   String   @unique // unik per operator, mencegah duplikasi commit
+  actor_id          String
+  actor             User     @relation(fields: [actor_id], references: [id])
+  summary           Json?    @default("{}") // ringkasan validasi dan error
+  created_at        DateTime @default(now())
+  committed_at      DateTime?
+
+  @@index([status])
+  @@index([idempotency_key])
+  @@index([created_at])
+}
+
+// ---------- Bank Soal ----------
+
+model Question {
+  id                String            @id @default(uuid())
+  external_id       String            @unique // ID stabil dari operator
+  category          String            // TWK, TIU, TKP
+  subtopic_code     String?           // TIU-ARITMATIKA, TWK-UUD, dll
+  question_type     String            // SINGLE_CHOICE, TKP
+  status            String            @default("DRAFT") // DRAFT, ACTIVE, ARCHIVED
+  current_version_id String?          // versi aktif saat ini
+  current_version   QuestionVersion?  @relation("CurrentVersion", fields: [current_version_id], references: [id])
+
+  versions          QuestionVersion[] @relation("QuestionVersions")
+
+  @@index([external_id])
+  @@index([category])
+  @@index([question_type])
+  @@index([status])
+}
+
+model QuestionVersion {
+  id                String      @id @default(uuid())
+  question_id       String
+  question          Question    @relation("QuestionVersions", fields: [question_id], references: [id], onDelete: Cascade)
+  version           Int         @default(1)
+  stem              String   @db.Text // teks pertanyaan
+  explanation       String?  @db.Text // penjelasan jawaban, boleh panjang
+  content_hash      String
+  image_url         String?
+  image_alt_text    String?  @db.Text // deskripsi aksesibilitas gambar
+  is_immutable      Boolean     @default(false) // true jika sudah digunakan oleh attempt
+
+  options           QuestionOption[] @relation("QuestionOptions")
+  attempt_questions AttemptQuestion[] @relation("AttemptQuestions")
+  currentVersions   Question[] @relation("CurrentVersion")
+  packageQuestions  PackageQuestion[]
+
+  @@index([question_id])
+  @@index([version])
+  @@index([content_hash])
+  @@unique([question_id, version])
+}
+
+model QuestionOption {
+  id                String   @id @default(uuid())
+  question_version_id String
+  question_version  QuestionVersion @relation("QuestionOptions", fields: [question_version_id], references: [id], onDelete: Cascade)
+  label             String   // A, B, C, D, E
+  text              String
+  is_correct        Boolean  @default(false) // hanya SINGLE_CHOICE
+  score             Int?     // bobot untuk TKP (1-5)
+  order_index       Int      @default(0)
+
+  @@index([question_version_id])
+  @@unique([question_version_id, label])
+}
+
+// ---------- Paket & Simulasi ----------
+
+model Package {
+  id                String            @id @default(uuid())
+  code              String            @unique // HOTS-050-T01, dll
+  title             String
+  status            String            @default("DRAFT") // DRAFT, ACTIVE, ARCHIVED
+  duration_seconds  Int               // durasi latihan (default 4500 = 75 menit)
+  question_count    Int               // 50
+  scoring_config    Json?             @default("{}") // aturan skor per paket
+  version           Int               @default(1)
+
+  package_questions PackageQuestion[]
+  attempts          Attempt[]
+
+  @@index([code])
+  @@index([status])
+}
+
+model PackageQuestion {
+  id                String   @id @default(uuid())
+  package_id        String
+  package           Package  @relation(fields: [package_id], references: [id], onDelete: Cascade)
+  package_version_id String  // versi paket saat snapshot
+  question_version_id String
+  question_version    QuestionVersion @relation(fields: [question_version_id], references: [id])
+  position            Int      // urutan soal dalam paket
+
+  @@index([package_id])
+  @@index([package_version_id])
+  @@unique([package_id, position])
+}
+
+// ---------- Pembayaran & Entitlement ----------
+
+model Plan {
+  id                String   @id @default(uuid())
+  code              String   @unique
+  name              String
+  price             Int      // dalam satuan mata uang terkecil (mis. rupiah)
+  validity_days     Int      // masa berlaku entitlement
+  attempt_quota     Int?     // kuota attempt, null = tidak terbatas selama aktif
+  status            String   @default("ACTIVE")
+  description       String?
+
+  orders            Order[]
+  entitlements      Entitlement[]
+
+  @@index([code])
+  @@index([status])
+}
+
+model Order {
+  id                String   @id @default(uuid())
+  user_id           String
+  user              User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  plan_id           String
+  plan              Plan     @relation(fields: [plan_id], references: [id])
+  amount            Int
+  status            String   // PENDING, SUCCESS, FAILED, EXPIRED, REFUNDED
+  gateway_order_id  String?  @unique // ID order dari payment gateway
+  created_at        DateTime @default(now())
+  updated_at        DateTime @updatedAt
+
+  payments          Payment[]
+  entitlements      Entitlement[]
+
+  @@index([user_id])
+  @@index([status])
+  @@index([gateway_order_id])
+}
+
+model Payment {
+  id                String   @id @default(uuid())
+  order_id          String
+  order             Order    @relation(fields: [order_id], references: [id], onDelete: Cascade)
+  provider          String   // midtrans, xendit
+  provider_payment_id String? @unique
+  status            String   // PENDING, SUCCESS, FAILED, REFUNDED
+  payload_hash      String?  // hash payload webhook untuk idempotensi
+  created_at        DateTime @default(now())
+  updated_at        DateTime @updatedAt
+
+  @@index([order_id])
+  @@index([provider_payment_id])
+  @@index([payload_hash])
+}
+
+model Entitlement {
+  id                String   @id @default(uuid())
+  user_id           String
+  user              User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  plan_id           String
+  plan              Plan     @relation(fields: [plan_id], references: [id])
+  order_id          String?
+  order             Order?   @relation(fields: [order_id], references: [id])
+  starts_at         DateTime
+  expires_at        DateTime
+  granted_attempts  Int
+  consumed_attempts Int      @default(0)
+  source            String   // PURCHASE, ADMIN_MANUAL, FREE
+  status            String   @default("ACTIVE") // ACTIVE, EXPIRED, REVOKED
+
+  attempts          Attempt[]
+
+  @@index([user_id])
+  @@index([plan_id])
+  @@index([expires_at])
+  @@index([status])
+}
+
+// ---------- Attempt & Jawaban ----------
+
+model Attempt {
+  id                String            @id @default(uuid())
+  user_id           String
+  user              User              @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  entitlement_id    String?
+  entitlement       Entitlement?      @relation(fields: [entitlement_id], references: [id])
+  package_version_id String
+  package           Package           @relation(fields: [package_version_id], references: [id])
+  source            String            // FREE, PAID
+  status            String            @default("STARTED") // STARTED, SUBMITTED, EXPIRED, AUTO_SUBMITTED
+  question_count    Int               // snapshot jumlah soal
+  started_at        DateTime          @default(now())
+  ends_at           DateTime?
+  submitted_at      DateTime?
+  score             Int?
+  breakdown_json    Json?             @default("{}")
+
+  attempt_questions AttemptQuestion[]
+  answers           Answer[]
+  results           AttemptResult?
+
+  @@index([user_id])
+  @@index([status])
+  @@index([started_at])
+  @@index([entitlement_id])
+}
+
+model AttemptQuestion {
+  id                String   @id @default(uuid())
+  attempt_id        String
+  attempt           Attempt  @relation(fields: [attempt_id], references: [id], onDelete: Cascade)
+  question_version_id String
+  question_version  QuestionVersion @relation("AttemptQuestions", fields: [question_version_id], references: [id])
+  position          Int      // urutan soal dalam attempt
+  option_order      Json?    @default("[]") // urutan opsi bila diacak
+  answer            Answer?
+
+  @@index([attempt_id])
+  @@index([question_version_id])
+  @@unique([attempt_id, position])
+}
+
+model Answer {
+  id                String   @id @default(uuid())
+  attempt_id        String
+  attempt           Attempt  @relation(fields: [attempt_id], references: [id], onDelete: Cascade)
+  attempt_question_id String @unique
+  attempt_question  AttemptQuestion @relation(fields: [attempt_question_id], references: [id], onDelete: Cascade)
+  option_label      String   // jawaban akhir yang dipilih
+  saved_at          DateTime @default(now())
+
+  @@index([attempt_id])
+  @@index([attempt_question_id])
+  @@unique([attempt_id, attempt_question_id])
+}
+
+model AttemptResult {
+  id                String   @id @default(uuid())
+  attempt_id        String   @unique
+  attempt           Attempt  @relation(fields: [attempt_id], references: [id], onDelete: Cascade)
+  total_score       Int
+  correct_count     Int
+  incorrect_count   Int
+  unanswered_count  Int
+  breakdown_json    Json?    @default("{}") // skor per kategori, subtopik
+  calculated_at     DateTime @default(now())
+
+  @@index([attempt_id])
+}
+
+// ---------- Audit & Consent ----------
+
+model AuditLog {
+  id                String   @id @default(uuid())
+  actor_id          String?
+  actor             User?    @relation("AuditActor", fields: [actor_id], references: [id], onDelete: SetNull)
+  action            String   // IMPORT_COMMIT, DEVICE_REVOKED, ENTITLEMENT_ACTIVATED, dll
+  entity_type       String
+  entity_id         String
+  before_after      Json?    @default("{}")
+  reason            String?
+  created_at        DateTime @default(now())
+
+  @@index([actor_id])
+  @@index([action])
+  @@index([entity_type])
+  @@index([created_at])
+}
+
+model Consent {
+  id                String   @id @default(uuid())
+  user_id           String
+  user              User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  document_version  String   // versi kebijakan privasi / ketentuan layanan
+  purpose           String
+  accepted_at       DateTime @default(now())
+
+  @@index([user_id])
+  @@index([document_version])
+}

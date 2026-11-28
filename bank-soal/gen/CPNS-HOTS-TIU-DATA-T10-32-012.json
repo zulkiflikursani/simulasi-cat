@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-DATA-T10-32-012",
+  "category": "TIU",
+  "subtopic_code": "TIU-DATA",
+  "package_code": "HOTS-050-T10",
+  "package_position": 32,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Perhatikan tabel berikut.\n\nKanal | Jan | Feb | Mar | Apr\nLoket | 120 | 110 | 95 | 90\nDaring | 60 | 75 | 70 | 65\nTelepon | 40 | 38 | 42 | 30\n\nBerapa persentase perubahan Daring dari periode pertama ke periode terakhir?",
+  "explanation": "Dari tabel, berapa persentase perubahan daring dari periode pertama ke periode terakhir? Jawaban yang konsisten dengan data adalah 8.3%. Perhitungan dilakukan langsung pada baris/kolom yang diminta tanpa memakai nilai di luar tabel.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Baca satuan dan periode pada judul tabel.",
+      "Temukan baris/kolom yang diminta.",
+      "Hitung selisih atau perubahan relatif sesuai pertanyaan."
+    ],
+    "rule_or_formula": "Perubahan relatif = (baru - lama) / lama x 100%.",
+    "elimination": "Buang opsi yang jauh dari perkiraan kasar dan opsi dengan satuan berbeda.",
+    "traps": [
+      "Memakai nilai baru sebagai penyebut.",
+      "Salah membaca kolom periode."
+    ],
+    "check_10_detik": "Apakah satuan jawaban sama dengan satuan pada tabel?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.6",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "13.3%",
+    "B": "5.3%",
+    "C": "10.8%",
+    "D": "2.8%",
+    "E": "8.3%"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

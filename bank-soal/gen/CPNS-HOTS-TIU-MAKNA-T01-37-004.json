@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-MAKNA-T01-37-004",
+  "category": "TIU",
+  "subtopic_code": "TIU-MAKNA",
+  "package_code": "HOTS-050-T01",
+  "package_position": 37,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah pernyataan berikut: \"Meskipun jumlah keluhan menurun, waktu penyelesaian layanan justru bertambah.\" (konteks: di unit pelayanan). Kata 'meskipun' pada kalimat tersebut menandai ...",
+  "explanation": "Konjungsi 'meskipun' menandai konsesi atau pertentangan.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Tandai kata penghubung dan kuantifier.",
+      "Tentukan fungsi kalimat: premis, simpulan, atau asumsi.",
+      "Pilih opsi yang tidak menambah informasi baru."
+    ],
+    "rule_or_formula": "Asumsi = syarat tersirat yang diperlukan agar pernyataan dapat dijalankan.",
+    "elimination": "Buang opsi yang merupakan simpulan langsung atau terlalu spesifik.",
+    "traps": [
+      "Menjawab dengan pengetahuan umum di luar teks.",
+      "Menukar sebab dan akibat."
+    ],
+    "check_10_detik": "Apakah opsi terpilih benar-benar tersirat, bukan ditambahkan?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pertentangan dengan harapan umum",
+    "B": "Penegasan kesimpulan",
+    "C": "Penambahan informasi setara",
+    "D": "Perincian contoh",
+    "E": "Sebab-akibat langsung"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

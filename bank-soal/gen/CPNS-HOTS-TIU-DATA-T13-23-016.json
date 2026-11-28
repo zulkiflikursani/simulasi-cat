@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-DATA-T13-23-016",
+  "category": "TIU",
+  "subtopic_code": "TIU-DATA",
+  "package_code": "HOTS-050-T13",
+  "package_position": 23,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Perhatikan tabel berikut.\n\nLayanan | TW1 | TW2 | TW3 | TW4\nPerizinan | 12 | 15 | 18 | 21\nKependudukan | 20 | 22 | 24 | 26\nKesehatan | 8 | 10 | 13 | 17\n\nBerapa jumlah nilai kolom TW3 untuk seluruh baris pada tabel?",
+  "explanation": "Dari tabel, berapa jumlah nilai kolom tw3 untuk seluruh baris pada tabel? Jawaban yang konsisten dengan data adalah 55. Perhitungan dilakukan langsung pada baris/kolom yang diminta tanpa memakai nilai di luar tabel.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Baca satuan dan periode pada judul tabel.",
+      "Temukan baris/kolom yang diminta.",
+      "Hitung selisih atau perubahan relatif sesuai pertanyaan."
+    ],
+    "rule_or_formula": "Perubahan relatif = (baru - lama) / lama x 100%.",
+    "elimination": "Buang opsi yang jauh dari perkiraan kasar dan opsi dengan satuan berbeda.",
+    "traps": [
+      "Memakai nilai baru sebagai penyebut.",
+      "Salah membaca kolom periode."
+    ],
+    "check_10_detik": "Apakah satuan jawaban sama dengan satuan pada tabel?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.6",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "45",
+    "B": "65",
+    "C": "50",
+    "D": "60",
+    "E": "55"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

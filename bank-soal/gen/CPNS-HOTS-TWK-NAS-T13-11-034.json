@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-NAS-T13-11-034",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "HOTS-050-T13",
+  "package_position": 11,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Seorang ASN di pemerintah desa diminta menjadi pembicara pada kegiatan yang dihadiri peserta dari beberapa negara. Ia memakai bahasa Indonesia, menyiapkan ringkasan bahasa Inggris, dan menjelaskan istilah daerah yang tidak ada padanannya. Sikap ini paling tepat dinilai sebagai ...",
+  "explanation": "Nasionalisme tidak berarti menutup diri; ia tampak pada penggunaan bahasa negara sebagai identitas sambil menjaga pesan tetap tersampaikan kepada audiens internasional.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2; UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pelanggaran karena ringkasan bahasa Inggris tidak diperlukan",
+    "B": "Penggunaan bahasa Indonesia sebagai Identitas bangsa dengan tetap memastikan komunikasi berjalan",
+    "C": "Sikap sempit karena forum internasional seharusnya sepenuhnya berbahasa asing",
+    "D": "Formalitas tanpa dampak pada citra bangsa",
+    "E": "Upaya menonjolkan diri di hadapan peserta asing"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

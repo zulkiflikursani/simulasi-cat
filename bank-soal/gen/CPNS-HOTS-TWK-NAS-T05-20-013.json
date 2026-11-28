@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-NAS-T05-20-013",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "HOTS-050-T05",
+  "package_position": 20,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Dalam upacara di pemerintah provinsi, seorang peserta memakai pakaian adat daerahnya yang berbeda dari peserta lain. Panitia mempertanyakan kesesuaiannya dengan ketentuan berpakaian. Penilaian yang paling tepat adalah ...",
+  "explanation": "Nasionalisme dan kebinekaan berjalan bersama: keberagaman budaya dihargai sepanjang ketertiban dan kekhidmatan upacara tetap terjaga.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Keberagaman pakaian adat dapat diterima selama tidak mengganggu kekhidmatan dan sesuai ketentuan yang berlaku",
+    "B": "Panitia sebaiknya membuat aturan baru saat upacara berlangsung",
+    "C": "Pakaian adat hanya boleh dipakai pada acara budaya, tidak pada upacara",
+    "D": "Peserta harus diminta pulang karena tidak seragam",
+    "E": "Keberagaman pakaian adat harus dilarang agar upacara tertib"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

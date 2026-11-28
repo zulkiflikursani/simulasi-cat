@@ -1,0 +1,199 @@
+'use client'
+
+import Link from 'next/link'
+import { useState } from 'react'
+import { storeSession } from '@/lib/auth-client'
+
+export default function RegisterPage() {
+  const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [error, setError] = useState('')
+  const [loading, setLoading] = useState(false)
+
+  // Step 2: verifikasi kode
+  const [step, setStep] = useState<1 | 2>(1)
+  const [devOtp, setDevOtp] = useState('')
+  const [code, setCode] = useState('')
+  const [verified, setVerified] = useState(false)
+  const [verifyMsg, setVerifyMsg] = useState('')
+
+  const handleRegister = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setError('')
+    setLoading(true)
+    try {
+      const res = await fetch('/api/auth/register', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, password }),
+      })
+      const data = await res.json()
+      if (!res.ok) {
+        setError(data.error || 'Gagal mendaftar')
+        return
+      }
+      if (data.dev_otp) {
+        setDevOtp(data.dev_otp)
+        setCode(data.dev_otp)
+      }
+      setStep(2)
+    } catch {
+      setError('Gagal terhubung ke server')
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleVerify = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setError('')
+    setVerifyMsg('')
+    setLoading(true)
+    try {
+      const res = await fetch('/api/auth/verify-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, code }),
+      })
+      const data = await res.json()
+      if (!res.ok) {
+        setError(data.error || 'Verifikasi gagal')
+        return
+      }
+      // Server menerbitkan sesi dan mengikat perangkat pada verifikasi berhasil.
+      if (data.token) storeSession(data.token, data.user, data.device_token)
+      setVerified(true)
+      setVerifyMsg(data.message || 'Email terverifikasi.')
+    } catch {
+      setError('Gagal terhubung ke server')
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  return (
+    <div className="min-h-screen flex items-center justify-center bg-stone-50 px-4">
+      <div className="max-w-md w-full">
+        <div className="card mx-auto">
+          <div className="text-center mb-8">
+            <h2 className="text-2xl font-semibold tracking-tight text-stone-900">
+              {step === 1 ? 'Buat akun baru' : verified ? 'Email terverifikasi' : 'Verifikasi email'}
+            </h2>
+            <p className="text-stone-500 text-sm mt-2">
+              {step === 1
+                ? 'Daftar untuk mulai latihan ujian CPNS'
+                : verified
+                ? 'Akun siap digunakan. Silakan masuk.'
+                : `Masukkan 6 digit kode yang dikirim ke ${email || 'email Anda'}`}
+            </p>
+          </div>
+
+          {error && (
+            <div role="alert" className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+              {error}
+            </div>
+          )}
+          {verified && (
+            <div role="status" className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
+              {verifyMsg}
+            </div>
+          )}
+
+          {step === 1 && (
+            <form onSubmit={handleRegister} className="space-y-4">
+              <div>
+                <label className="label">Nama lengkap</label>
+                <input
+                  type="text"
+                  className="input"
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  placeholder="Budi Santoso"
+                  required
+                />
+              </div>
+              <div>
+                <label className="label">Email</label>
+                <input
+                  type="email"
+                  className="input"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  placeholder="nama@contoh.com"
+                  required
+                />
+              </div>
+              <div>
+                <label className="label">Password</label>
+                <input
+                  type="password"
+                  className="input"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="••••••••"
+                  required
+                  minLength={8}
+                />
+              </div>
+              <button type="submit" className="btn btn-primary w-full py-3" disabled={loading}>
+                {loading ? 'Memproses...' : 'Daftar'}
+              </button>
+            </form>
+          )}
+
+          {step === 2 && !verified && (
+            <form onSubmit={handleVerify} className="space-y-4">
+              {devOtp && (
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-800">
+                  Mode pengembangan (tanpa mail server): kode verifikasi Anda{' '}
+                  <span className="font-mono font-bold text-base tracking-widest">{devOtp}</span>
+                </div>
+              )}
+              <div>
+                <label className="label">Kode verifikasi</label>
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  pattern="[0-9]{6}"
+                  maxLength={6}
+                  className="input text-center font-mono text-xl tracking-[0.5em]"
+                  value={code}
+                  onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
+                  placeholder="000000"
+                  required
+                />
+              </div>
+              <button type="submit" className="btn btn-primary w-full py-3" disabled={loading || code.length !== 6}>
+                {loading ? 'Memverifikasi...' : 'Verifikasi'}
+              </button>
+            </form>
+          )}
+
+          {step === 2 && verified && (
+            <div className="text-center">
+              <Link href="/dashboard" className="btn btn-primary w-full py-3">
+                Lanjut ke Dashboard
+              </Link>
+            </div>
+          )}
+
+          <p className="text-center text-sm text-stone-500 mt-6">
+            {verified ? (
+              <>
+                Kembali ke <Link href="/" className="text-amber-600 hover:text-amber-700 font-medium">Beranda</Link>
+              </>
+            ) : (
+              <>
+                Sudah punya akun?{' '}
+                <Link href="/auth/login" className="text-amber-600 hover:text-amber-700 font-medium">
+                  Masuk
+                </Link>
+              </>
+            )}
+          </p>
+        </div>
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ARITMATIKA-T06-35-010",
+  "category": "TIU",
+  "subtopic_code": "TIU-ARITMATIKA",
+  "package_code": "HOTS-050-T06",
+  "package_position": 35,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Pada suatu seleksi, 1150 orang mendaftar. Sebanyak 45% lulus seleksi administrasi. Dari yang lulus administrasi, 1/2 lulus seleksi kompetensi. Dari yang lulus kompetensi, 75% lulus seleksi akhir. Berapa orang yang TIDAK lulus seleksi akhir?",
+  "explanation": "Lolos administrasi 1150 x 45% = 517. Lolos kompetensi 517 x 1/2 = 258. Lolos akhir 258 x 75% = 194. Tidak lolos = 1150 - 194 = 956.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Terapkan setiap tahap berurutan, bukan persen dari total awal.",
+      "Kalikan hasil tahap sebelumnya dengan pecahan/persen berikutnya.",
+      "Kurangi hasil akhir dari jumlah awal untuk yang tidak lolos."
+    ],
+    "rule_or_formula": "Lolos akhir = total x p1 x f x p2; Tidak lolos = total - lolos akhir.",
+    "elimination": "Buang opsi yang lebih besar dari total atau bukan bilangan bulat.",
+    "traps": [
+      "Menghitung persen dari seluruh pendaftar, bukan sisa tahap sebelumnya.",
+      "Membalik urutan tahap."
+    ],
+    "check_10_detik": "Hasil akhir harus lebih kecil dari total dan konsisten dengan rantai tahap."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 9.1"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "892",
+    "B": "194",
+    "C": "633",
+    "D": "956",
+    "E": "1006"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

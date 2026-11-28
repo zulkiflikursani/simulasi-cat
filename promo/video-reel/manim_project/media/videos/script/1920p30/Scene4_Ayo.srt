@@ -1,0 +1,12 @@
+1
+00:00:02,000 --> 00:00:02,600
+Link di bio.
+
+2
+00:00:02,000 --> 00:00:03,000
+Coba trial gratisnya.
+
+3
+00:00:02,000 --> 00:00:03,500
+Simpan. Kirim ke teman satu angkatan.
+

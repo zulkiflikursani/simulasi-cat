@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-NAS-T16-05-043",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "HOTS-050-T16",
+  "package_position": 5,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Bencana melanda dua dinas perhubungan daerah berbatasan. Daerah A memiliki logistik berlebih, daerah B kekurangan tenda. Keduanya berbeda afiliasi politik kepala daerah. Tindakan yang paling mencerminkan kepentingan bangsa adalah ...",
+  "explanation": "Bantuan lintas daerah yang terkoordinasi dan tercatat mengutamakan keselamatan warga sekaligus menjaga akuntabilitas, tanpa terjebak perbedaan politik.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1 (checklist LIMA)",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Memberikan bantuan hanya jika daerah B meminta secara resmi kepada kepala daerah A",
+    "B": "Memanfaatkan situasi untuk meminta imbalan politik",
+    "C": "Mengirim bantuan secara langsung tanpa pencatatan agar cepat",
+    "D": "Menunggu instruksi pusat sebelum memberikan bantuan apa pun",
+    "E": "Menyusun mekanisme bantuan lintas daerah dengan pencatatan dan koordinasi resmi"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

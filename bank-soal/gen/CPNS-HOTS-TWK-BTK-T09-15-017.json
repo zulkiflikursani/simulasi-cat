@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-BTK-T09-15-017",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "HOTS-050-T09",
+  "package_position": 15,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Warga di pemerintah kota menolak pembangunan rumah ibadah kelompok minoritas dengan alasan mayoritas warga tidak setuju. Tanggapan paling sesuai prinsip kebinekaan adalah ...",
+  "explanation": "Kebinekaan menuntut pelayanan yang setara berdasarkan aturan dan perlindungan hak kelompok minoritas, bukan keputusan berdasarkan suara mayoritas semata.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UUD 1945 Pasal 29 ayat (2); FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Mengizinkan tanpa proses dan dialog",
+    "B": "Memproses permohonan sesuai aturan, menfasilitasi dialog, dan melindungi hak beribadah tanpa diskriminasi",
+    "C": "Memindahkan kelompok tersebut ke daerah lain",
+    "D": "Menolak karena mayoritas warga tidak setuju",
+    "E": "Menunda permanen tanpa kepastian hukum"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

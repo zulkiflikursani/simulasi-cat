@@ -1,0 +1,47 @@
+{
+  "external_id": "CPNS-HOTS-TIU-FIGURAL-T18-34-054",
+  "category": "TIU",
+  "subtopic_code": "TIU-FIGURAL",
+  "package_code": "HOTS-050-T18",
+  "package_position": 34,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Perhatikan pola gambar berikut. Gambar yang tepat untuk mengisi tanda tanya adalah ...",
+  "explanation": "Penanda pada gambar bergerak dengan pola jumlah titik bertambah 3 per langkah. Setelah menerapkan pola yang sama pada gambar keempat, hasilnya adalah 16.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Pilih satu penanda tetap (titik atau posisi bentuk).",
+      "Bandingkan posisi penanda antara gambar pertama dan kedua.",
+      "Terapkan perubahan yang sama sampai gambar kelima."
+    ],
+    "rule_or_formula": "Transformasi: jumlah titik bertambah 3 per langkah.",
+    "elimination": "Buang opsi yang posisinya tidak sesuai hitungan langkah.",
+    "traps": [
+      "Mengikuti bentuk keseluruhan tanpa penanda.",
+      "Menghitung rotasi berlawanan arah."
+    ],
+    "check_10_detik": "Hitung ulang langkah dari gambar pertama sampai kelima."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 5",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "13",
+    "B": "20",
+    "C": "19",
+    "D": "11",
+    "E": "16"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  },
+  "image_url": "assets/figural/CPNS-HOTS-TIU-FIGURAL-T18-34-054.svg",
+  "image_alt_text": "Empat kotak berisi titik bertambah tetap sebanyak 3 setiap langkah, dimulai dari 4; kotak kelima ditandai tanda tanya."
+}

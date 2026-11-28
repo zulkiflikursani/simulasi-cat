@@ -1,0 +1,23 @@
+# File sumber import (privat)
+.private/
+
+# Rahasia & konfigurasi lokal
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Dependensi & hasil build
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Artefak pemeriksaan lokal
+screenshot-*.png
+
+# Alat lokal
+.hermes/
+
+# Sistem operasi
+.DS_Store

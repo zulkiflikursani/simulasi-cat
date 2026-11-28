@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-ETOS-T04-45-005",
+  "category": "TKP",
+  "subtopic_code": "TKP-ETOS",
+  "package_code": "HOTS-050-T04",
+  "package_position": 45,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Anda diminta mempelajari bidang baru untuk mendukung program perizinan usaha di pemerintah kabupaten, sementara pengalaman Anda terbatas. Tindakan paling tepat adalah ...",
+  "explanation": "Etos belajar tampak pada rencana pembelajaran, pendampingan, dan umpan balik, bukan penolakan atau pelepasan tanggung jawab.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengerjakan sebisanya tanpa meminta bantuan",
+    "B": "Menunggu pelatihan resmi tanpa memulai pembelajaran",
+    "C": "Menyerahkan seluruh tugas kepada rekan yang berpengalaman",
+    "D": "Menolak tugas karena bukan bidang Anda",
+    "E": "Menyusun rencana belajar singkat, mencari pendamping berpengalaman, dan meminta umpan balik atas hasil kerja"
+  },
+  "answer_key": {
+    "score_a": 3,
+    "score_b": 2,
+    "score_c": 4,
+    "score_d": 1,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 3: bekerja tanpa dukungan berisiko pada mutu.",
+    "B": "Skor 2: menunggu tanpa inisiatif.",
+    "C": "Skor 4: menyelesaikan pekerjaan, tetapi tidak mengembangkan kapasitas.",
+    "D": "Skor 1: menolak pengembangan kapasitas.",
+    "E": "Skor 5: pembelajaran terarah, pendampingan, dan umpan balik."
+  }
+}

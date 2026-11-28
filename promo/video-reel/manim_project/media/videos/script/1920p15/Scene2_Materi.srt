@@ -1,0 +1,12 @@
+1
+00:00:04,400 --> 00:00:05,400
+Seribu soal HOTS.
+
+2
+00:00:04,400 --> 00:00:05,900
+400 TWK, 400 TIU, 200 TKP.
+
+3
+00:00:04,400 --> 00:00:06,700
+Timer jalan. Waktu habis, terkirim otomatis.
+

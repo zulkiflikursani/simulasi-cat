@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KERJASAMA-T06-47-009",
+  "category": "TKP",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_code": "HOTS-050-T06",
+  "package_position": 47,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Tim Anda di pemerintah provinsi berhasil menyelesaikan program bantuan sosial lebih cepat. Salah satu anggota mengklaim keberhasilan itu sebagai hasil kerjanya sendiri di rapat. Tindakan paling tepat adalah ...",
+  "explanation": "Kepemimpinan menjaga keadilan pengakuan dengan data, sekaligus membina perilaku secara privat agar hubungan kerja tetap sehat.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengkritik anggota tersebut di depan rapat",
+    "B": "Mengurangi peran anggota tersebut pada proyek berikutnya",
+    "C": "Melaporkan anggota tersebut kepada atasan tanpa pembicaraan",
+    "D": "Menegaskan kontribusi seluruh tim dengan data, mengapresiasi semua pihak, dan membahas perilaku tersebut secara privat",
+    "E": "Membiarkan klaim itu agar tim tidak berkonflik"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 2,
+    "score_c": 3,
+    "score_d": 5,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Skor 4: benar secara substansi, tetapi mempermalukan di forum.",
+    "B": "Skor 2: tindakan tanpa pembinaan.",
+    "C": "Skor 3: eskalasi sebelum dialog.",
+    "D": "Skor 5: mengoreksi informasi secara faktual dan menangani perilaku secara privat.",
+    "E": "Skor 1: membiarkan ketidakadilan pengakuan."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PEMDA-T18-02-053",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_code": "HOTS-050-T18",
+  "package_position": 2,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Program air bersih di badan layanan umum daerah berhasil di satu kecamatan tetapi gagal di kecamatan lain dengan kondisi serupa. Langkah evaluasi paling tepat adalah ...",
+  "explanation": "Perluasan program memerlukan analisis faktor pembeda; satu keberhasilan belum membuktikan program layak direplikasi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Memperluas program ke seluruh kecamatan karena sudah ada satu keberhasilan",
+    "B": "Menyerahkan evaluasi kepada konsultan tanpa data internal",
+    "C": "Menghentikan program karena hasilnya tidak merata",
+    "D": "Membandingkan pelaksanaan, kapasitas pelaksana, dan data sasaran sebelum memperluas program",
+    "E": "Mengganti seluruh pelaksana di kecamatan yang gagal"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

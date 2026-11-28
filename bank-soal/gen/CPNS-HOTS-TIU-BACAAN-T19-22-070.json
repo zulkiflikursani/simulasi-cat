@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T19-22-070",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 22,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPenutupan kawasan tangkap untuk pemulihan stok ikan sering ditolak warga karena dianggap mematikan pendapatan. Penolakan itu masuk akal bila larangan tidak disertai alternatif penghidupan. Namun data beberapa daerah menunjukkan stok ikan pulih lebih cepat ketika larangan disertai program pekerjaan sementara, pelatihan pengolahan hasil, dan kepastian pasar. Sebaliknya, penutupan tanpa kompensasi justru mendorong penangkapan gelap karena warga tetap membutuhkan penghasilan. Kebijakan konservasi yang bertahan lama umumnya bersandar pada kesepakatan warga, bukan hanya pada pengawasan.\n\nPenerapan paling sesuai prinsip wacana adalah ...",
+  "explanation": "Larangan bertahap dengan program pendamping mencerminkan prinsip wacana.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari opsi yang menggabungkan larangan dan penghidupan"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Menunda konservasi sampai stok habis",
+    "B": "Menaikkan sanksi tanpa dialog",
+    "C": "Menutup kawasan tanpa program pendamping",
+    "D": "Menyerahkan pengelolaan sepenuhnya kepada pasar",
+    "E": "Menetapkan larangan bertahap sambil menyiapkan pekerjaan sementara dan pasar hasil olahan"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

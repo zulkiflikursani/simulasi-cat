@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KEPUTUSAN-T05-41-008",
+  "category": "TKP",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_code": "HOTS-050-T05",
+  "package_position": 41,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Anda mengetahui bahwa keputusan atasan mengenai bantuan sosial di pemerintah provinsi berpotensi merugikan kelompok rentan, tetapi keputusan itu sudah diumumkan. Tindakan paling tepat adalah ...",
+  "explanation": "Tanggung jawab keputusan diwujudkan dengan analisis dampak tertulis dan usulan mitigasi melalui jalur yang tepat.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menolak melaksanakan tanpa penjelasan",
+    "B": "Melaksanakan tanpa catatan karena keputusan sudah diumumkan",
+    "C": "Membiarkan karena bukan kewenangan Anda",
+    "D": "Menyampaikan keberatan melalui media sosial",
+    "E": "Menyampaikan analisis dampak secara tertulis melalui jalur resmi dan mengusulkan mitigasi bagi kelompok terdampak"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 3,
+    "score_c": 2,
+    "score_d": 1,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 4: menolak tanpa memberi alternatif.",
+    "B": "Skor 3: melaksanakan tanpa mencatat risiko.",
+    "C": "Skor 2: pembiaran terhadap dampak yang diketahui.",
+    "D": "Skor 1: menempuh jalur publik tanpa menyelesaikan masalah internal.",
+    "E": "Skor 5: keberatan berbasis analisis melalui kanal resmi disertai solusi."
+  }
+}

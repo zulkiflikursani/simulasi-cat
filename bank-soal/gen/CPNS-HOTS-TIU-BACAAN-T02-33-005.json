@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T02-33-005",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T02",
+  "package_position": 33,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPemotongan anggaran perjalanan dinas dan rapat sering dipakai sebagai bukti efisiensi. Namun efisiensi sejati bukan sekadar menurunkan belanja, melainkan perbandingan antara hasil layanan dan sumber daya yang dipakai. Sebuah dinas dapat memangkas anggaran pelatihan hingga sepertiga, tetapi jika kesalahan layanan meningkat dan warga harus mengulang pengurusan, biaya sosial yang muncul justru lebih besar. Karena itu, ukuran efisiensi perlu memuat mutu layanan, waktu penyelesaian, dan jumlah keluhan. Tanpa ukuran hasil, pemotongan anggaran hanya memindahkan beban: dari kas negara ke waktu dan biaya warga. Efisiensi yang dihitung secara sempit juga mendorong unit kerja menunda pemeliharaan, yang biayanya muncul lebih besar pada tahun berikutnya.\n\nInformasi berikut paling melemahkan argumen penulis apabila benar, yaitu ...",
+  "explanation": "Bila pemotongan pelatihan disertai perbaikan sistem dan keluhan turun, klaim bahwa pemotongan menaikkan kesalahan layanan melemah.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari bukti yang berlawanan dengan klaim sebab-akibat penulis"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian dinas memangkas anggaran perjalanan dinas",
+    "B": "Pelatihan pegawai memerlukan biaya yang tidak kecil",
+    "C": "Unit yang memangkas anggaran pelatihan mencatat penurunan keluhan karena sistem diperbaiki",
+    "D": "Pemerintah daerah memiliki keterbatasan anggaran",
+    "E": "Warga menilai layanan publik perlu dipercepat"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

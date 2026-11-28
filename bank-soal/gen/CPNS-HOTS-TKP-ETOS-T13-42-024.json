@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-ETOS-T13-42-024",
+  "category": "TKP",
+  "subtopic_code": "TKP-ETOS",
+  "package_code": "HOTS-050-T13",
+  "package_position": 42,
+  "cognitive_level": "L3",
+  "difficulty": "EASY",
+  "stem": "Beban kerja di pemerintah desa meningkat tajam karena lonjakan permohonan bantuan pertanian. Anda mulai merasa kelelahan dan mutu pekerjaan menurun. Tindakan paling tepat adalah ...",
+  "explanation": "Beban berlebih dikelola dengan komunikasi kapasitas dan usulan prioritas, bukan menurunkan standar atau bekerja tanpa batas.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengomunikasikan kapasitas dan mutu pekerjaan kepada atasan disertai usulan prioritas serta pembagian beban",
+    "B": "Menurunkan standar pemeriksaan agar cepat selesai",
+    "C": "Bekerja lembur tanpa batas sampai semua selesai",
+    "D": "Mengambil cuti mendadak tanpa memberi informasi pekerjaan",
+    "E": "Membiarkan antrean menumpuk tanpa memberi tahu atasan"
+  },
+  "answer_key": {
+    "score_a": 5,
+    "score_b": 1,
+    "score_c": 4,
+    "score_d": 3,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Skor 5: mengelola kapasitas secara terbuka dan mengusulkan solusi.",
+    "B": "Skor 1: menurunkan standar pemeriksaan.",
+    "C": "Skor 4: dedikasi tinggi, tetapi berisiko pada kesehatan dan mutu.",
+    "D": "Skor 3: cuti mendadak tanpa serah terima.",
+    "E": "Skor 2: membiarkan masalah tanpa komunikasi."
+  }
+}

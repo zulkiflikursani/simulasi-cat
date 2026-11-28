@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-SILOGISME-T08-39-019",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_code": "HOTS-050-T08",
+  "package_position": 39,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Semua penyuluh yang terlatih menguasai pengendalian hama. Sebagian kelompok tani adalah penyuluh yang terlatih. Simpulan yang paling tepat adalah ...",
+  "explanation": "Silogisme semua A adalah B; sebagian C adalah A, maka sebagian C adalah B. Karena itu simpulan 'Sebagian kelompok tani menguasai pengendalian hama.' yang dapat dipertanggungjawabkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai kuantifier setiap premis (semua/sebagian/tidak ada).",
+      "Gambar irisan dua kelompok pada premis.",
+      "Pilih simpulan yang tidak melampaui informasi premis."
+    ],
+    "rule_or_formula": "Semua A adalah B; sebagian C adalah A -> sebagian C adalah B.",
+    "elimination": "Buang simpulan yang membalik 'semua' atau menambahkan informasi negatif baru.",
+    "traps": [
+      "Membalik kuantifier.",
+      "Menyimpulkan 'sebagian tidak' dari 'sebagian adalah'."
+    ],
+    "check_10_detik": "Apakah setiap kata pada simpulan sudah ada dukungannya di premis?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.2",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian kelompok tani menguasai pengendalian hama.",
+    "B": "Semua kelompok tani menguasai pengendalian hama.",
+    "C": "Sebagian kelompok tani tidak termasuk penyuluh.",
+    "D": "Sebagian kelompok tani tidak menguasai pengendalian hama.",
+    "E": "Semua penyuluh yang terlatih adalah kelompok tani."
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T14-26-057",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T14",
+  "package_position": 26,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nKekhawatiran bahwa otomatisasi menghapus seluruh pekerjaan sering melampaui bukti. Yang lebih sering terjadi adalah perubahan komposisi tugas: pekerjaan rutin berkurang, sementara pekerjaan yang menuntut penilaian, komunikasi, dan penanganan situasi tak terduga bertambah. Dampaknya tidak seragam. Pekerja dengan keterampilan yang dapat dipindahkan lebih mudah beradaptasi, sedangkan pekerja yang tugasnya sangat spesifik menghadapi risiko lebih besar. Karena itu, kebijakan pelatihan yang hanya mengajarkan penggunaan perangkat baru kurang memadai; yang dibutuhkan adalah pelatihan yang melatih penalaran dan kemampuan belajar ulang. Tanpa itu, otomatisasi memperlebar kesenjangan meski jumlah lapangan kerja tidak berkurang.\n\nKata 'dipindahkan' pada frasa 'keterampilan yang dapat dipindahkan' bermakna ...",
+  "explanation": "Konteksnya keterampilan yang berlaku lintas pekerjaan (transferable).",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Uji makna kandidat dalam kalimat"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Dapat dihapus dari kurikulum",
+    "B": "Dapat digantikan oleh mesin",
+    "C": "Dapat diajarkan dalam satu hari",
+    "D": "Dapat dipindahkan ke pegawai lain",
+    "E": "Dapat digunakan pada pekerjaan atau konteks lain"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

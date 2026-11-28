@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-UUD-T17-08-079",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "HOTS-050-T17",
+  "package_position": 8,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Di dinas lingkungan hidup pada layanan pengelolaan sampah, Warga mengajukan permohonan uji materiil atas peraturan daerah yang dianggap bertentangan dengan undang-undang. Lembaga yang berwenang menguji peraturan daerah tersebut adalah ...",
+  "explanation": "Peraturan daerah diuji terhadap undang-undang melalui Mahkamah Agung; pengujian undang-undang terhadap UUD adalah kewenangan Mahkamah Konstitusi.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UUD 1945 Pasal 24A ayat (1); UU 12/2011",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Ombudsman",
+    "B": "DPRD",
+    "C": "Mahkamah Konstitusi",
+    "D": "Mahkamah Agung",
+    "E": "Komisi Yudisial"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

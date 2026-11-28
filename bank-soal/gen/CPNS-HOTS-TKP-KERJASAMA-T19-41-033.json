@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KERJASAMA-T19-41-033",
+  "category": "TKP",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_code": "HOTS-050-T19",
+  "package_position": 41,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Anggota tim Anda di badan layanan umum daerah berkinerja menurun karena masalah keluarga. Pekerjaan air bersih menumpuk. Tindakan paling tepat adalah ...",
+  "explanation": "Masalah kinerja dibahas secara privat dan empatik, diikuti penyesuaian beban yang wajar serta pembagian tugas yang jelas.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Memberi peringatan tertulis agar ia memperbaiki kinerja segera",
+    "B": "Mengumumkan penurunan kinerjanya dalam rapat tim",
+    "C": "Memindahkan seluruh tugasnya ke anggota lain tanpa penjelasan",
+    "D": "Membiarkan tanpa pembicaraan karena urusan pribadi",
+    "E": "Membicarakan secara empatik, menyepakati penyesuaian beban sementara, dan mengatur pembagian tugas tim"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 1,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 4: tindakan formal sebelum memahami akar masalah.",
+    "B": "Skor 1: mempermalukan anggota tim.",
+    "C": "Skor 3: memindahkan beban tanpa dialog dan tanpa rencana.",
+    "D": "Skor 2: pembiaran membuat pekerjaan terbengkalai.",
+    "E": "Skor 5: empati disertai solusi beban kerja dan kejelasan tim."
+  }
+}

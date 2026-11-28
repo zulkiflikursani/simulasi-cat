@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PKN-T19-11-038",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 11,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Seorang ASN di pemerintah desa menjadi anggota grup pendukung calon tertentu dan aktif mengomentari kebijakan pesaing. Evaluasi paling tepat adalah ...",
+  "explanation": "ASN memiliki hak memilih, tetapi dilarang menunjukkan keberpihakan dalam bentuk kampanye atau dukungan aktif yang merusak netralitas.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UU 20/2023 tentang ASN; FAST-TRACK-HOTS-CPNS.md bab 6.3",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sah selama dilakukan di luar jam kerja tanpa seragam",
+    "B": "Sah bila calon tersebut sejalan dengan kebijakan instansi",
+    "C": "Sah karena ASN juga warga negara yang punya hak politik",
+    "D": "Sah bila tidak menggunakan anggaran negara",
+    "E": "Melanggar prinsip netralitas ASN karena posisi dan fasilitas publik tidak boleh dipakai untuk mendukung peserta pemilu"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

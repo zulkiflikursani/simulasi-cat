@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-T18-17-062",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T18",
+  "package_position": 17,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Di dinas sosial daerah pada layanan bantuan korban bencana, kepala dinas sosial diminta memilih vendor untuk program bantuan korban bencana. Salah satu vendor dimiliki kerabatnya dan menawarkan harga wajar. Keputusan yang paling sesuai nilai integritas dan keadilan adalah ...",
+  "explanation": "Konflik kepentingan diselesaikan dengan pengunduran diri dari pengambilan keputusan dan penilaian independen, bukan dengan menyembunyikan hubungan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Memilih vendor tersebut karena harganya wajar",
+    "B": "Menunda program sampai kerabatnya tidak lagi berusaha",
+    "C": "Menyatakan konflik kepentingan, menarik diri dari penilaian, dan menyerahkan keputusan kepada panitia independen",
+    "D": "Memilih vendor kerabat dengan syarat tidak diketahui publik",
+    "E": "Memilih vendor lain tanpa penilaian agar terlihat netral"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

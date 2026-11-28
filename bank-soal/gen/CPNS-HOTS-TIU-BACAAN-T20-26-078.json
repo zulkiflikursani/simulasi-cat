@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T20-26-078",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T20",
+  "package_position": 26,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPerdebatan energi terbarukan sering berhenti pada angka biaya awal yang lebih tinggi dibandingkan pembangkit fosil. Cara membaca angka itu perlu diperbaiki: biaya pembangkit fosil belum memuat biaya kesehatan akibat polusi dan biaya penanganan perubahan iklim. Bila biaya tersebut diperhitungkan, selisihnya menyempit dan pada beberapa wilayah terbalik. Persoalan berikutnya adalah transisi: pekerja di sektor fosil membutuhkan pelatihan ulang dan jaminan masa peralihan. Tanpa perencanaan itu, penolakan terhadap energi terbarukan menguat bukan karena teknologinya buruk, melainkan karena biaya transisi ditanggung kelompok yang paling tidak siap.\n\nPernyataan berikut TIDAK didukung wacana, yaitu ...",
+  "explanation": "Wacana justru menyatakan penolakan bukan karena teknologinya buruk.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari kalimat 'bukan karena teknologinya buruk'"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pekerja fosil membutuhkan pelatihan ulang",
+    "B": "Di beberapa wilayah selisih biaya terbalik",
+    "C": "Penolakan terhadap energi terbarukan murni karena teknologinya buruk",
+    "D": "Biaya kesehatan polusi belum dimuat dalam angka fosil",
+    "E": "Transisi memerlukan jaminan masa peralihan"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

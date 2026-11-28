@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-BTK-T04-05-006",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "HOTS-050-T04",
+  "package_position": 5,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Di pemerintah kabupaten pada layanan perizinan usaha, Seorang tokoh masyarakat menyatakan bahwa toleransi berarti kelompok minoritas harus mengikuti kebiasaan mayoritas. Evaluasi paling tepat adalah ...",
+  "explanation": "Toleransi bukan penyeragaman; ia menghormati hak setiap kelompok menjalankan keyakinan dan budayanya dalam batas hukum.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pernyataan benar bila dilakukan secara damai",
+    "B": "Pernyataan benar untuk urusan keagamaan",
+    "C": "Pernyataan tidak relevan dengan kebinekaan",
+    "D": "Pernyataan benar karena mayoritas menentukan aturan sosial",
+    "E": "Pernyataan keliru karena toleransi menghormati perbedaan tanpa memaksa satu kelompok mengikuti kelompok lain"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

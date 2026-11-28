@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-UUD-T14-19-067",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "HOTS-050-T14",
+  "package_position": 19,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Di kantor kecamatan pada layanan administrasi kependudukan, camat menolak memberikan keterangan kepada DPR dengan alasan kesibukan. Mekanisme yang paling tepat menurut sistem ketatanegaraan adalah ...",
+  "explanation": "Fungsi pengawasan DPR dijalankan melalui hak angket, interpelasi, dan pemanggilan resmi; pemberhentian bukan kewenangan DPR dalam konteks ini.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UUD 1945 Pasal 20A; UU 17/2014",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "DPR membiarkan karena pejabat lebih memahami kebijakan",
+    "B": "DPR menyerahkan persoalan kepada BPK",
+    "C": "DPR menggunakan hak angket dan memanggil secara resmi sesuai prosedur yang berlaku",
+    "D": "DPR langsung memberhentikan pejabat tersebut",
+    "E": "DPR meminta Mahkamah Konstitusi memanggil pejabat tersebut"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-MAKNA-T12-23-021",
+  "category": "TIU",
+  "subtopic_code": "TIU-MAKNA",
+  "package_code": "HOTS-050-T12",
+  "package_position": 23,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Bacalah pernyataan berikut: \"Semua pegawai yang terlambat lebih dari tiga kali akan menerima surat peringatan.\" (konteks: di kantor daerah). Asumsi yang paling tepat dari pernyataan tersebut adalah ...",
+  "explanation": "Agar ketentuan dapat dijalankan adil, pegawai perlu mengetahui aturan yang mengikatnya.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Tandai kata penghubung dan kuantifier.",
+      "Tentukan fungsi kalimat: premis, simpulan, atau asumsi.",
+      "Pilih opsi yang tidak menambah informasi baru."
+    ],
+    "rule_or_formula": "Asumsi = syarat tersirat yang diperlukan agar pernyataan dapat dijalankan.",
+    "elimination": "Buang opsi yang merupakan simpulan langsung atau terlalu spesifik.",
+    "traps": [
+      "Menjawab dengan pengetahuan umum di luar teks.",
+      "Menukar sebab dan akibat."
+    ],
+    "check_10_detik": "Apakah opsi terpilih benar-benar tersirat, bukan ditambahkan?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Keterlambatan tidak pernah dicatat",
+    "B": "Semua pegawai sering terlambat",
+    "C": "Surat peringatan diberikan kepada semua pegawai",
+    "D": "Pegawai mengetahui ketentuan keterlambatan yang berlaku",
+    "E": "Pegawai baru tidak dikenai ketentuan"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

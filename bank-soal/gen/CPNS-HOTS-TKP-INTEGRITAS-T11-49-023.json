@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-T11-49-023",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T11",
+  "package_position": 49,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Anda menemukan selisih kas pada laporan bantuan pertanian di pemerintah desa. Rekan yang menangani menyarankan menutup selisih itu dengan dana kegiatan lain agar laporan tetap seimbang. Tindakan paling tepat adalah ...",
+  "explanation": "Selisih kas wajib ditelusuri dan dilaporkan. Menutup dengan dana lain atau mengubah angka adalah pemalsuan; menunggu audit tanpa tindakan memperbesar risiko.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta rekan menyelesaikan sendiri tanpa pelaporan",
+    "B": "Menolak penutupan selisih, menelusuri penyebab, dan melaporkan temuan melalui jalur pengawasan internal",
+    "C": "Menunggu audit berikutnya tanpa melakukan penelusuran",
+    "D": "Mengganti angka pada laporan agar selisih hilang",
+    "E": "Menutup selisih dengan dana kegiatan lain agar laporan seimbang"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 5,
+    "score_c": 3,
+    "score_d": 1,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Skor 4: menyerahkan tanpa memastikan tindak lanjut.",
+    "B": "Skor 5: transparan, menelusuri akar masalah, dan melaporkan melalui kanal resmi.",
+    "C": "Skor 3: membiarkan masalah tanpa tindakan.",
+    "D": "Skor 1: memalsukan laporan keuangan.",
+    "E": "Skor 2: menutupi selisih dengan dana lain, melanggar akuntabilitas."
+  }
+}

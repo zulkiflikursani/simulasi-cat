@@ -1,0 +1,53 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-0001",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T01",
+  "package_position": 6,
+  "question_type": "TKP",
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Warga datang ke kantor desa untuk mengurus kependudukan pada jam akhr kerja. Petugas menyatakan sistem sudah tutup dan minta warga datang besok pagi. Warga terburu-buru karena berangkat jauh. Tindakan paling tepat petugas adalah …",
+  "options": {
+    "A": "Menerima berkas secara paksa tanpa memeriksa kelengkapan agar warga tidak kembali lagi.",
+    "B": "Menjelaskan batas waktu sistem, memberikan nomor antrian prioritas untuk hari berikutnya, dan mencatat kontak warga untuk konfirmasi jika berkas lengkap.",
+    "C": "Mengalihkan warga ke petugas lain tanpa memberitahukan alasan.",
+    "D": "Memberi tahu warga untuk datang besok tanpa antrian prioritas atau kontak lanjutan.",
+    "E": "Menerima berkas tetapi meminta biaya 'pelayanan cepat' agar diproses hari itu."
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 3,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: melanggar prosedur dan berpotensi pungli, memalsukan kelengkapan berkas.",
+    "B": "Skor 5: jujur soal batas sistem, menyediakan solusi konkret (antrian prioritas + kontak), dan menjaga kepentingan warga.",
+    "C": "Skor 2: menghindari tanggung jawab dan memberatkan warga tanpa informasi.",
+    "D": "Skor 3: jujur tetapi tidak memberikan solusi atau follow-up yang cukup.",
+    "E": "Skor 4: tampak membantu namun melibatkan praktik yang tidak transparan dan berpotensi pungli."
+  },
+  "explanation": "Skor 5 adalah opsi B karena menggabungkan kejujuran data, prosedur, solusi konkret, dan tindak lanjut dokumentasi. Opsi A dan E melanggar integritas. Opsi C dan D kurang memiliki ownership.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+      "Pilih opsi yang jujur, prosedural, dan menyediakan tindak lanjut dokumentasi.",
+      "Hindari opsi yang melibatkan uang atau memalsukan proses."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP.",
+    "elimination": "Buang opsi yang melanggar integritas, prosedur, atau tidak proporsional.",
+    "traps": [
+      "Memilih jawaban terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa alasan atau tindak lanjut."
+    ],
+    "check_10_detik": "Pasti opsi yang dipilih memiliki skor 5 dan alasan per opsi telah ditulis."
+  },
+  "source_refs": ["FAST-TRACK-HOTS-CPNS.md bab 7", "BANK-SOAL-1000-HOTS-SPEC.md bab 9.5"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}

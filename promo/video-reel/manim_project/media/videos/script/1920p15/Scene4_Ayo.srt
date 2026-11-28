@@ -1,0 +1,12 @@
+1
+00:00:02,133 --> 00:00:02,733
+Link di bio.
+
+2
+00:00:02,133 --> 00:00:03,133
+Coba trial gratisnya.
+
+3
+00:00:02,133 --> 00:00:03,633
+Simpan. Kirim ke teman satu angkatan.
+

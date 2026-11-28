@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KEPUTUSAN-T15-42-019",
+  "category": "TKP",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_code": "HOTS-050-T15",
+  "package_position": 42,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Dua unit di dinas pendidikan daerah mengajukan usulan berbeda untuk perbaikan beasiswa daerah, masing-masing mengklaim paling efektif. Data pembanding belum tersedia. Tindakan paling tepat adalah ...",
+  "explanation": "Uji skala kecil dengan indikator yang sama menghasilkan dasar keputusan yang lebih kuat daripada senioritas, biaya, atau penggabungan tanpa pengujian.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Memilih usulan dari unit yang lebih senior",
+    "B": "Menunda perbaikan sampai data lengkap tersedia",
+    "C": "Memilih usulan dengan anggaran terkecil",
+    "D": "Menggabungkan kedua usulan tanpa pengujian",
+    "E": "Menguji kedua usulan dalam skala kecil dengan indikator yang sama, lalu memutuskan berdasarkan hasil"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 3,
+    "score_c": 1,
+    "score_d": 4,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 2: keputusan berdasarkan senioritas.",
+    "B": "Skor 3: menunda perbaikan yang diperlukan.",
+    "C": "Skor 1: memilih berdasarkan biaya saja.",
+    "D": "Skor 4: penggabungan tanpa pengujian berisiko tidak efektif.",
+    "E": "Skor 5: keputusan berbasis uji skala kecil dan indikator yang sama."
+  }
+}

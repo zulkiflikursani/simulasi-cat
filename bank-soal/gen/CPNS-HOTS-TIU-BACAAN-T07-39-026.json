@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T07-39-026",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T07",
+  "package_position": 39,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPenambahan jalur bus cepat sering dianggap solusi tunggal kemacetan. Evaluasi di beberapa kota menunjukkan bahwa penumpang bus meningkat pada tahun pertama, tetapi volume kendaraan pribadi tidak turun secara berarti. Penyebabnya bukan sekadar kenyamanan, melainkan keterhubungan: halte yang jauh dari permukiman dan tidak ada layanan pengumpan membuat warga tetap memakai kendaraan pribadi untuk sebagian perjalanan. Selain itu, kebijakan parkir yang longgar di pusat kota menurunkan biaya menggunakan mobil. Perbaikan yang berhasil biasanya menggabungkan tiga hal: layanan pengumpan yang terjangkau, pembatasan parkir di kawasan padat, dan jadwal yang dapat diandalkan. Tanpa ketiganya, bus cepat hanya memindahkan kemacetan ke jalan lain.\n\nSimpulan paling tepat dari wacana adalah ...",
+  "explanation": "Wacana menegaskan perlunya integrasi, bukan menolak bus cepat atau mengandalkan satu kebijakan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Hindari opsi absolut; pilih yang mencerminkan integrasi"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pembatasan parkir adalah satu-satunya solusi kemacetan",
+    "B": "Penambahan jalur bus selalu menurunkan kemacetan",
+    "C": "Bus cepat tidak layak diterapkan di kota besar",
+    "D": "Efektivitas bus cepat bergantung pada integrasi layanan dan kebijakan pendukung",
+    "E": "Kendaraan pribadi harus dilarang sepenuhnya"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-UUD-T10-05-042",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "HOTS-050-T10",
+  "package_position": 5,
+  "cognitive_level": "L3",
+  "difficulty": "EASY",
+  "stem": "Di dinas perhubungan daerah pada layanan angkutan umum, Sebuah undang-undang mengatur materi yang sama dengan undang-undang lain yang masih berlaku. Untuk menilai keabsahannya, lembaga yang berwenang menguji undang-undang terhadap UUD adalah ...",
+  "explanation": "Pengujian undang-undang terhadap UUD 1945 menjadi kewenangan Mahkamah Konstitusi; Mahkamah Agung menguji peraturan di bawah undang-undang.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "UUD 1945 Pasal 24C ayat (1)",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Badan Pemeriksa Keuangan",
+    "B": "Komisi Yudisial",
+    "C": "Mahkamah Agung",
+    "D": "Majelis Permusyawaratan Rakyat",
+    "E": "Mahkamah Konstitusi"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

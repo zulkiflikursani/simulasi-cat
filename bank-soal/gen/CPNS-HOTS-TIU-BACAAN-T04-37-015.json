@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T04-37-015",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T04",
+  "package_position": 37,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nDigitalisasi layanan publik sering dipromosikan sebagai jalan pintas menuju efisiensi. Antrean berkurang, berkas tercatat, dan biaya administrasi turun. Namun data partisipasi menunjukkan bahwa kelompok lanjut usia, warga berpenghasilan rendah, dan penduduk daerah terpencil tetap bergantung pada layanan tatap muka. Ketika loket ditutup dengan alasan seluruh proses sudah daring, kelompok tersebut kehilangan akses, bukan mendapat kemudahan. Persoalan ini bukan alasan untuk menunda digitalisasi, melainkan alasan untuk merancang kanal ganda: layanan daring untuk yang siap, pendampingan dan loket terbatas untuk yang membutuhkan. Keberhasilan digitalisasi sebaiknya diukur dari bertambahnya warga yang terlayani, bukan dari jumlah aplikasi yang diluncurkan.\n\nPernyataan yang paling melemahkan usulan penulis adalah ...",
+  "explanation": "Bila biaya kanal ganda melebihi manfaat, usulan tidak lagi rasional; opsi lain tidak menyentuh kelayakan usulan.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari informasi yang menyerang kelayakan, bukan sekadar fakta pendukung"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Jumlah keluhan layanan menurun setelah digitalisasi",
+    "B": "Biaya penyediaan kanal ganda jauh melebihi manfaat yang diterima warga",
+    "C": "Pemerintah daerah memiliki anggaran terbatas",
+    "D": "Aplikasi layanan diluncurkan bertahap",
+    "E": "Sebagian warga sudah memakai layanan daring"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

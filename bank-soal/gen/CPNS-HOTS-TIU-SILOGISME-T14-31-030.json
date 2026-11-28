@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-SILOGISME-T14-31-030",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_code": "HOTS-050-T14",
+  "package_position": 31,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Semua operator yang bertugas di unit pemeliharaan memahami protokol keselamatan. Sebagian staf teknis bertugas di unit pemeliharaan. Simpulan yang paling tepat adalah ...",
+  "explanation": "Perhatikan batas kuantifier: hanya sebagian dan hanya bila termasuk operator. Karena itu simpulan 'Sebagian staf teknis memahami protokol keselamatan bila mereka operator.' yang dapat dipertanggungjawabkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai kuantifier setiap premis (semua/sebagian/tidak ada).",
+      "Gambar irisan dua kelompok pada premis.",
+      "Pilih simpulan yang tidak melampaui informasi premis."
+    ],
+    "rule_or_formula": "Semua A adalah B; sebagian C adalah A -> sebagian C adalah B.",
+    "elimination": "Buang simpulan yang membalik 'semua' atau menambahkan informasi negatif baru.",
+    "traps": [
+      "Membalik kuantifier.",
+      "Menyimpulkan 'sebagian tidak' dari 'sebagian adalah'."
+    ],
+    "check_10_detik": "Apakah setiap kata pada simpulan sudah ada dukungannya di premis?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.2",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian staf teknis memahami protokol keselamatan bila mereka operator.",
+    "B": "Semua staf teknis memahami protokol keselamatan.",
+    "C": "Tidak ada staf teknis yang memahami protokol keselamatan.",
+    "D": "Sebagian staf teknis tidak memahami protokol keselamatan.",
+    "E": "Semua yang memahami protokol keselamatan bertugas di unit pemeliharaan."
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

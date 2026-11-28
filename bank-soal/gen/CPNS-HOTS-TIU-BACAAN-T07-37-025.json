@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-BACAAN-T07-37-025",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_code": "HOTS-050-T07",
+  "package_position": 37,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nPenambahan jalur bus cepat sering dianggap solusi tunggal kemacetan. Evaluasi di beberapa kota menunjukkan bahwa penumpang bus meningkat pada tahun pertama, tetapi volume kendaraan pribadi tidak turun secara berarti. Penyebabnya bukan sekadar kenyamanan, melainkan keterhubungan: halte yang jauh dari permukiman dan tidak ada layanan pengumpan membuat warga tetap memakai kendaraan pribadi untuk sebagian perjalanan. Selain itu, kebijakan parkir yang longgar di pusat kota menurunkan biaya menggunakan mobil. Perbaikan yang berhasil biasanya menggabungkan tiga hal: layanan pengumpan yang terjangkau, pembatasan parkir di kawasan padat, dan jadwal yang dapat diandalkan. Tanpa ketiganya, bus cepat hanya memindahkan kemacetan ke jalan lain.\n\nPernyataan yang paling melemahkan argumen wacana adalah ...",
+  "explanation": "Bila kombinasi kebijakan tetap gagal karena faktor lain, klaim kausal wacana melemah.",
+  "fast_track": {
+    "time_target_seconds": 80,
+    "steps": [
+      "Baca pertanyaan lebih dahulu, lalu wacana satu kali.",
+      "Tandai kalimat yang mendukung jawaban.",
+      "Cari bukti yang menunjukkan kombinasi kebijakan tidak efektif"
+    ],
+    "rule_or_formula": "Jawaban harus didukung teks, bukan pengetahuan umum di luar teks.",
+    "elimination": "Buang opsi yang terlalu luas atau tidak memiliki kalimat pendukung.",
+    "traps": [
+      "Menjawab dari asumsi pribadi.",
+      "Menukar sebab dengan akibat."
+    ],
+    "check_10_detik": "Tunjuk kalimat pendukung pada wacana sebelum mengunci jawaban."
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Tarif bus cepat lebih murah daripada tarif parkir",
+    "B": "Kota yang menambah pengumpan dan membatasi parkir tetap mengalami kenaikan kendaraan pribadi karena pertumbuhan penduduk",
+    "C": "Sebagian kota menambah jalur bus cepat",
+    "D": "Pemerintah kota memiliki anggaran transportasi terbatas",
+    "E": "Warga mengeluhkan jadwal bus yang tidak tepat waktu"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

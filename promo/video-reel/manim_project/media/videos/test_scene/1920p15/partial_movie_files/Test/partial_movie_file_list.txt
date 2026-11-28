@@ -1,0 +1,2 @@
+# This file records the segment order used by Manim.
+file 'file:/Users/macbookprom2/Desktop/PROJECT/AGEN FREEBUFF/cpns-app/promo/video-reel/manim_project/media/videos/test_scene/1920p15/partial_movie_files/Test/6f8739109a25df3f48165570638540e57c58ac1de0fd0b443690f54f255a50d2.mp4'

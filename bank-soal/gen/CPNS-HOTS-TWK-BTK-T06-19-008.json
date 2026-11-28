@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-BTK-T06-19-008",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "HOTS-050-T06",
+  "package_position": 19,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Di pemerintah kabupaten pada layanan perizinan usaha, Dalam rapat warga, peserta dari kelompok agama berbeda berbicara dengan intonasi tinggi. Sebagian peserta mengaitkannya dengan agama peserta tersebut. Sikap pemimpin rapat paling tepat adalah ...",
+  "explanation": "Pemimpin rapat harus menjaga diskusi pada substansi dan menerapkan aturan yang sama, tanpa mengaitkan perilaku dengan identitas keagamaan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Membatasi peserta dari kelompok agama tersebut untuk berbicara",
+    "B": "Mengakhiri rapat tanpa keputusan",
+    "C": "Meminta peserta tersebut meninggalkan rapat",
+    "D": "Membiarkan peserta lain menanggapi dengan nada serupa",
+    "E": "Mengembalikan pembahasan pada substansi usulan dan menegaskan aturan diskusi yang berlaku sama bagi semua"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

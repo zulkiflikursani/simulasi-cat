@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-SILOGISME-T17-33-044",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_code": "HOTS-050-T17",
+  "package_position": 33,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Tidak ada pengelola yang mengikuti pelatihan data yang mengabaikan perlindungan data pribadi. Semua peserta petugas loket adalah pengelola yang mengikuti pelatihan data. Simpulan yang paling tepat adalah ...",
+  "explanation": "Premis negatif universal: bila tidak ada A yang B, maka A mana pun bukan B. Karena itu simpulan 'Tidak ada peserta petugas loket yang mengabaikan perlindungan data pribadi.' yang dapat dipertanggungjawabkan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai kuantifier setiap premis (semua/sebagian/tidak ada).",
+      "Gambar irisan dua kelompok pada premis.",
+      "Pilih simpulan yang tidak melampaui informasi premis."
+    ],
+    "rule_or_formula": "Semua A adalah B; sebagian C adalah A -> sebagian C adalah B.",
+    "elimination": "Buang simpulan yang membalik 'semua' atau menambahkan informasi negatif baru.",
+    "traps": [
+      "Membalik kuantifier.",
+      "Menyimpulkan 'sebagian tidak' dari 'sebagian adalah'."
+    ],
+    "check_10_detik": "Apakah setiap kata pada simpulan sudah ada dukungannya di premis?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.2",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Sebagian pengelola bukan peserta petugas loket.",
+    "B": "Tidak ada peserta petugas loket yang mengabaikan perlindungan data pribadi.",
+    "C": "Sebagian peserta petugas loket mengabaikan perlindungan data pribadi.",
+    "D": "Semua peserta petugas loket mengabaikan perlindungan data pribadi.",
+    "E": "Semua yang tidak mengabaikan perlindungan data pribadi adalah peserta petugas loket."
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

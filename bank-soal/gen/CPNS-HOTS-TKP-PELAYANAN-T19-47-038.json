@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-PELAYANAN-T19-47-038",
+  "category": "TKP",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_code": "HOTS-050-T19",
+  "package_position": 47,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Sistem antrean bantuan korban bencana di dinas sosial daerah mengalami gangguan. Warga menumpuk dan mulai marah. Tindakan paling tepat adalah ...",
+  "explanation": "Gangguan teknis dikelola dengan komunikasi dan pengaturan antrean yang adil; melayani berdasarkan siapa yang paling keras mengeluh menciptakan ketidakadilan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Melayani tanpa antrean agar cepat selesai",
+    "B": "Mengumumkan gangguan dan estimasi perbaikan, mengatur antrean manual, serta mencatat warga yang perlu didahulukan",
+    "C": "Menutup loket sampai sistem pulih tanpa penjelasan",
+    "D": "Melayani warga yang paling banyak mengeluh lebih dahulu",
+    "E": "Meminta warga pulang dan memantau informasi di media sosial"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 3,
+    "score_d": 2,
+    "score_e": 4
+  },
+  "option_rationales": {
+    "A": "Skor 1: melayani tanpa antrean menimbulkan kekacauan.",
+    "B": "Skor 5: informasi jelas, antrean tetap adil, dan ada pencatatan.",
+    "C": "Skor 3: menghentikan layanan tanpa informasi memicu masalah baru.",
+    "D": "Skor 2: melanggar keadilan antrean.",
+    "E": "Skor 4: informasi saja tanpa penanganan antrean."
+  }
+}

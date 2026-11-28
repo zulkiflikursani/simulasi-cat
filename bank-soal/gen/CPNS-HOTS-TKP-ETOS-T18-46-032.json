@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-ETOS-T18-46-032",
+  "category": "TKP",
+  "subtopic_code": "TKP-ETOS",
+  "package_code": "HOTS-050-T18",
+  "package_position": 46,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Kantor Anda di badan layanan umum daerah menerapkan sistem air bersih baru. Sebagian besar rekan menolak karena terbiasa dengan cara lama. Tindakan paling tepat adalah ...",
+  "explanation": "Adaptasi dibangun dengan mempelajari perubahan, mengujinya, dan membagikan pengalaman agar tim ikut bergerak.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengeluhkan sistem di forum publik tanpa mempelajarinya",
+    "B": "Mengikuti rekan lain agar tidak dianggap berbeda",
+    "C": "Menggunakan sistem baru hanya saat diawasi atasan",
+    "D": "Menolak sistem baru sampai ada perintah tertulis",
+    "E": "Mempelajari sistem lebih dahulu, mencoba pada pekerjaan nyata, dan membagikan pengalaman serta kendala kepada tim"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 2,
+    "score_c": 3,
+    "score_d": 4,
+    "score_e": 5
+  },
+  "option_rationales": {
+    "A": "Skor 1: keluhan tanpa dasar pemahaman.",
+    "B": "Skor 2: konformitas yang menghambat perubahan.",
+    "C": "Skor 3: kepatuhan semu.",
+    "D": "Skor 4: menunggu perintah tanpa inisiatif.",
+    "E": "Skor 5: belajar, menguji, dan berbagi pengalaman untuk mempercepat adaptasi."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-NAS-T09-02-022",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "HOTS-050-T09",
+  "package_position": 2,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pemuda di pemerintah kota mengusulkan program bela negara berupa pelatihan pertolongan pertama, mitigasi bencana, dan literasi digital, bukan latihan fisik semata. Usulan ini paling tepat dinilai ...",
+  "explanation": "Bela negara bersifat luas: kesiapan menghadapi bencana, menjaga ketertiban, dan menangkal disinformasi termasuk wujud kecintaan pada negara.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.5",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Tidak relevan karena bencana bukan ancaman negara",
+    "B": "Sesuai karena bela negara mencakup kesiapan warga menghadapi ancaman nonmiliter",
+    "C": "Tidak sesuai karena pemuda tidak berwenang mengusulkan program",
+    "D": "Tidak sesuai karena bela negara hanya berarti latihan militer",
+    "E": "Sesuai hanya jika dilaksanakan oleh TNI"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  }
+}

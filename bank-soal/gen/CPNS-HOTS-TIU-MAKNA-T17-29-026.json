@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-MAKNA-T17-29-026",
+  "category": "TIU",
+  "subtopic_code": "TIU-MAKNA",
+  "package_code": "HOTS-050-T17",
+  "package_position": 29,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Bacalah pernyataan berikut: \"Semua laporan yang disetujui telah melalui verifikasi, tetapi tidak semua laporan terverifikasi disetujui.\" (konteks: di kantor daerah). Kesimpulan yang pasti benar adalah ...",
+  "explanation": "Pernyataan kedua menyatakan tidak semua laporan terverifikasi disetujui, jadi ada yang tidak disetujui.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Tandai kata penghubung dan kuantifier.",
+      "Tentukan fungsi kalimat: premis, simpulan, atau asumsi.",
+      "Pilih opsi yang tidak menambah informasi baru."
+    ],
+    "rule_or_formula": "Asumsi = syarat tersirat yang diperlukan agar pernyataan dapat dijalankan.",
+    "elimination": "Buang opsi yang merupakan simpulan langsung atau terlalu spesifik.",
+    "traps": [
+      "Menjawab dengan pengetahuan umum di luar teks.",
+      "Menukar sebab dan akibat."
+    ],
+    "check_10_detik": "Apakah opsi terpilih benar-benar tersirat, bukan ditambahkan?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Verifikasi tidak diperlukan",
+    "B": "Tidak ada laporan yang disetujui",
+    "C": "Semua laporan belum terverifikasi",
+    "D": "Ada laporan terverifikasi yang tidak disetujui",
+    "E": "Semua laporan terverifikasi disetujui"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  }
+}

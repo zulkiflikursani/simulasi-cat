@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-KEPUTUSAN-T20-49-030",
+  "category": "TKP",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_code": "HOTS-050-T20",
+  "package_position": 49,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Anda mengambil keputusan operasional pada program angkutan umum di dinas perhubungan daerah dan hasilnya tidak sesuai harapan. Atasan meminta penjelasan. Tindakan paling tepat adalah ...",
+  "explanation": "Akuntabilitas keputusan berarti menjelaskan dasar, data, dampak, dan langkah perbaikan secara terbuka.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Meminta keputusan dianggap sebagai instruksi atasan",
+    "B": "Menjelaskan dasar keputusan, data yang dipakai, dampak yang terjadi, dan langkah perbaikan yang akan diambil",
+    "C": "Menyalahkan data yang diberikan pihak lain",
+    "D": "Menjelaskan hanya hasil baiknya saja",
+    "E": "Menyatakan bahwa risiko tidak dapat diprediksi"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 1,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 4: mengalihkan keputusan kepada atasan.",
+    "B": "Skor 5: akuntabel, jujur, dan berorientasi perbaikan.",
+    "C": "Skor 2: melempar tanggung jawab.",
+    "D": "Skor 1: menyembunyikan informasi.",
+    "E": "Skor 3: menghindari pembelajaran dari hasil."
+  }
+}

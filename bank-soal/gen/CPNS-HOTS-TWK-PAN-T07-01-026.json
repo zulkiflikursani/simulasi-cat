@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-T07-01-026",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T07",
+  "package_position": 1,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Musyawarah di dinas pendidikan daerah mengenai alokasi dana beasiswa daerah dihadiri hanya kelompok warga yang paling vokal. Kelompok penyandang disabilitas tidak hadir. Keputusan yang paling sesuai nilai Pancasila adalah ...",
+  "explanation": "Sila keempat menuntut musyawarah yang inklusif dan berbasis informasi cukup; keputusan yang mengabaikan kelompok rentan bertentangan dengan keadilan sosial.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.2",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Menunda keputusan, menjangkau kelompok yang belum terwakili, lalu bermusyawarah dengan informasi lengkap",
+    "B": "Melanjutkan keputusan karena yang hadir sudah mewakili warga",
+    "C": "Mengalokasikan dana hanya untuk kelompok yang hadir",
+    "D": "Menyerahkan keputusan kepada {aktor} tanpa musyawarah lanjutan",
+    "E": "Mengadakan musyawarah baru hanya dengan kelompok vokal agar cepat"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

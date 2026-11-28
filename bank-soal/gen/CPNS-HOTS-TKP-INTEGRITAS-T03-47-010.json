@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-INTEGRITAS-T03-47-010",
+  "category": "TKP",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_code": "HOTS-050-T03",
+  "package_position": 47,
+  "cognitive_level": "L4",
+  "difficulty": "EASY",
+  "stem": "Saat mengelola data penerima bantuan sosial di pemerintah provinsi, Anda diminta mengirimkan daftar lengkap nomor identitas warga ke grup percakapan untuk mempercepat koordinasi. Tindakan paling tepat adalah ...",
+  "explanation": "Data pribadi hanya boleh diakses pihak berwenang melalui kanal aman. Menawarkan data agregat menjaga koordinasi tanpa membocorkan identitas.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Membiarkan permintaan tanpa penjelasan",
+    "B": "Mengirim data hanya kepada peserta yang dikenal",
+    "C": "Menolak mengirim data pribadi, menawarkan ringkasan agregat, dan mengarahkan koordinasi ke kanal resmi yang aman",
+    "D": "Mengirim daftar lengkap karena koordinasi perlu cepat",
+    "E": "Mengirim sebagian data tanpa memberi tahu alasan pembatasannya"
+  },
+  "answer_key": {
+    "score_a": 4,
+    "score_b": 2,
+    "score_c": 5,
+    "score_d": 1,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 4: menolak, tetapi tanpa solusi koordinasi.",
+    "B": "Skor 2: masih membuka data ke pihak yang tidak berwenang.",
+    "C": "Skor 5: melindungi data pribadi sekaligus memberi alternatif yang memenuhi kebutuhan kerja.",
+    "D": "Skor 1: membocorkan data pribadi secara masif.",
+    "E": "Skor 3: mengurangi risiko, tetapi tetap mengirim data pribadi tanpa dasar."
+  }
+}

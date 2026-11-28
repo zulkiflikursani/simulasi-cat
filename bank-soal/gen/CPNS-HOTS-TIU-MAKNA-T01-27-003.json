@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-MAKNA-T01-27-003",
+  "category": "TIU",
+  "subtopic_code": "TIU-MAKNA",
+  "package_code": "HOTS-050-T01",
+  "package_position": 27,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah pernyataan berikut: \"Anggaran pelatihan dipangkas, sehingga jumlah pegawai bersertifikat menurun.\" (konteks: di unit pelayanan). Hubungan antarbagian kalimat tersebut adalah ...",
+  "explanation": "Kata 'sehingga' menandai hubungan sebab-akibat.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Tandai kata penghubung dan kuantifier.",
+      "Tentukan fungsi kalimat: premis, simpulan, atau asumsi.",
+      "Pilih opsi yang tidak menambah informasi baru."
+    ],
+    "rule_or_formula": "Asumsi = syarat tersirat yang diperlukan agar pernyataan dapat dijalankan.",
+    "elimination": "Buang opsi yang merupakan simpulan langsung atau terlalu spesifik.",
+    "traps": [
+      "Menjawab dengan pengetahuan umum di luar teks.",
+      "Menukar sebab dan akibat."
+    ],
+    "check_10_detik": "Apakah opsi terpilih benar-benar tersirat, bukan ditambahkan?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 3.3",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Pertentangan",
+    "B": "Syarat dan pengecualian",
+    "C": "Perbandingan dua hal",
+    "D": "Pengulangan makna",
+    "E": "Sebab dan akibat"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  }
+}

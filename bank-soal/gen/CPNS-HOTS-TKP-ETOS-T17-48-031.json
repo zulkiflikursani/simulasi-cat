@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-ETOS-T17-48-031",
+  "category": "TKP",
+  "subtopic_code": "TKP-ETOS",
+  "package_code": "HOTS-050-T17",
+  "package_position": 48,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Anda menerima tenggat ketat untuk laporan air bersih di badan layanan umum daerah, sementara dua pekerjaan lain juga mendesak. Atasan tidak dapat dihubungi untuk meminta prioritas. Tindakan paling tepat adalah ...",
+  "explanation": "Etos kerja ditunjukkan melalui prioritas berbasis dampak, dokumentasi asumsi, dan komunikasi risiko, bukan menumpuk pekerjaan atau menunda.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menyusun prioritas berdasarkan dampak dan tenggat, mendokumentasikan asumsi, lalu mengomunikasikan risiko kepada pihak terkait",
+    "B": "Menunda laporan dan menunggu atasan memberi arahan",
+    "C": "Mengerjakan semuanya sekaligus agar tidak ada yang terlambat",
+    "D": "Meminta rekan mengerjakan salah satu tugas tanpa menjelaskan dampaknya",
+    "E": "Memilih pekerjaan yang paling mudah diselesaikan lebih dahulu"
+  },
+  "answer_key": {
+    "score_a": 5,
+    "score_b": 1,
+    "score_c": 3,
+    "score_d": 4,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Skor 5: prioritas berbasis dampak, transparan, dan risiko dikomunikasikan.",
+    "B": "Skor 1: menunda tanpa rencana.",
+    "C": "Skor 3: mengerjakan semua sekaligus menurunkan mutu.",
+    "D": "Skor 4: delegasi tanpa kejelasan dampak dan tanggung jawab.",
+    "E": "Skor 2: prioritas berdasarkan kemudahan, bukan dampak."
+  }
+}

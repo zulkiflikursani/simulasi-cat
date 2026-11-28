@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TWK-PAN-T07-09-028",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "HOTS-050-T07",
+  "package_position": 9,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Viral video memperlihatkan petugas dinas pendidikan daerah bersikap kasar. Sebagian warga menuntut pemecatan, sebagian lain membela petugas. Langkah paling sesuai nilai Pancasila adalah ...",
+  "explanation": "Keadilan menuntut verifikasi dan pemeriksaan yang berimbang; sanksi diberikan sesuai pelanggaran, bukan tekanan opini.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Tandai inti kasus: siapa berwenang, apa dasarnya, apa dampaknya.",
+      "Terapkan checklist LIMA pada setiap opsi.",
+      "Pilih opsi yang memenuhi legalitas, proporsionalitas, dan akuntabilitas."
+    ],
+    "rule_or_formula": "Checklist LIMA: Legalitas, Institusi, Margin/proporsionalitas, Akuntabilitas.",
+    "elimination": "Buang opsi yang hanya menyebut tujuan atau wewenang tanpa dasar, proporsi, dan akuntabilitas.",
+    "traps": [
+      "Menganggap tujuan baik membuat segala cara sah.",
+      "Memilih opsi paling absolut tanpa memeriksa kewenangan."
+    ],
+    "check_10_detik": "Apakah opsi terpilih menyebut dasar, batas, dan pertanggungjawaban sekaligus?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 6.1",
+    "FAST-TRACK-HOTS-CPNS.md bab 6"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Memverifikasi rekaman dan kronologi, memeriksa kedua pihak, lalu memberi sanksi sesuai tingkat pelanggaran",
+    "B": "Memecat petugas segera untuk menenangkan publik",
+    "C": "Membela petugas karena ia pegawai senior",
+    "D": "Menyerahkan keputusan kepada opini media sosial",
+    "E": "Mengabaikan karena video belum tentu benar"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

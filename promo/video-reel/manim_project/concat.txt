@@ -1,0 +1,4 @@
+file 'media/videos/script/1920p30/Scene1_Realita.mp4'
+file 'media/videos/script/1920p30/Scene2_Materi.mp4'
+file 'media/videos/script/1920p30/Scene3_Mulai.mp4'
+file 'media/videos/script/1920p30/Scene4_Ayo.mp4'

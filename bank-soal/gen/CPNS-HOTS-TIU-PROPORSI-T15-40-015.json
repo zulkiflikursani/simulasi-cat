@@ -1,0 +1,45 @@
+{
+  "external_id": "CPNS-HOTS-TIU-PROPORSI-T15-40-015",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_code": "HOTS-050-T15",
+  "package_position": 40,
+  "cognitive_level": "L3",
+  "difficulty": "HARD",
+  "stem": "Perbandingan uang A dan B adalah 4 : 7. Jika jumlah uang keduanya Rp374000, berapa uang A?",
+  "explanation": "Total bagian = 4 + 7 = 11. Nilai per bagian = 374000 / 11 = 34000. Bagian 4 = 4 x 34000 = 136000.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Jumlahkan bagian rasio.",
+      "Hitung nilai per bagian dari total.",
+      "Kalikan nilai per bagian dengan bagian yang ditanya."
+    ],
+    "rule_or_formula": "Nilai per bagian = total / jumlah bagian rasio.",
+    "elimination": "Buang opsi yang bila dijumlahkan dengan pasangannya tidak sama dengan total.",
+    "traps": [
+      "Menganggap selisih rasio sama dengan selisih nilai.",
+      "Menjawab bagian yang salah."
+    ],
+    "check_10_detik": "Apakah A + B pada opsi menghasilkan total yang disebut soal?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 4.4",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.3"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "SINGLE_CHOICE",
+  "options": {
+    "A": "Rp136000",
+    "B": "Rp272000",
+    "C": "Rp170000",
+    "D": "Rp238000",
+    "E": "Rp102000"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  }
+}

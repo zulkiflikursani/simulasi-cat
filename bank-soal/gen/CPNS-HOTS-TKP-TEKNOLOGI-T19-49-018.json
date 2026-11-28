@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-TEKNOLOGI-T19-49-018",
+  "category": "TKP",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_code": "HOTS-050-T19",
+  "package_position": 49,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Untuk mempercepat pekerjaan beasiswa daerah di dinas pendidikan daerah, seorang rekan mengusulkan memakai aplikasi percakapan pribadi untuk mengirim dokumen warga. Tindakan paling tepat adalah ...",
+  "explanation": "Data warga hanya diproses melalui kanal yang disetujui organisasi; alternatif resmi harus ditawarkan agar percepatan kerja tidak mengorbankan keamanan.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Menggunakan kanal pribadi tetapi menghapus pesan setelahnya",
+    "B": "Membiarkan rekan memakainya tanpa memberi masukan",
+    "C": "Menolak penggunaan kanal pribadi, menjelaskan risiko kebocoran data, dan mengusulkan kanal resmi yang disetujui organisasi",
+    "D": "Menggunakan kanal pribadi hanya untuk dokumen yang dianggap tidak penting",
+    "E": "Mengikuti usulan karena lebih cepat"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 4,
+    "score_c": 5,
+    "score_d": 3,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Skor 2: menghapus pesan tidak menghilangkan risiko kebocoran.",
+    "B": "Skor 4: tidak terlibat, tetapi risiko tetap berjalan.",
+    "C": "Skor 5: menolak risiko, menjelaskan alasan, dan menawarkan alternatif resmi.",
+    "D": "Skor 3: penilaian subjektif atas kerahasiaan data.",
+    "E": "Skor 1: memakai kanal tidak aman untuk data warga."
+  }
+}

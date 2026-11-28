@@ -1,0 +1,56 @@
+{
+  "external_id": "CPNS-HOTS-TKP-TEKNOLOGI-T19-46-017",
+  "category": "TKP",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_code": "HOTS-050-T19",
+  "package_position": 46,
+  "cognitive_level": "L2",
+  "difficulty": "HARD",
+  "stem": "Anda menerima surel berisi tautan untuk memperbarui kata sandi akun beasiswa daerah di dinas pendidikan daerah. Pengirim tampak seperti instansi resmi, tetapi alamat pengirimnya tidak biasa. Tindakan paling tepat adalah ...",
+  "explanation": "Phishing diatasi dengan tidak mengklik, verifikasi melalui kanal resmi, dan pelaporan agar organisasi dapat memblokir ancaman serupa.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Terapkan rubrik LIMA pada setiap opsi.",
+      "Tandai opsi yang melanggar integritas atau prosedur.",
+      "Pilih opsi dengan skor 5: jujur, prosedural, dan menuntaskan."
+    ],
+    "rule_or_formula": "Rubrik LIMA untuk TKP: legalitas, integritas, manfaat, prosedur, tindak lanjut.",
+    "elimination": "Buang opsi yang melanggar integritas, melompati prosedur, atau menghindari tanggung jawab.",
+    "traps": [
+      "Memilih opsi yang terdengar tegas tetapi melanggar prosedur.",
+      "Memilih 'menyerahkan kepada atasan' tanpa tindak lanjut."
+    ],
+    "check_10_detik": "Apakah opsi terpilih jujur, prosedural, dan menuntaskan masalah?"
+  },
+  "source_refs": [
+    "FAST-TRACK-HOTS-CPNS.md bab 7",
+    "BANK-SOAL-1000-HOTS-SPEC.md bab 4.4"
+  ],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT",
+  "question_type": "TKP",
+  "options": {
+    "A": "Mengklik tautan karena tampilannya meyakinkan",
+    "B": "Mengabaikan tanpa melaporkan",
+    "C": "Tidak mengklik tautan, memverifikasi melalui kanal resmi, dan melaporkan surel tersebut ke tim keamanan informasi",
+    "D": "Meneruskan surel ke rekan agar mereka memeriksa",
+    "E": "Membalas surel untuk memastikan keasliannya"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 4,
+    "score_c": 5,
+    "score_d": 1,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Skor 2: mengklik tautan berisiko phishing.",
+    "B": "Skor 4: aman, tetapi tidak berkontribusi pada perlindungan organisasi.",
+    "C": "Skor 5: verifikasi kanal resmi dan pelaporan ke tim keamanan.",
+    "D": "Skor 1: meneruskan memperluas risiko.",
+    "E": "Skor 3: membalas mengonfirmasi alamat aktif."
+  }
+}

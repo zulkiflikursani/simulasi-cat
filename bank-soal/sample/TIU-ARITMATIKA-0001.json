@@ -1,0 +1,42 @@
+{
+  "external_id": "CPNS-HOTS-TIU-ARITMATIKA-0001",
+  "category": "TIU",
+  "subtopic_code": "TIU-ARITMATIKA",
+  "package_code": "HOTS-050-T01",
+  "package_position": 1,
+  "question_type": "SINGLE_CHOICE",
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Pada suatu seleksi, 1.200 orang mendaftar. Sebanyak 45% lulus seleksi administrasi. Dari yang lulus administrasi, dua pertiga lulus seleksi kompetensi. Dari yang lulus kompetensi, 75% lulus seleksi akhir. Berapa orang yang tidak lulus seleksi akhir?",
+  "options": {
+    "A": "720",
+    "B": "810",
+    "C": "930",
+    "D": "1.080",
+    "E": "1.110"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Lolos akhir = 1.200 × 45% × 2/3 × 75% = 270. Tidak lolos = 1.200 − 270 = 930.",
+  "fast_track": {
+    "time_target_seconds": 90,
+    "steps": [
+      "Tentukan jumlah awal pendaftar.",
+      "Terapkan setiap tahap lolos berurutan (jangan gabungkan persen).",
+      "Kurangi hasil akhir dari jumlah awal untuk yang tidak lolos."
+    ],
+    "rule_or_formula": "Akhir = Awal × p1 × p2 × p3; Tidak lolos = Awal − Akhir.",
+    "elimination": "Buang opsi yang melebihi jumlah awal atau bukan bilangan bulat.",
+    "traps": [
+      "Menghitung persen dari keseluruhan bukan dari sisa tahap sebelumnya.",
+      "Membalik urutan operasi."
+    ],
+    "check_10_detik": "Hasil akhir harus bulat dan tidak melebihi jumlah awal."
+  },
+  "source_refs": ["BANK-SOAL-1000-HOTS-SPEC.md bab 9.1"],
+  "version": 1,
+  "author": "Penulis",
+  "reviewer": "Reviewer",
+  "review_status": "DRAFT"
+}
