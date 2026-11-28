@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-045",
+  "subtopic_code": "TKP-TEKNOLOGI",
+  "package_position": 45,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Instansi menerapkan aplikasi baru untuk pencatatan layanan. Seorang rekan senior menolak memakainya dan tetap mencatat manual karena merasa cara lama lebih cepat. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Membiarkan karena senior lebih berpengalaman",
+    "B": "Melaporkan penolakan tersebut kepada pimpinan tanpa membicarakannya",
+    "C": "Mendampingi rekan senior mencoba aplikasi, menunjukkan manfaatnya, dan menyiapkan panduan singkat",
+    "D": "Menggunakan dua pencatatan agar semua pihak puas",
+    "E": "Meminta atasan memaksa seluruh staf memakai aplikasi"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 3,
+    "score_c": 5,
+    "score_d": 2,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Membiarkan menghambat penerapan sistem dan konsistensi data.",
+    "B": "Melapor tanpa pendekatan personal memicu resistensi.",
+    "C": "Pendampingan dan bukti manfaat mengatasi hambatan adaptasi secara konstruktif.",
+    "D": "Pencatatan ganda menimbulkan data tidak konsisten.",
+    "E": "Paksaan tanpa pendampingan biasanya gagal berkelanjutan."
+  },
+  "explanation": "Hambatan teknologi umumnya bersifat kepercayaan dan kebiasaan. Pendampingan langsung disertai bukti manfaat dan panduan singkat lebih efektif daripada paksaan atau pembiaran.",
+  "content_hash": "376722bf4e264c991c01d6db5f93299dd59d85cb09c03c7a96ed504ebbd26777"
+}

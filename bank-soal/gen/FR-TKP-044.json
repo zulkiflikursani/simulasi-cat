@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-044",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_position": 44,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Rekan baru di tim Anda kesulitan memahami prosedur, sementara tenggat laporan tinggal dua hari. Ia belum berani bertanya. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Mengambil alih seluruh pekerjaannya agar laporan selesai tepat waktu",
+    "B": "Menawarkan bantuan terarah, menjelaskan prosedur, dan membagi bagian yang dapat ia selesaikan",
+    "C": "Menunggu ia bertanya karena itu tanggung jawabnya",
+    "D": "Melaporkan keterlambatannya kepada atasan sejak sekarang",
+    "E": "Membagi tugas tanpa menjelaskan prosedurnya"
+  },
+  "answer_key": {
+    "score_a": 3,
+    "score_b": 5,
+    "score_c": 1,
+    "score_d": 2,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Mengambil alih menyelamatkan tenggat, tetapi tidak membangun kapasitas rekan.",
+    "B": "Membantu terarah sambil tetap memberi porsi kerja membangun kemampuan dan menuntaskan target.",
+    "C": "Membiarkan rekan baru tenggelam merugikan tim.",
+    "D": "Melapor sebelum ada upaya pembinaan tidak proporsional.",
+    "E": "Membagi tugas tanpa penjelasan memindahkan masalah."
+  },
+  "explanation": "Kerja sama tim yang efektif menyeimbangkan pencapaian target dan pembinaan anggota. Bantuan terarah dengan pembagian tugas yang jelas menyelesaikan keduanya.",
+  "content_hash": "8ef2535b2c4fa9ff3f70ba54e57d66e82c1945004f9ff2f62f752acfeb0b0f5c"
+}

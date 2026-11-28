@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-047",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_position": 47,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Seorang warga datang dengan berkas yang kurang lengkap dan kecewa karena harus kembali lagi. Ia menyebut persyaratan itu berbelit. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Menjelaskan bahwa persyaratan sudah ditetapkan dan tidak dapat diubah",
+    "B": "Menerima berkas apa adanya agar warga tidak kecewa",
+    "C": "Mendengarkan keluhannya, menjelaskan dasar persyaratan, memberi daftar periksa, dan menawarkan jalur pengiriman susulan",
+    "D": "Meminta warga menulis surat keberatan lebih dahulu",
+    "E": "Mengalihkan warga ke petugas lain"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 1,
+    "score_c": 5,
+    "score_d": 1,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Benar secara aturan, tetapi tidak membantu warga menyelesaikan masalahnya.",
+    "B": "Menerima berkas tidak lengkap melanggar prosedur.",
+    "C": "Empati, kejelasan aturan, dan solusi praktis menyelesaikan keluhan tanpa melanggar prosedur.",
+    "D": "Menambah beban administratif bagi warga.",
+    "E": "Mengalihkan tanpa penyelesaian menimbulkan keluhan berulang."
+  },
+  "explanation": "Pelayanan prima tetap patuh prosedur. Menjelaskan dasar aturan dan memberi jalan keluar konkret membantu warga tanpa melanggar ketentuan.",
+  "content_hash": "cffb878f4bc19c1c37b9b7a2a53967111d2be4e59e59c0a7cf1ce1e2500c71c2"
+}

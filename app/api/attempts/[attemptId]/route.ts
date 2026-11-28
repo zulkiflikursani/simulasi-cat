@@ -34,6 +34,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ attemptI
           },
         },
         results: true,
+        package: { select: { code: true, title: true, scoring_config: true } },
       },
     })
 

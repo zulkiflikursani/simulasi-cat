@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-015",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_position": 15,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Kalimat yang paling efektif dan sesuai kaidah bahasa Indonesia adalah ...",
+  "options": {
+    "A": "Para hadirin dipersilakan untuk duduk kembali.",
+    "B": "Hadirin dipersilakan duduk kembali.",
+    "C": "Kepada para hadirin semuanya dipersilakan duduk kembali.",
+    "D": "Para hadirin sekalian dipersilakan untuk duduk kembali.",
+    "E": "Hadirin-hadirin dipersilakan untuk duduk kembali."
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Kata hadirin sudah bermakna jamak sehingga tidak perlu \"para\" atau pengulangan \"hadirin-hadirin\". Kalimat efektif juga menghindari pemborosan kata \"untuk\" dan \"semuanya\".",
+  "content_hash": "84131e508ae6860e09502fb294b2d7fd8834b90b275ba92512b39c63fdd4bcf7"
+}

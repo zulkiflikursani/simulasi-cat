@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-8",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "FR-050-T02",
+  "package_position": 8,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Sukarno adalah tokoh yang menulis dasar negara sebagai garis besarnya yang kemudian menjadi ...",
+  "options": {
+    "A": "Yamin yang sepakat ditulis bersama",
+    "B": "Piagam Jakarta yang menjadi sila-sila Pancasila",
+    "C": "Nasionalis yang menulis pidato tentang tujuh kata",
+    "D": "Merupakan makin kuasa sultan",
+    "E": "Membentuk kabinet seminggu"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Garis besar dasar negara yang disampaikan oleh BPUPKI kemudian oleh para anggota menjadi dasar negara, dikenal dalam sejarah sebagai gagasan yang merujuk pada Piagam Jakarta.",
+  "content_hash": "cf2222ff198e5ece75750423d2fbd7c4df044420e70e83bc8b36adb74ce1d2bf"
+}

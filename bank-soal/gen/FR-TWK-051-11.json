@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-11",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "FR-050-T02",
+  "package_position": 11,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Kelompok kata baku seluruhnya benar adalah ...",
+  "options": {
+    "A": "agar, mahal, citarasa",
+    "B": "mengerti, berperasaan, waktu",
+    "C": "bercakap, lemah, suasan",
+    "D": "merasakan, cenah dan kenaikan",
+    "E": "ditolak, ceper, juara"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Kata yang baku: mengerti, berperasaan, waktu. Beberapa opsi lain tidak termasuk kata baku pengelompokan baku.",
+  "content_hash": "33c162029ff6ab8a399db76c6745bc3d9898fc138ba426cb9f85c461688baf3b"
+}

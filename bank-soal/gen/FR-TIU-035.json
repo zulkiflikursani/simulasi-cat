@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-035",
+  "category": "TIU",
+  "subtopic_code": "TIU-ARITMATIKA",
+  "package_position": 35,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Rata-rata nilai 24 peserta adalah 72. Setelah satu peserta baru bergabung, rata-rata menjadi 73. Nilai peserta baru tersebut adalah ...",
+  "options": {
+    "A": "92",
+    "B": "95",
+    "C": "96",
+    "D": "97",
+    "E": "98"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  },
+  "explanation": "Jumlah nilai awal = 24 x 72 = 1.728. Jumlah setelah bertambah = 25 x 73 = 1.825. Nilai peserta baru = 1.825 - 1.728 = 97.",
+  "fast_track": {
+    "time_target_seconds": 60,
+    "steps": [
+      "Kalikan rata-rata dengan jumlah data sebelum dan sesudah.",
+      "Selisihnya adalah nilai data baru."
+    ],
+    "rule_or_formula": "Nilai baru = (n + 1) x rata-rata baru - n x rata-rata lama",
+    "traps": [
+      "Menjawab 73 + 24 = 97 tanpa perhitungan."
+    ]
+  },
+  "content_hash": "eb3f26bc86fe67acb0547a472e83e0ff024ca8b3c411267dd759bbc78347412a"
+}

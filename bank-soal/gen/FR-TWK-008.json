@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-008",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_position": 8,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Di kantor campuran suku dan agama, seorang pegawai mengusulkan menu rapat bersama yang mempertimbangkan pantangan makanan seluruh tim. Sikap itu mencerminkan makna Bhinneka Tunggal Ika, yaitu ...",
+  "options": {
+    "A": "Menyamakan semua budaya agar tidak ada perbedaan",
+    "B": "Menghormati perbedaan tanpa memisahkan kelompok",
+    "C": "Mengutamakan kebiasaan kelompok mayoritas",
+    "D": "Menghindari pembahasan perbedaan di ruang kerja",
+    "E": "Menyerahkan urusan perbedaan kepada atasan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu: perbedaan diakui dan dihormati, bukan dihapus atau dijadikan alasan pemisahan.",
+  "content_hash": "d81a76c40388a495766bc1f9d8b10056f3aa3ff3ba938547351473db690e8f2e"
+}

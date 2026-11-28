@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-026",
+  "category": "TIU",
+  "subtopic_code": "TIU-DERET",
+  "package_position": 26,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Lanjutkan pola bilangan berikut: 3, 4, 6, 9, 13, 18, ...",
+  "options": {
+    "A": "22",
+    "B": "23",
+    "C": "24",
+    "D": "25",
+    "E": "26"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Selisih antarsuku: 1, 2, 3, 4, 5. Selisih berikutnya 6, sehingga suku berikutnya 18 + 6 = 24.",
+  "content_hash": "2857292718908f5039f3d5c7b2fa604f3aa155420b184e2198a621b9dfbc4bfe"
+}

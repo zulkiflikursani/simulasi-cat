@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-9",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_code": "FR-050-T02",
+  "package_position": 9,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Setiap warga negara tak boleh bermaksud untuk menyakiti atau merusak kesatupaduan. Peliharanya adalah ...",
+  "options": {
+    "A": "Mengikuti siapa yang lebih kuat opinyi",
+    "B": "Memperhatikan perbedaan dan menjaga persatuan, kerukunan sehingga kesatupaduan terjaga",
+    "C": "Akan bekerja memiliki pribadi haluan",
+    "D": "Menganut pemerintahan sendiri tanpa memilih",
+    "E": "Menunggu negara mengurus urusan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Sebagai warga negara berkewajiban memelihara kesatupaduan negara yang disebutkan dari nilai-nilai persatuan yang saling menghargai dan menjaga keharmonisan warga negara.",
+  "content_hash": "53a3b58fd2a72e47e3c0c6cd1d5cc9a7cfbbebcda2ac1678a1cfea8bab9d2ea5"
+}

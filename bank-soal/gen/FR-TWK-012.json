@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-012",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_position": 12,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Kabupaten diminta menjalankan program pusat dengan dukungan dana, tenaga, dan sarana dari pusat, sementara tanggung jawab pelaksanaan tetap melekat pada pemerintah pusat. Hubungan ini disebut ...",
+  "options": {
+    "A": "Tugas pembantuan",
+    "B": "Otonomi seluas-luasnya",
+    "C": "Dekonsentrasi",
+    "D": "Sentrifrugal",
+    "E": "Otonomi nyata"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  },
+  "explanation": "Tugas pembantuan adalah penugasan dari pemerintah pusat kepada daerah untuk melaksanakan tugas tertentu dengan dukungan dana, sarana, dan prasarana, serta kewajiban melaporkannya.",
+  "content_hash": "c69880fba896260b0724e949cb01eb99d7a88a3b9efa39de0c4a7fe7911b8a89"
+}

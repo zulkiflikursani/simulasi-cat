@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-042",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_position": 42,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Menjelang pemilihan kepala daerah, atasan meminta Anda menghadiri acara salah satu calon dan membawa beberapa rekan. Permintaan itu disampaikan secara lisan di ruang kerja. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Memenuhi permintaan karena atasan berhak mengarahkan bawahan",
+    "B": "Menolak dengan sopan, menjelaskan kewajiban netralitas ASN, dan menawarkan menyelesaikan pekerjaan dinas yang tertunda",
+    "C": "Hadir tanpa membawa rekan agar tidak melibatkan orang lain",
+    "D": "Menghadiri acara tetapi tidak mengunggah apa pun di media sosial",
+    "E": "Diam saja dan tidak datang tanpa memberi penjelasan"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 2,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Kepatuhan pada atasan tidak membenarkan pelanggaran netralitas.",
+    "B": "Menolak dengan santun disertai alasan aturan dan tawaran solusi menjaga profesionalitas.",
+    "C": "Kehadiran tetap menunjukkan keberpihakan.",
+    "D": "Tidak mengunggah tidak menghapus pelanggaran kehadiran pada kegiatan politik.",
+    "E": "Menghindar tanpa penjelasan menimbulkan kesalahpahaman."
+  },
+  "explanation": "Netralitas ASN bersifat wajib dan tidak dapat dikesampingkan atas dasar perintah lisan. Penolakan yang sopan disertai penjelasan aturan dan tawaran menyelesaikan pekerjaan adalah sikap paling profesional.",
+  "content_hash": "3abb298d4ef98f07cfecbf340c834fbf8fe8b69d4ae1e06855698ba65cdc0a74"
+}

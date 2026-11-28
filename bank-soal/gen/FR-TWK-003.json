@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-003",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_position": 3,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar menurut Pasal 3 ayat (1) UUD 1945 adalah ...",
+  "options": {
+    "A": "Presiden bersama Dewan Perwakilan Rakyat",
+    "B": "Majelis Permusyawaratan Rakyat",
+    "C": "Mahkamah Konstitusi",
+    "D": "Dewan Perwakilan Daerah",
+    "E": "Komisi Yudisial"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pasal 3 ayat (1) UUD 1945 menetapkan MPR berwenang mengubah dan menetapkan Undang-Undang Dasar. Mahkamah Konstitusi menguji undang-undang terhadap UUD, bukan mengubahnya.",
+  "content_hash": "c1f7b421ae11220db323154e7ceff2b41f4e3cbe7816aeb9afa577ffab3c95a7"
+}

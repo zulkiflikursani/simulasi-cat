@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-12",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_code": "FR-050-T02",
+  "package_position": 12,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Tokoh yang berperan sebagai penghubung pemerintah daerah dengan masyarakat dalam rangka menggerakkan partisipasi adalah ...",
+  "options": {
+    "A": "Lurah",
+    "B": "Camat",
+    "C": "Walikota/Bupati",
+    "D": "Kepala desa",
+    "E": "Plh"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  },
+  "explanation": "Kepala desa berperan sebagai penghubung antara pemerintah daerah dengan masyarakat, terutama dalam menggerakkan partisipasi warga desa dan memberdayakan desa untuk kesejahteraan masyarakat.",
+  "content_hash": "5fb357a30db6652e6f016c40e8480b74b4959cb212138899a400b3fdc8df7627"
+}

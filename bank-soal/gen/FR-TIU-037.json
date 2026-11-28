@@ -1,0 +1,40 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-037",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_position": 37,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pada peta berskala 1 : 250.000, jarak dua kantor kecamatan adalah 6 cm. Jarak sebenarnya kedua kantor tersebut adalah ...",
+  "options": {
+    "A": "6 km",
+    "B": "9 km",
+    "C": "12 km",
+    "D": "15 km",
+    "E": "18 km"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  },
+  "explanation": "Jarak sebenarnya = 6 x 250.000 cm = 1.500.000 cm = 15 km.",
+  "fast_track": {
+    "time_target_seconds": 40,
+    "steps": [
+      "Kalikan jarak peta dengan skala.",
+      "Ubah cm ke km dengan membagi 100.000."
+    ],
+    "rule_or_formula": "1 km = 100.000 cm"
+  },
+  "content_hash": "b62f487aed333c26cb918be12fabb736cbbcce00cece96b50942c3ca96f40fdb"
+}

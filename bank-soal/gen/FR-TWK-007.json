@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-007",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_position": 7,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Seorang kreator konten muda membuat serial video yang memperkenalkan kuliner dan bahasa daerah, sekaligus mengajak penonton menghargai keberagaman. Bentuk nasionalisme yang tampak adalah ...",
+  "options": {
+    "A": "Nasionalisme sempit karena hanya mengangkat daerah tertentu",
+    "B": "Nasionalisme kultural yang memperkuat identitas bangsa melalui karya",
+    "C": "Nasionalisme formal karena hanya bersifat simbolik",
+    "D": "Bukan nasionalisme karena bertujuan komersial",
+    "E": "Nasionalisme militan karena menentang budaya asing"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Nasionalisme dapat diwujudkan melalui karya budaya yang memperkuat identitas dan rasa bangga tanpa merendahkan kelompok lain. Ini bentuk nasionalisme kultural, bukan formal atau militan.",
+  "content_hash": "04a216b13f57e324fa4262627ea8ad35be69c26a5f8be760409fafc3465e2d32"
+}

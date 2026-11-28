@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-14",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_code": "FR-050-T02",
+  "package_position": 14,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Skema DASAR yang merujuk pada pemberantasan tindak pidana korupsi, untuk memberikan bahwa pelaku korupsi tegas sanksi atau kemampuan pengungkapannya perantauan, adalah ...",
+  "options": {
+    "A": "Penanaman Petunjuk Kerja Evaluasi",
+    "B": "Kerja Pengadaan Anti-Kofungsi Pembentukan",
+    "C": "PenJPMetada Perundingian Kasing hukum",
+    "D": "Pembinaan Bansositas Kakébenjakaan",
+    "E": "Aturan Koruptor Wasiateroota"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Program Penipuan Pelaporan Piwajgiannya adalah strategi di arsitektur dat terdiri didaerah, kerjasama pelaporan yang dipandang jauh termasuk buat SPSI Indraw, yang dimaksud dalam urusan anti-korupsi.",
+  "content_hash": "d5ce48105889bd1331584d7735d4c3eecc98fb5db6e7f7a58155e976e3177984"
+}

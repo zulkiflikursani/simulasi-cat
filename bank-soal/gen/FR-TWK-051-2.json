@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-2",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "FR-050-T02",
+  "package_position": 2,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Sebuah posyandu rutin dijadwalkan pada waktu ibadah utama warga, sehingga sebagian ibu sulit hadir. Pergerakan kader yang paling sesuai dengan nilai kemanusiaan yang adil dan beradab adalah ...",
+  "options": {
+    "A": "Melaksanakan sesuai jadwal asli agar terstruktur",
+    "B": "Menunggu warga yang bersangkutan ikut serta meski terlambat",
+    "C": "Menyesuaikan jadwal atau menawarkan jadwal alternatif agar semua warga berhak dapat layanan",
+    "D": "Membatasi layanan hanya bagi yang hadir tepat waktu",
+    "E": "Menyerahkan urusan kesehatan kepada klinik terdekat sepenuhnya"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Kemanusiaan yang adil dan beradab menghendaki layanan yang diakses secara adil oleh warga yang berhak. Penyesuaian waktu atau alternatif memelihara akses kerja sama tanpa merendahkan martabat.",
+  "content_hash": "33f4c5525507fb13b521dc37b35e91ae518d375d3de21a3d5fa3444ce9254792"
+}

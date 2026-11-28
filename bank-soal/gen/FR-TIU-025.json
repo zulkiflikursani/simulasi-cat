@@ -1,0 +1,40 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-025",
+  "category": "TIU",
+  "subtopic_code": "TIU-DERET",
+  "package_position": 25,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Lanjutkan pola bilangan berikut: 2, 6, 12, 20, 30, ...",
+  "options": {
+    "A": "36",
+    "B": "38",
+    "C": "40",
+    "D": "42",
+    "E": "44"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  },
+  "explanation": "Selisih antarsuku: 4, 6, 8, 10. Selisih berikutnya 12, sehingga suku berikutnya 30 + 12 = 42.",
+  "fast_track": {
+    "time_target_seconds": 40,
+    "steps": [
+      "Hitung selisih berurutan.",
+      "Perhatikan selisih naik 2 setiap langkah."
+    ],
+    "rule_or_formula": "Suku ke-n = n(n + 1)"
+  },
+  "content_hash": "5dbca6ca0df4b994024597bafd42655fdf62356d874edf98095fc450b8c3883b"
+}

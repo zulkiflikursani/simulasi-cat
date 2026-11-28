@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-050",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_position": 50,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Dua kelompok warga mengusulkan lokasi pembangunan fasilitas berbeda dan sama-sama menolak usulan pihak lain. Keputusan harus diambil bulan ini. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Memilih usulan kelompok yang jumlah anggotanya lebih banyak",
+    "B": "Menunda keputusan sampai kedua kelompok sepakat sendiri",
+    "C": "Mempertemukan keduanya, memaparkan data kelayakan, dan memfasilitasi musyawarah yang hasilnya dicatat",
+    "D": "Menetapkan lokasi berdasarkan pertimbangan teknis tanpa memberi tahu warga",
+    "E": "Membatalkan pembangunan karena terjadi konflik"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 2,
+    "score_c": 5,
+    "score_d": 2,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Suara terbanyak tanpa data dan dialog meninggalkan kelompok lain.",
+    "B": "Penundaan tanpa batas menghambat layanan.",
+    "C": "Data kelayakan plus musyawarah tercatat menghasilkan keputusan yang dapat diterima dan dipertanggungjawabkan.",
+    "D": "Keputusan tanpa transparansi memicu penolakan.",
+    "E": "Membatalkan menghindari masalah, bukan menyelesaikannya."
+  },
+  "explanation": "Konflik lokasi diselesaikan dengan data dan musyawarah terdokumentasi. Keputusan yang transparan lebih mungkin diterima dan dapat dipertanggungjawabkan.",
+  "content_hash": "8cc9714e72fd7022526a6d0d7663f9e8e5a6bf3e77db8f8c92c75b8233b09868"
+}

@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-041",
+  "subtopic_code": "TKP-PELAYANAN",
+  "package_position": 41,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Antrean layanan di kantor Anda memanjang karena sistem aplikasi lambat. Beberapa warga mulai marah dan menyalahkan petugas. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Meminta warga menunggu tanpa penjelasan karena sistem bukan kesalahan petugas",
+    "B": "Menutup loket sampai sistem kembali normal",
+    "C": "Meminta maaf, menjelaskan penyebabnya, dan menawarkan solusi sementara sambil mempercepat pelayanan",
+    "D": "Mengarahkan warga pulang dan meminta datang keesokan hari",
+    "E": "Melaporkan gangguan kepada atasan lalu menunggu instruksi"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 1,
+    "score_c": 5,
+    "score_d": 1,
+    "score_e": 3
+  },
+  "option_rationales": {
+    "A": "Membiarkan warga tanpa informasi menambah keluhan.",
+    "B": "Menutup layanan memperbesar dampak pada warga.",
+    "C": "Empati, transparansi penyebab, dan solusi sementara menyelesaikan masalah tanpa melepas tanggung jawab.",
+    "D": "Melempar beban ke warga dan menambah waktu pengurusan.",
+    "E": "Melapor penting, tetapi tanpa tindakan awal keluhan warga tidak tertangani."
+  },
+  "explanation": "Pelayanan publik menuntut empati dan penyelesaian masalah. Menjelaskan penyebab sambil menawarkan solusi sementara menjaga kepercayaan warga, sedangkan menutup layanan atau menyuruh pulang memperburuk keadaan.",
+  "content_hash": "bf6661fb43a50aa94997e3641af484a40afa08a9154c4e5c6b551a5a7fee536c"
+}

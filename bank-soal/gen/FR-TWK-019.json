@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-019",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_position": 19,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Deklarasi Djuanda 1957 memiliki makna penting bagi wawasan nusantara karena ...",
+  "options": {
+    "A": "Menetapkan batas laut teritorial menjadi 3 mil",
+    "B": "Menyatakan laut di antara pulau Indonesia sebagai bagian wilayah negara sehingga laut menjadi pemersatu",
+    "C": "Membagi wilayah laut Indonesia menjadi zona ekonomi eksklusif",
+    "D": "Menyerahkan pengelolaan laut kepada pemerintah daerah",
+    "E": "Menetapkan Indonesia sebagai negara kepulauan berdasarkan perjanjian internasional"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Deklarasi Djuanda menyatakan bahwa laut di antara dan di sekitar pulau Indonesia adalah bagian wilayah negara, sehingga laut tidak lagi memisahkan pulau tetapi mempersatukan.",
+  "content_hash": "7b3cf073100c6e1509566cd82188668a516748fa1d707de17c393c140efd4f40"
+}

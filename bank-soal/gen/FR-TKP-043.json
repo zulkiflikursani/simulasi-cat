@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-043",
+  "subtopic_code": "TKP-INTEGRITAS",
+  "package_position": 43,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Rekan satu tim meminta Anda menghapus beberapa keluhan warga dari rekapitulasi bulanan agar penilaian kinerja tim terlihat lebih baik. Ia beralasan keluhan itu sudah diselesaikan. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Menghapus keluhan yang sudah selesai agar laporan lebih rapi",
+    "B": "Menolak menghapus data dan mengusulkan kolom keterangan status penyelesaian agar tetap jujur dan informatif",
+    "C": "Menghapus sebagian data agar tidak mencolok",
+    "D": "Melaporkan rekan tersebut kepada atasan tanpa membicarakannya lebih dulu",
+    "E": "Membiarkan rekan mengubah sendiri laporannya"
+  },
+  "answer_key": {
+    "score_a": 1,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 3,
+    "score_e": 2
+  },
+  "option_rationales": {
+    "A": "Menghapus data membuat laporan tidak menggambarkan kenyataan.",
+    "B": "Menolak pemalsuan sekaligus menawarkan cara penyajian yang jujur dan tetap informatif.",
+    "C": "Kompromi terhadap data tetap merupakan pemalsuan.",
+    "D": "Eskalasi tanpa dialog melewati upaya penyelesaian internal.",
+    "E": "Membiarkan berarti ikut menanggung akibat data tidak benar."
+  },
+  "explanation": "Laporan kinerja harus mencerminkan fakta. Solusi terbaik adalah menolak penghapusan data dan menyajikan status penyelesaian, sehingga laporan jujur sekaligus menunjukkan tindak lanjut.",
+  "content_hash": "7f7bcdec1912a7cfbf65f01f6e162ea971c2ad0b897a2c755959b69179a51bf0"
+}

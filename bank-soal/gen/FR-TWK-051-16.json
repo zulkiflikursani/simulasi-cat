@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-16",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_code": "FR-050-T02",
+  "package_position": 16,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Musyawarah penentuan lokasi pos ronda hanya dihadiri warga RW 1, sehingga warga RW 2 keberatan terhadap hasilnya. Kepala dusun yang paling sesuai dengan nilai sila keempat Pancasila adalah ...",
+  "options": {
+    "A": "Menggarisbawahi bahwa yang hadir mewakili seluruh dusun",
+    "B": "Menunda keputusan, mengundang ulang warga RW 2 dengan waktu yang layak, lalu membuka ruang tanggapan",
+    "C": "Mempercayakan keputusan kepada perangkat RT masing-masing",
+    "D": "Menetapkan lokasi sambil mencatat keberatan warga RW 2",
+    "E": "Membatalkan rencana pos ronda demi kepentingan bersama"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Sila keempat menghendaki musyawarah yang menyertakan pihak terkait dan dapat dipertanggungjawabkan. Mengundang ulang dengan waktu layak menjaga partisipasi warga yang belum terlibat.",
+  "content_hash": "6228515ab8da5b5b09938ddf1f4b6b5f2d51fb17f0090b024ea61769579ef678"
+}

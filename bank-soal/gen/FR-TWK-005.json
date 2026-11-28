@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-005",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_position": 5,
+  "cognitive_level": "L2",
+  "difficulty": "MEDIUM",
+  "stem": "Kedudukan Pancasila sebagai sumber dari segala sumber hukum negara ditegaskan dalam ...",
+  "options": {
+    "A": "Pasal 1 ayat (3) UUD 1945",
+    "B": "Pasal 2 Undang-Undang Nomor 12 Tahun 2011",
+    "C": "Ketetapan MPR Nomor III/MPR/2000",
+    "D": "Pasal 4 Undang-Undang Nomor 5 Tahun 2014",
+    "E": "Pasal 28 UUD 1945"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pasal 2 Undang-Undang Nomor 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan menempatkan Pancasila sebagai sumber segala sumber hukum negara.",
+  "content_hash": "b54a02d35a1cf112055fcec1e03c3c9a7366a1d25e711afffce05352ec146028"
+}

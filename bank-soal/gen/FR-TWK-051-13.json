@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-13",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_code": "FR-050-T02",
+  "package_position": 13,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pendekatan pemasyarakatan adalah pendekatan yang penting dalam penegakan hukum pidana karena ...",
+  "options": {
+    "A": "Mengurangi jangka pembuatan sebagai disiplin",
+    "B": "Mendukung kesaksian baik budaya, agama, dan kelompok tradicional",
+    "C": "Menetapkan pelaku pidana mesti hidup jauh",
+    "D": "Menugaskan pemerintah memenangkan kepada sejarah",
+    "E": "Dalam berhadapan mencari perubahan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pendekatan pemasyarakatan menekankan bahwa penegakan hukum pidana tidak hanya fokus pada hukuman kriminalitas, tetapi juga berlandaskan nilai-nilai sosial, budaya, agama, dan masyarakat agar hukum pidana berperan dalam pemulihan dan pembelajaran.",
+  "content_hash": "a0f35e9f41457bd064f14cec3d9eb95317331a7de0fa6b7a41344e8d56a7b6c1"
+}

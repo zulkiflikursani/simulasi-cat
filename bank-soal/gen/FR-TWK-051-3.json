@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-3",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "FR-050-T02",
+  "package_position": 3,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Lembaga yang berwenang menguji undang-undang terhadap Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah ...",
+  "options": {
+    "A": "Mahkamah Agung",
+    "B": "Mahkamah Konstitusi",
+    "C": "Dewan Perwakilan Rakyat",
+    "D": "Komisi Yudisial",
+    "E": "Majelis Permusyawaratan Rakyat"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD NRI 1945. Mahkamah Agung menguji peraturan di bawah undang-undang dan mengadili secara kasasi.",
+  "content_hash": "b74098449daae69db5ce2c3acb2e60fda2fa138a1a69a26d6f25c9abc85929fc"
+}

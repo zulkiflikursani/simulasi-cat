@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-5",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_code": "FR-050-T02",
+  "package_position": 5,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Warga negara yang disebut dalam Pasal 27 ayat (1) UUD 1945 dikenali terutama melalui ...",
+  "options": {
+    "A": "Kewajiban bela negara",
+    "B": "Kesamaan kedudukan dalam hukum",
+    "C": "Perbedaan pendapat politik",
+    "D": "Penghormatan kepada atasan",
+    "E": "Kewenangan eksekutif negara"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pasal 27 ayat (1) menegaskan bahwa setiap warga negara sama kedudukannya di dalam hukum dan pemerintahan. Pasal 27 ayat (3) membicarakan pembelaan negara, bukan ciri identifikasi warga.",
+  "content_hash": "8196a8046dba5039fe1d921a02fda154828604d3560bc61961cef9f36f0ae2b7"
+}

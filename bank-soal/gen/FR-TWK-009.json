@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-009",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_position": 9,
+  "cognitive_level": "L2",
+  "difficulty": "EASY",
+  "stem": "Kewajiban warga negara untuk ikut serta dalam upaya pembelaan negara diatur dalam ...",
+  "options": {
+    "A": "Pasal 27 ayat (3) UUD 1945",
+    "B": "Pasal 28D ayat (1) UUD 1945",
+    "C": "Pasal 29 ayat (2) UUD 1945",
+    "D": "Pasal 31 ayat (1) UUD 1945",
+    "E": "Pasal 34 ayat (1) UUD 1945"
+  },
+  "answer_key": {
+    "correct_option": "A"
+  },
+  "explanation": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Pasal 31 ayat (1) mengatur hak atas pendidikan.",
+  "content_hash": "287cea871be1b5186beb75a6a98be43056719039fca4737bd12b6ccb98b26c2c"
+}

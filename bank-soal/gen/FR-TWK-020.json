@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-020",
+  "category": "TWK",
+  "subtopic_code": "TWK-NAS",
+  "package_position": 20,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Dalam sidang Panitia Sembilan pada 22 Juni 1945 dihasilkan Piagam Jakarta. Perubahan penting yang dilakukan sebelum rumusan dasar negara disahkan adalah ...",
+  "options": {
+    "A": "Menghapus seluruh rumusan sila pertama",
+    "B": "Mengubah tujuh kata pada sila pertama agar mencakup seluruh pemeluk agama",
+    "C": "Menambah sila tentang kesejahteraan sosial",
+    "D": "Mengganti urutan sila pertama dan kelima",
+    "E": "Menghapus sila kedua tentang kemanusiaan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Tujuh kata pada sila pertama Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\" agar rumusan dasar negara mencakup seluruh pemeluk agama di Indonesia.",
+  "content_hash": "a3d43003938bf995db88d3dcc806ed5e8ae621bbf6e0cf76f2a9aa779e256f3e"
+}

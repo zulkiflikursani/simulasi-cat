@@ -1,0 +1,40 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-034",
+  "category": "TIU",
+  "subtopic_code": "TIU-DATA",
+  "package_position": 34,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Berapakah nilai x? Diketahui x dan y bilangan bulat positif.\nPernyataan (1): x + y = 24 dan y = 8.\nPernyataan (2): 2x = 32.\nManakah pernyataan yang cukup untuk menjawab pertanyaan?",
+  "options": {
+    "A": "Pernyataan (1) SAJA cukup, pernyataan (2) SAJA tidak cukup",
+    "B": "Pernyataan (2) SAJA cukup, pernyataan (1) SAJA tidak cukup",
+    "C": "DUA pernyataan bersama-sama cukup, tetapi satu pernyataan saja tidak cukup",
+    "D": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup",
+    "E": "Pernyataan (1) dan (2) tidak cukup"
+  },
+  "answer_key": {
+    "correct_option": "D"
+  },
+  "explanation": "Dari (1): x = 24 - 8 = 16, cukup. Dari (2): x = 16, juga cukup. Karena masing-masing pernyataan menentukan x, jawabannya D.",
+  "fast_track": {
+    "time_target_seconds": 75,
+    "steps": [
+      "Uji pernyataan (1) sendiri.",
+      "Uji pernyataan (2) sendiri tanpa memakai (1)."
+    ],
+    "rule_or_formula": "Cukup bila hanya ada satu nilai x yang memenuhi."
+  },
+  "content_hash": "cd036e278b43c2483d5381874cbc03175f477c542e39df3d771e22bb25881cc6"
+}

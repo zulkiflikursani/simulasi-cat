@@ -51,7 +51,7 @@ export default function AdminDashboardPage() {
     <div className="space-y-8">
       <div className="flex flex-wrap justify-between items-end gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight text-stone-900">Ringkasan Operasional</h1>
+          <h1 className="text-2xl font-extrabold tracking-tight text-stone-900">Ringkasan Operasional</h1>
           <p className="text-sm text-stone-500 mt-1">Pantau bank soal, paket, pengguna, dan aktivitas ujian.</p>
         </div>
         <div className="flex gap-2">
@@ -74,7 +74,7 @@ export default function AdminDashboardPage() {
             {STAT_LABELS.map((s) => (
               <div key={s.key} className="rounded-xl border border-stone-200 bg-white p-5">
                 <p className="text-xs uppercase tracking-wide text-stone-500">{s.label}</p>
-                <p className="text-3xl font-semibold text-stone-900 mt-2">{data.stats[s.key]}</p>
+                <p className="text-3xl font-extrabold text-stone-900 mt-2">{data.stats[s.key]}</p>
                 <p className="text-xs text-stone-500 mt-1">{s.note}</p>
               </div>
             ))}
@@ -101,7 +101,7 @@ export default function AdminDashboardPage() {
           <section className="rounded-xl border border-stone-200 bg-white overflow-hidden">
             <div className="px-5 py-4 border-b border-stone-200 flex justify-between items-center">
               <h2 className="text-sm font-semibold text-stone-900">Attempt terbaru</h2>
-              <Link href="/admin/pengguna" className="text-xs text-amber-700 hover:text-amber-800">
+              <Link href="/admin/pengguna" className="text-xs text-brand-700 hover:text-brand-800">
                 Lihat pengguna →
               </Link>
             </div>

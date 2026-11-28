@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-6",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_code": "FR-050-T02",
+  "package_position": 6,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pelaksanaan Pemilihan Umum untuk pertama kalinya secara langsung, umum, bebas, rahasia, jujur, dan adil di Indonesia berasal dari ...",
+  "options": {
+    "A": "Pembubaran PKI tahun 1965",
+    "B": "Pergantian Orde Lama ke Orde Baru",
+    "C": "Amandemen UUD 1945",
+    "D": "Penetapan bahwa pemilihan dilakukan oleh Presiden dan DPR",
+    "E": "Rekonstruksi Daerah Tersana"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Amandemen UUD 1945 memuat dasar bahwa pemilihan dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil. Peristiwa politik sebelumnya tidak menjadi dasar hukum pemilu.",
+  "content_hash": "09cac5b2eb8b68546ff3782d6eeb6edfda7cdf4e8f80b4bf0dc5591c7b4b1bf5"
+}

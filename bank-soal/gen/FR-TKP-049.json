@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-049",
+  "subtopic_code": "TKP-KERJASAMA",
+  "package_position": 49,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Di grup whatsapp tim, seorang rekan mengirim pesan bernada menyinggung suku tertentu dan memicu perdebatan. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Membalas dengan tegas di grup agar rekan tersebut jera",
+    "B": "Menghubungi rekan secara pribadi, mengingatkan etika komunikasi, dan mengembalikan diskusi ke urusan pekerjaan",
+    "C": "Keluar dari grup sementara agar tidak terlibat",
+    "D": "Membiarkan karena bukan atasan yang menegur",
+    "E": "Meneruskan tangkapan layar pesan itu ke grup lain"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 1,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Membalas dengan tegas memperbesar konflik.",
+    "B": "Teguran pribadi menjaga harga diri sekaligus menegakkan etika dan memulihkan fokus kerja.",
+    "C": "Menghindar membiarkan konflik berlanjut.",
+    "D": "Membiarkan berarti toleran terhadap ujaran yang merusak.",
+    "E": "Meneruskan memperluas penyebaran konten bermasalah."
+  },
+  "explanation": "Konflik bernuansa SARA perlu diredam tanpa mempermalukan pihak mana pun. Teguran pribadi yang santun sekaligus mengembalikan diskusi ke pekerjaan adalah jalan terbaik.",
+  "content_hash": "a30185864ddb2c395b87628814742e016368bd42df2bbc80e88197927f362f22"
+}

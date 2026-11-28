@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-013",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_position": 13,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Seorang pejabat menerima bingkisan dari rekanan setelah proses pengadaan selesai. Menurut ketentuan pemberantasan tindak pidana korupsi, langkah yang benar adalah ...",
+  "options": {
+    "A": "Menerima dan menyimpannya karena pengadaan sudah selesai",
+    "B": "Menolak dan melaporkan penerimaan gratifikasi kepada instansi berwenang dalam batas waktu yang ditentukan",
+    "C": "Menerima lalu membagikannya kepada rekan kerja",
+    "D": "Mengembalikan tanpa mencatat agar tidak menyinggung rekanan",
+    "E": "Menyerahkan kepada panitia pengadaan untuk dikelola"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Gratifikasi yang berkaitan dengan jabatan wajib ditolak dan dilaporkan kepada Komisi Pemberantasan Korupsi dalam 30 hari kerja sejak diterima. Menerima sebagian atau mendiamkan tetap berisiko pidana.",
+  "content_hash": "2aa2f0ae4a69f5d4a59dd684170c56be701603104a55ee2e07c291be3bb20419"
+}

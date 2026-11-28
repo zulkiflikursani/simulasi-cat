@@ -1,0 +1,40 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-023",
+  "category": "TIU",
+  "subtopic_code": "TIU-PROPORSI",
+  "package_position": 23,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Delapan pekerja menyelesaikan pengecatan aula dalam 15 hari. Jika kecepatan kerja setiap pekerja sama dan pekerja ditambah menjadi 12 orang, pekerjaan itu selesai dalam ...",
+  "options": {
+    "A": "8 hari",
+    "B": "9 hari",
+    "C": "10 hari",
+    "D": "11 hari",
+    "E": "12 hari"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Total pekerjaan = 8 x 15 = 120 orang-hari. Dengan 12 pekerja, waktu = 120 : 12 = 10 hari.",
+  "fast_track": {
+    "time_target_seconds": 45,
+    "steps": [
+      "Hitung total orang-hari.",
+      "Bagi dengan jumlah pekerja baru."
+    ],
+    "rule_or_formula": "P1 x T1 = P2 x T2"
+  },
+  "content_hash": "8798889c613672c33cf524bd6f29114b0ec91e18c5b196b9be147c2b5360b5b1"
+}

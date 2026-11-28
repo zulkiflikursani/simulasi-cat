@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-028",
+  "category": "TIU",
+  "subtopic_code": "TIU-SILOGISME",
+  "package_position": 28,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Semua peserta SKD wajib membawa kartu identitas. Sebagian peserta SKD memakai kacamata. Simpulan yang pasti benar adalah ...",
+  "options": {
+    "A": "Semua pemakai kacamata wajib membawa kartu identitas",
+    "B": "Sebagian pemakai kacamata wajib membawa kartu identitas",
+    "C": "Peserta yang tidak memakai kacamata tidak wajib membawa kartu identitas",
+    "D": "Semua pembawa kartu identitas memakai kacamata",
+    "E": "Tidak dapat disimpulkan"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Pemakai kacamata adalah bagian dari peserta SKD, dan seluruh peserta wajib membawa kartu identitas. Maka sebagian (setidaknya mereka yang berkacamata) wajib membawa kartu identitas.",
+  "content_hash": "178303de64abaf1ccc9171a67ccc29c40d01916471ca0856a0a0daf557ae619e"
+}

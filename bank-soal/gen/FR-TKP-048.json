@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-048",
+  "subtopic_code": "TKP-ETOS",
+  "package_position": 48,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Dalam satu minggu Anda menerima tiga tugas mendesak dari unit berbeda dengan tenggat hampir bersamaan. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Mengerjakan tugas yang paling mudah lebih dahulu",
+    "B": "Menyusun prioritas berdasarkan urgensi dan dampak, mengomunikasikan urutan kepada peminta tugas, lalu mengeksekusi",
+    "C": "Mengerjakan semalam suntuk tanpa memberi tahu siapa pun",
+    "D": "Meminta perpanjangan untuk semua tugas sejak awal",
+    "E": "Mendelegasikan seluruh tugas kepada rekan"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 5,
+    "score_c": 2,
+    "score_d": 2,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Kemudahan bukan dasar prioritas.",
+    "B": "Prioritas berbasis urgensi dan dampak disertai komunikasi menghindari salah harapan.",
+    "C": "Kerja lembur tanpa komunikasi berisiko hasil tidak sesuai harapan.",
+    "D": "Meminta perpanjangan untuk semua tugas mengurangi kredibilitas.",
+    "E": "Mendelegasikan seluruhnya melepas tanggung jawab."
+  },
+  "explanation": "Etos kerja tampak pada kemampuan mengelola prioritas dan ekspektasi. Menyusun urutan berbasis dampak lalu mengomunikasikannya membuat pekerjaan tertangani realistis.",
+  "content_hash": "899ffc620bd904ac65011923822c2707f806141bf11f57795eeca4ba68dd0cf6"
+}

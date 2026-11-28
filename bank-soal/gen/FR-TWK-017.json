@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-017",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_position": 17,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Pernyataan yang tepat mengenai kekuasaan kehakiman di Indonesia adalah ...",
+  "options": {
+    "A": "Mahkamah Agung menguji undang-undang terhadap UUD 1945",
+    "B": "Mahkamah Konstitusi mengadili perkara kasasi",
+    "C": "Mahkamah Agung menjalankan kekuasaan kehakiman bersama badan peradilan di bawahnya",
+    "D": "Komisi Yudisial menetapkan putusan akhir sengketa pemilu",
+    "E": "Mahkamah Konstitusi membina hakim pada pengadilan negeri"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Pasal 24 ayat (2) UUD 1945 menyebut kekuasaan kehakiman dilakukan Mahkamah Agung dan badan peradilan di bawahnya serta Mahkamah Konstitusi. Kasasi menjadi kewenangan MA, uji UU menjadi kewenangan MK.",
+  "content_hash": "6cfb56453b11536102ca6c786cb4f0d4c8ad7c85ceb8fd0ecfdf543727800087"
+}

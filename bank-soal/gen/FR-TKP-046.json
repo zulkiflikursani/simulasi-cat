@@ -1,0 +1,43 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "TKP",
+  "category": "TKP",
+  "external_id": "FR-TKP-046",
+  "subtopic_code": "TKP-KEPUTUSAN",
+  "package_position": 46,
+  "cognitive_level": "L4",
+  "difficulty": "HARD",
+  "stem": "Anda harus memutuskan kelanjutan program pelatihan bulan ini, tetapi data evaluasi baru terkumpul sebagian dan anggaran tersisa terbatas. Tindakan paling tepat adalah ...",
+  "options": {
+    "A": "Menunda keputusan sampai seluruh data lengkap tanpa batas waktu",
+    "B": "Menghentikan program karena anggaran menipis",
+    "C": "Mengumpulkan data yang tersedia, menetapkan kriteria keputusan, memutuskan secara terdokumentasi, dan menyiapkan pemantauan",
+    "D": "Melanjutkan program karena sudah berjalan sejak lama",
+    "E": "Menyerahkan keputusan kepada peserta pelatihan"
+  },
+  "answer_key": {
+    "score_a": 2,
+    "score_b": 2,
+    "score_c": 5,
+    "score_d": 2,
+    "score_e": 1
+  },
+  "option_rationales": {
+    "A": "Penundaan tanpa batas menghambat layanan.",
+    "B": "Menghentikan tanpa evaluasi dampak.",
+    "C": "Keputusan berbasis kriteria, terdokumentasi, dan dipantau dapat dipertanggungjawabkan dengan data terbatas.",
+    "D": "Melanjutkan tanpa dasar evaluasi.",
+    "E": "Melepas tanggung jawab keputusan."
+  },
+  "explanation": "Keputusan dengan informasi terbatas tetap sah bila kriterianya jelas, terdokumentasi, dan disertai pemantauan untuk koreksi.",
+  "content_hash": "1d47ee4da5526fd936eca04abeb291afda6c88dd37271ecafe191ab2ec823376"
+}

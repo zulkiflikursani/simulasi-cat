@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TIU-039",
+  "category": "TIU",
+  "subtopic_code": "TIU-BACAAN",
+  "package_position": 39,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Bacalah wacana berikut.\n\nProgram padat karya di sebuah kecamatan sempat dinilai gagal karena upahnya kecil. Namun, setelah dana desa dialihkan untuk membeli bahan bangunan dari usaha warga sendiri, upah pekerja naik dan uang berputar lebih lama di desa. Yang berubah bukan besar anggarannya, melainkan arah belanjanya. Temuan ini menunjukkan bahwa dampak program tidak ditentukan oleh besarnya dana, tetapi oleh seberapa lama dana itu berputar di dalam komunitas.\n\nSimpulan yang paling sesuai dengan wacana adalah ...",
+  "options": {
+    "A": "Dana desa harus selalu dipakai untuk membeli bahan bangunan",
+    "B": "Upah kecil selalu menjadi tanda program padat karya gagal",
+    "C": "Besarnya anggaran bukan penentu utama dampak bila dana berputar di dalam komunitas",
+    "D": "Program padat karya sebaiknya dihentikan bila upahnya kecil",
+    "E": "Belanja dari luar desa lebih efisien daripada belanja lokal"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Wacana menegaskan dampak ditentukan oleh lamanya dana berputar di komunitas, bukan besarnya anggaran. Opsi A dan D terlalu absolut, B dan E bertentangan dengan isi.",
+  "content_hash": "9da3ff7c009c19587e805e597ebfce65b1d3eed39b5ad570cc2ac5c641693280"
+}

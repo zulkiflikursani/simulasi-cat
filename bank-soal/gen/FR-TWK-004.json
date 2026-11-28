@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-004",
+  "category": "TWK",
+  "subtopic_code": "TWK-UUD",
+  "package_position": 4,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Sebuah undang-undang dinilai bertentangan dengan pasal UUD 1945. Upaya hukum yang tepat dan lembaga yang berwenang adalah ...",
+  "options": {
+    "A": "Mengajukan kasasi ke Mahkamah Agung",
+    "B": "Mengajukan uji materiil ke Mahkamah Konstitusi",
+    "C": "Mengajukan gugatan ke pengadilan tata usaha negara",
+    "D": "Meminta Majelis Permusyawaratan Rakyat mencabut undang-undang",
+    "E": "Mengajukan keberatan kepada Presiden sebagai pembentuk undang-undang"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Uji materiil undang-undang terhadap UUD 1945 menjadi kewenangan Mahkamah Konstitusi. Mahkamah Agung berwenang menguji peraturan di bawah undang-undang.",
+  "content_hash": "840c064d62d4237dbf286a908d8a3fc4869ef9804d7329c81d693c64978b422b"
+}

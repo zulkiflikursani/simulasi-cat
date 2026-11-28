@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-10",
+  "category": "TWK",
+  "subtopic_code": "TWK-BTK",
+  "package_code": "FR-050-T02",
+  "package_position": 10,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Kalimat yang efektif dan tidak berlebihan pemborosan kata adalah ...",
+  "options": {
+    "A": "Setiap orang hendaknya saling membantu.",
+    "B": "Para pejabat disarankan untuk menunggu.",
+    "C": "Semua petugas dapat diberikan pemberitahuan.",
+    "D": "Kerja-kerja hutan dihimpunkan copas hadapi.",
+    "E": "Hadirin yang setia setia harus tekan."
+  },
+  "answer_key": {
+    "correct_option": "A"
+  },
+  "explanation": "Kalimat efektif menghindari kata yang berulang atau bersifat membingungkan. \"Setiap orang\" sudah meliputi semua, dan kata kerja \"saling membantu\" langsung menyampaikan maksud.",
+  "content_hash": "74ceeb55d98969f1a0941eed5a08219b453723768a69dbf1dbeeb6f6c3e95ecd"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-15",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_code": "FR-050-T02",
+  "package_position": 15,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Penilaian kinerja pegawai negeri dilakukan berdasarkan ...",
+  "options": {
+    "A": "Laporan keuangan bagian dari institusi IT",
+    "B": "Penilaian administrasi, profesionalisme, dan orientasi pelayanan publik",
+    "C": "Kemampuan pemilihan suara pribadi",
+    "D": "Penilaian resepsionis, lisensi perusahaan",
+    "E": "Kehadiran acara masyarakat ekonomis"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Kinerja ASN diukur berdasarkan penilaian administrasi (semua kegiatan proses dan pertanggungjawaban pelayanan), profesionalisme, dan orientasi pelayanan publik.",
+  "content_hash": "10d2696fbf168c0a5aca256b8c4081af47a41fa91f2d1a1ad87c2425bc88e90c"
+}

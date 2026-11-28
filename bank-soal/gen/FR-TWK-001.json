@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-001",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_position": 1,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Musyawarah penetapan anggaran desa hanya dihadiri sebagian warga karena undangan disebar pada hari yang sama. Kelompok yang tidak hadir menolak hasilnya. Sikap penyelenggara yang paling sesuai dengan sila keempat Pancasila adalah ...",
+  "options": {
+    "A": "Menetapkan hasil musyawarah karena yang hadir sudah mewakili warga",
+    "B": "Menunda penetapan, mengundang ulang dengan waktu yang layak, lalu membuka ruang tanggapan",
+    "C": "Meminta kepala desa memutuskan sendiri agar tidak berlarut-larut",
+    "D": "Menetapkan hasil sambil mencatat bahwa kelompok lain tidak hadir",
+    "E": "Membatalkan program karena warga tidak sepakat"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Sila keempat menuntut musyawarah yang melibatkan pihak berkepentingan dan dapat dipertanggungjawabkan. Mengundang ulang dengan waktu layak menjaga partisipasi, sedangkan memutuskan tanpa pelibatan memperlemah legitimasi keputusan.",
+  "content_hash": "dfe11fa1edfe929d05dcdfbd4e98ca3a07fa22392e38d78b52570ddda038ab1d"
+}

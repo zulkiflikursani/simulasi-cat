@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-011",
+  "category": "TWK",
+  "subtopic_code": "TWK-PEMDA",
+  "package_position": 11,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Gubernur melaksanakan tugas tertentu yang dilimpahkan Presiden tanpa mengalihkan kewenangannya kepada daerah otonom. Praktik ini disebut ...",
+  "options": {
+    "A": "Desentralisasi",
+    "B": "Dekonsentrasi",
+    "C": "Tugas pembantuan",
+    "D": "Medebewind",
+    "E": "Sentralisasi"
+  },
+  "answer_key": {
+    "correct_option": "B"
+  },
+  "explanation": "Dekonsentrasi adalah pelimpahan wewenang pemerintah pusat kepada gubernur sebagai wakil pemerintah pusat. Desentralisasi menyerahkan urusan menjadi kewenangan daerah otonom.",
+  "content_hash": "123659fb399558f2a1196e3382c9f04b4bc2b2e715b4c181d270172acec87075"
+}

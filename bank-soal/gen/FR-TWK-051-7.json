@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-051-7",
+  "category": "TWK",
+  "subtopic_code": "TWK-PKN",
+  "package_code": "FR-050-T02",
+  "package_position": 7,
+  "cognitive_level": "L3",
+  "difficulty": "MEDIUM",
+  "stem": "Wilayah yang merupakan daerah kekuasaan eksekutif utama selain daerah yang merupakan daerah otonomi adalah ...",
+  "options": {
+    "A": "Kelurahan",
+    "B": "Kecamatan",
+    "C": "Provinsi",
+    "D": "Desa",
+    "E": "Kabupaten/Kota"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "Provinsi adalah wilayah pemerintahan yang melakukan urusan pemerintahan umum dan merupakan wajib daerah otonom utama sebagai daerah yang mempunyai kewenangan pemerintahan daerah dan wilayah.",
+  "content_hash": "2e53afad67f7bb2c516eaa4709fb292af41dc493db97d7860983e15694e10bd0"
+}

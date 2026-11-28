@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-014",
+  "category": "TWK",
+  "subtopic_code": "TWK-TANTANGAN",
+  "package_position": 14,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Informasi berisi tuduhan kepada salah satu suku beredar di grup whatsapp kantor dan memicu perdebatan. Tindakan ASN yang paling tepat adalah ...",
+  "options": {
+    "A": "Membagikan ke grup lain agar diketahui kebenarannya",
+    "B": "Mendiamkan karena bukan urusan pribadi",
+    "C": "Memverifikasi kebenaran informasi, menenangkan grup, dan mengingatkan pentingnya literasi digital serta larangan ujaran kebencian",
+    "D": "Membalas dengan tuduhan serupa agar seimbang",
+    "E": "Keluar dari grup agar tidak terlibat"
+  },
+  "answer_key": {
+    "correct_option": "C"
+  },
+  "explanation": "ASN perlu mencegah penyebaran hoaks dan ujaran kebencian: verifikasi, menenangkan, dan mengedukasi. Membagikan ulang atau membalas dengan tuduhan memperluas konflik.",
+  "content_hash": "3a71b44d8b8e7812b6a5a5e95a9b4228fb459e2cc791164fe251668082af2275"
+}

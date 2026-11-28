@@ -1,0 +1,32 @@
+{
+  "package_code": "FR-050-T01",
+  "version": 1,
+  "author": "Tim Konten",
+  "reviewer": "Tim Kurikulum",
+  "review_status": "APPROVED",
+  "source_refs": [
+    "Field report SKD CPNS 2024 (rangkuman peserta)"
+  ],
+  "image_url": null,
+  "image_alt_text": null,
+  "question_type": "SINGLE_CHOICE",
+  "external_id": "FR-TWK-018",
+  "category": "TWK",
+  "subtopic_code": "TWK-PAN",
+  "package_position": 18,
+  "cognitive_level": "L4",
+  "difficulty": "MEDIUM",
+  "stem": "Pemerintah daerah menyusun data penerima bantuan sosial agar tidak ada penerima ganda dan warga yang berhak tidak terlewat. Kebijakan ini paling mencerminkan sila ...",
+  "options": {
+    "A": "Ketuhanan Yang Maha Esa",
+    "B": "Kemanusiaan yang adil dan beradab",
+    "C": "Persatuan Indonesia",
+    "D": "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan perwakilan",
+    "E": "Keadilan sosial bagi seluruh rakyat Indonesia"
+  },
+  "answer_key": {
+    "correct_option": "E"
+  },
+  "explanation": "Ketepatan sasaran bantuan dan pemerataan manfaat adalah wujud keadilan sosial. Sila kelima menuntut pembagian manfaat pembangunan yang adil bagi seluruh rakyat.",
+  "content_hash": "2f99fc90894606888ed30923f31d19df718d6edba885c6241f1d1ff3c027408b"
+}
