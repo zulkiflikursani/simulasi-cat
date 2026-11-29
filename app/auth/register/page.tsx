@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { storeSession } from '@/lib/auth-client'
 
 export default function RegisterPage() {
@@ -17,6 +17,15 @@ export default function RegisterPage() {
   const [code, setCode] = useState('')
   const [verified, setVerified] = useState(false)
   const [verifyMsg, setVerifyMsg] = useState('')
+  const [resendMsg, setResendMsg] = useState('')
+  const [cooldown, setCooldown] = useState(0)
+
+  // Hitung mundur tombol "Kirim ulang kode" (server juga membatasi 60 detik).
+  useEffect(() => {
+    if (cooldown <= 0) return
+    const timer = setTimeout(() => setCooldown((value) => value - 1), 1000)
+    return () => clearTimeout(timer)
+  }, [cooldown])
 
   const handleRegister = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -37,6 +46,8 @@ export default function RegisterPage() {
         setDevOtp(data.dev_otp)
         setCode(data.dev_otp)
       }
+      setResendMsg('')
+      setCooldown(60)
       setStep(2)
     } catch {
       setError('Gagal terhubung ke server')
@@ -65,6 +76,35 @@ export default function RegisterPage() {
       if (data.token) storeSession(data.token, data.user, data.device_token)
       setVerified(true)
       setVerifyMsg(data.message || 'Email terverifikasi.')
+    } catch {
+      setError('Gagal terhubung ke server')
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleResend = async () => {
+    setError('')
+    setResendMsg('')
+    setLoading(true)
+    try {
+      const res = await fetch('/api/auth/resend-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email }),
+      })
+      const data = await res.json()
+      if (!res.ok) {
+        setError(data.error || 'Gagal mengirim ulang kode')
+        if (typeof data.retry_after_seconds === 'number') setCooldown(data.retry_after_seconds)
+        return
+      }
+      if (data.dev_otp) {
+        setDevOtp(data.dev_otp)
+        setCode(data.dev_otp)
+      }
+      setResendMsg(data.message || 'Kode verifikasi baru telah dikirim.')
+      setCooldown(typeof data.retry_after_seconds === 'number' ? data.retry_after_seconds : 60)
     } catch {
       setError('Gagal terhubung ke server')
     } finally {
@@ -173,6 +213,22 @@ export default function RegisterPage() {
               <button type="submit" className="btn btn-primary w-full py-3" disabled={loading || code.length !== 6}>
                 {loading ? 'Memverifikasi...' : 'Verifikasi'}
               </button>
+              {resendMsg && (
+                <p role="status" className="rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
+                  {resendMsg}
+                </p>
+              )}
+              <button
+                type="button"
+                className="btn btn-secondary w-full py-3"
+                onClick={handleResend}
+                disabled={loading || cooldown > 0}
+              >
+                {cooldown > 0 ? `Kirim ulang kode (${cooldown}s)` : 'Kirim ulang kode'}
+              </button>
+              <p className="text-center text-xs text-stone-500">
+                Kode berlaku 10 menit. Minta kode baru bila kode lama kedaluwarsa atau email tidak masuk.
+              </p>
             </form>
           )}
 
