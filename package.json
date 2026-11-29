@@ -6,6 +6,7 @@
     "start": "next start --hostname 127.0.0.1 --port 3100",
     "lint": "tsc --noEmit",
     "check:soal": "node --env-file=.env scripts/check-duplikat-soal.mjs",
+    "mail:test": "node --env-file=.env scripts/test-email.mjs",
     "db:deploy": "prisma migrate deploy",
     "db:seed:fr": "node --env-file=.env scripts/seed-fr-package.mjs && node --env-file=.env scripts/seed-fr-figural-packages.mjs"
   },
