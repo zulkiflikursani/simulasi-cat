@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import bcrypt from 'bcryptjs'
 import crypto from 'crypto'
 import { prisma } from '@/lib/prisma'
+import { isMailConfigured, sendOtpEmail } from '@/lib/mail'
 
 const OTP_TTL_MINUTES = 10
 
@@ -59,8 +60,33 @@ export async function POST(req: Request) {
       },
     })
 
+    const mailReady = isMailConfigured()
+    if (mailReady) {
+      const sent = await sendOtpEmail({
+        to: email,
+        code: otp,
+        minutes: OTP_TTL_MINUTES,
+        purpose: 'EMAIL_VERIFY',
+      })
+      if (!sent.ok) {
+        // Kode tidak sampai ke pengguna: hapus akun setengah jadi agar bisa daftar ulang.
+        await prisma.user.delete({ where: { id: user.id } }).catch(() => undefined)
+        return NextResponse.json(
+          { error: 'Email verifikasi gagal dikirim. Coba daftar lagi beberapa saat lagi.' },
+          { status: 502 }
+        )
+      }
+    } else if (process.env.NODE_ENV === 'production') {
+      await prisma.user.delete({ where: { id: user.id } }).catch(() => undefined)
+      console.error('Registrasi ditolak: SMTP_HOST/SMTP_USER/SMTP_PASS belum diset di server.')
+      return NextResponse.json(
+        { error: 'Server belum dikonfigurasi untuk mengirim email verifikasi. Hubungi admin.' },
+        { status: 503 }
+      )
+    }
+
     // DEV ONLY: tanpa mail server, kembalikan kode untuk verifikasi manual
-    const devOtp = process.env.NODE_ENV !== 'production' ? otp : undefined
+    const devOtp = !mailReady && process.env.NODE_ENV !== 'production' ? otp : undefined
 
     return NextResponse.json({
       user: { id: user.id, email: user.email, name: user.name, status: user.status },

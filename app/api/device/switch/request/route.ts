@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import bcrypt from 'bcryptjs'
 import crypto from 'crypto'
 import { prisma } from '@/lib/prisma'
+import { isMailConfigured, sendOtpEmail } from '@/lib/mail'
 
 const OTP_TTL_MINUTES = 10
 
@@ -53,11 +54,41 @@ export async function POST(req: Request) {
       }),
     ])
 
+    const mailReady = isMailConfigured()
+    if (mailReady) {
+      const sent = await sendOtpEmail({
+        to: user.email,
+        code,
+        minutes: OTP_TTL_MINUTES,
+        purpose: 'DEVICE_SWITCH',
+      })
+      if (!sent.ok) {
+        await prisma.otpCode.updateMany({
+          where: { user_id: user.id, purpose: 'DEVICE_SWITCH', used_at: null },
+          data: { used_at: new Date() },
+        })
+        return NextResponse.json(
+          { error: 'Kode gagal dikirim ke email. Coba lagi beberapa saat lagi.' },
+          { status: 502 }
+        )
+      }
+    } else if (process.env.NODE_ENV === 'production') {
+      await prisma.otpCode.updateMany({
+        where: { user_id: user.id, purpose: 'DEVICE_SWITCH', used_at: null },
+        data: { used_at: new Date() },
+      })
+      console.error('Peralihan perangkat ditolak: SMTP_HOST/SMTP_USER/SMTP_PASS belum diset.')
+      return NextResponse.json(
+        { error: 'Server belum dikonfigurasi untuk mengirim email. Hubungi admin.' },
+        { status: 503 }
+      )
+    }
+
     return NextResponse.json({
       message: 'Kode verifikasi perangkat telah dikirim ke email terdaftar.',
       expires_in_minutes: OTP_TTL_MINUTES,
       // Hanya tersedia di mode pengembangan (tanpa mail server).
-      ...(process.env.NODE_ENV === 'production' ? {} : { dev_otp: code }),
+      ...(!mailReady && process.env.NODE_ENV !== 'production' ? { dev_otp: code } : {}),
     })
   } catch (e) {
     console.error('Device switch request error:', e)
