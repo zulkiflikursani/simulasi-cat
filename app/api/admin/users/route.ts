@@ -58,6 +58,61 @@ export async function GET(req: Request) {
   }
 }
 
+/**
+ * Tandai email pengguna terverifikasi tanpa OTP, supaya pendaftar yang kodenya
+ * tidak pernah sampai (SMTP belum siap) tidak tertahan. Pemberian grant Free
+ * disamakan dengan alur verifikasi OTP agar kuota tidak hilang.
+ */
+async function verifyEmailManually(actorId: string, userId: string) {
+  const before = await prisma.user.findUnique({
+    where: { id: userId },
+    select: { status: true, role: true, email_verified_at: true },
+  })
+  if (!before) {
+    return NextResponse.json({ error: 'Pengguna tidak ditemukan' }, { status: 404 })
+  }
+  if (before.status === 'BLOCKED') {
+    return NextResponse.json(
+      { error: 'Akun diblokir. Buka blokir terlebih dahulu.' },
+      { status: 409 }
+    )
+  }
+  if (before.email_verified_at) {
+    return NextResponse.json({ error: 'Email akun ini sudah terverifikasi' }, { status: 409 })
+  }
+
+  const verifiedAt = new Date()
+  const updated = await prisma.$transaction(async (tx) => {
+    // Kode lama tidak berlaku lagi setelah verifikasi manual.
+    await tx.otpCode.updateMany({
+      where: { user_id: userId, purpose: 'EMAIL_VERIFY', used_at: null },
+      data: { used_at: verifiedAt },
+    })
+    const user = await tx.user.update({
+      where: { id: userId },
+      data: { email_verified_at: verifiedAt, status: 'ACTIVE' },
+      select: { id: true, status: true, role: true, email_verified_at: true },
+    })
+    await tx.userFreeGrant.upsert({
+      where: { user_id: userId },
+      create: { user_id: userId, granted_attempts: 1, consumed_attempts: 0 },
+      update: {},
+    })
+    return user
+  })
+
+  await writeAudit({
+    actorId,
+    action: 'USER_EMAIL_VERIFIED',
+    entityType: 'User',
+    entityId: updated.id,
+    beforeAfter: { before, after: updated },
+    reason: 'Verifikasi email manual oleh admin',
+  })
+
+  return NextResponse.json({ user: updated })
+}
+
 export async function PATCH(req: Request) {
   try {
     const guard = await requireAdmin(req)
@@ -69,10 +124,20 @@ export async function PATCH(req: Request) {
       id?: string
       status?: string
       role?: string
+      action?: string
     }
     if (!body.id) {
       return NextResponse.json({ error: 'id wajib diisi' }, { status: 400 })
     }
+
+    // Verifikasi email manual: dipakai saat pengiriman OTP gagal (mis. SMTP belum siap).
+    if (body.action != null) {
+      if (body.action !== 'VERIFY_EMAIL') {
+        return NextResponse.json({ error: 'Aksi tidak valid' }, { status: 400 })
+      }
+      return verifyEmailManually(guard.userId, body.id)
+    }
+
     if (body.status == null && body.role == null) {
       return NextResponse.json({ error: 'Tidak ada perubahan' }, { status: 400 })
     }

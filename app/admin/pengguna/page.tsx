@@ -94,6 +94,27 @@ export default function AdminPenggunaPage() {
     }
   }
 
+  const verifyEmail = async (user: AdminUser) => {
+    setBusy(user.id)
+    setMessage('')
+    setError('')
+    try {
+      const res = await fetch('/api/admin/users', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json', ...authHeaders() },
+        body: JSON.stringify({ id: user.id, action: 'VERIFY_EMAIL' }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) throw new Error(data.error || 'Gagal memverifikasi email')
+      setMessage(`Email ${user.email} diverifikasi manual. Pengguna sekarang bisa masuk.`)
+      await load()
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Gagal memverifikasi email')
+    } finally {
+      setBusy(null)
+    }
+  }
+
   const verifyPayment = async (userId: string, orderId: string) => {
     const reason = verifyReason.trim()
     if (reason.length < 5) {
@@ -205,7 +226,8 @@ export default function AdminPenggunaPage() {
       <div>
         <h1 className="text-2xl font-extrabold tracking-tight text-stone-900">Pengguna</h1>
         <p className="text-sm text-stone-500 mt-1">
-          {total} akun. Blokir akun bermasalah, beri role ADMIN, atau verifikasi pembayaran manual.
+          {total} akun. Verifikasi email pendaftar secara manual saat kode OTP tidak sampai,
+          blokir akun bermasalah, beri role ADMIN, atau verifikasi pembayaran manual.
         </p>
       </div>
 
@@ -278,8 +300,17 @@ export default function AdminPenggunaPage() {
                 <p className="text-xs font-medium text-stone-600 mb-1">Pembayaran</p>
                 {renderPayments(user)}
               </div>
-              <div className="flex flex-wrap gap-3 pt-1 text-xs">
-                {user.role === 'ADMIN' ? (
+                              <div className="flex flex-wrap gap-3 pt-1 text-xs">
+                  {!user.email_verified_at && user.status !== 'BLOCKED' && (
+                    <button
+                      onClick={() => verifyEmail(user)}
+                      disabled={busy === user.id}
+                      className="font-medium text-emerald-700 hover:text-emerald-800"
+                    >
+                      Verifikasi email
+                    </button>
+                  )}
+                  {user.role === 'ADMIN' ? (
                   <button
                     onClick={() => patch(user, { role: 'USER' })}
                     disabled={busy === user.id}
@@ -359,6 +390,15 @@ export default function AdminPenggunaPage() {
                   <td className="px-4 py-3 min-w-[210px]">{renderPayments(user)}</td>
                   <td className="px-4 py-3">
                     <div className="flex gap-3 justify-end whitespace-nowrap">
+                      {!user.email_verified_at && user.status !== 'BLOCKED' && (
+                        <button
+                          onClick={() => verifyEmail(user)}
+                          disabled={busy === user.id}
+                          className="text-xs font-medium text-emerald-700 hover:text-emerald-800"
+                        >
+                          Verifikasi email
+                        </button>
+                      )}
                       {user.role === 'ADMIN' ? (
                         <button
                           onClick={() => patch(user, { role: 'USER' })}
