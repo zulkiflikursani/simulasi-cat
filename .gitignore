@@ -21,3 +21,4 @@ screenshot-*.png
 
 # Sistem operasi
 .DS_Store
+.vercel

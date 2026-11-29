@@ -1,10 +1,13 @@
 {
   "scripts": {
     "dev": "next dev --hostname 127.0.0.1 --port 3100",
-    "build": "next build",
+    "build": "prisma generate && next build",
+    "postinstall": "prisma generate",
     "start": "next start --hostname 127.0.0.1 --port 3100",
     "lint": "tsc --noEmit",
-    "check:soal": "node --env-file=.env scripts/check-duplikat-soal.mjs"
+    "check:soal": "node --env-file=.env scripts/check-duplikat-soal.mjs",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed:fr": "node --env-file=.env scripts/seed-fr-package.mjs && node --env-file=.env scripts/seed-fr-figural-packages.mjs"
   },
   "devDependencies": {
     "@prisma/client": "^6.19.3",
