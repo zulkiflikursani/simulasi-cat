@@ -91,6 +91,57 @@ export async function createSnapTransaction(params: {
   return { redirect_url: data.redirect_url }
 }
 
+/**
+ * Status transaksi yang sudah tidak mungkin dibayar lagi. Tautan Snap-nya tidak
+ * boleh dipakai ulang.
+ */
+export const MIDTRANS_DEAD_STATUSES = ['cancel', 'deny', 'expire', 'failure']
+
+/**
+ * Status transaksi yang sudah ada di Midtrans untuk order ini.
+ * `known: false` berarti status tidak dapat dipastikan (kunci kosong, jaringan,
+ * atau kunci ditolak); pemanggil sebaiknya memakai keputusan yang tidak
+ * menghapus data.
+ */
+export async function midtransTransactionStatus(orderId: string): Promise<
+  | { known: true; exists: boolean; transactionStatus: string | null }
+  | { known: false }
+> {
+  let serverKey: string
+  try {
+    serverKey = readServerKey()
+  } catch {
+    return { known: false }
+  }
+
+  let res: Response
+  try {
+    res = await fetch(`${midtransBaseUrl()}/v2/${encodeURIComponent(orderId)}/status`, {
+      method: 'GET',
+      headers: {
+        Accept: 'application/json',
+        Authorization: `Basic ${Buffer.from(`${serverKey}:`).toString('base64')}`,
+      },
+      signal: AbortSignal.timeout(10000),
+      cache: 'no-store',
+    })
+  } catch (error) {
+    console.error('Status transaksi Midtrans tidak dapat dihubungi:', error)
+    return { known: false }
+  }
+
+  if (res.status === 404) {
+    return { known: true, exists: false, transactionStatus: null }
+  }
+  if (!res.ok) {
+    console.error('Status transaksi Midtrans ditolak:', res.status, (await res.text()).slice(0, 200))
+    return { known: false }
+  }
+
+  const data = (await res.json().catch(() => null)) as { transaction_status?: string } | null
+  return { known: true, exists: true, transactionStatus: data?.transaction_status ?? null }
+}
+
 export type MidtransNotification = {
   order_id?: string
   status_code?: string

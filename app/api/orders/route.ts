@@ -1,7 +1,12 @@
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireUserId } from '@/lib/auth'
-import { MIDTRANS_NOT_CONFIGURED, createSnapTransaction } from '@/lib/midtrans'
+import {
+  MIDTRANS_DEAD_STATUSES,
+  MIDTRANS_NOT_CONFIGURED,
+  createSnapTransaction,
+  midtransTransactionStatus,
+} from '@/lib/midtrans'
 
 /**
  * Buat order PENDING (PRD 7.4 langkah 3, TIER-05).
@@ -39,10 +44,28 @@ export async function POST(req: Request) {
     }
 
     const since = new Date(Date.now() - 24 * 60 * 60 * 1000)
-    const existing = await prisma.order.findFirst({
+    let existing = await prisma.order.findFirst({
       where: { user_id: auth.userId, plan_id: plan.id, status: 'PENDING', created_at: { gte: since } },
       orderBy: { created_at: 'desc' },
     })
+
+    // Order PENDING bisa saja transaksinya sudah dibatalkan/kedaluwarsa di
+    // Midtrans (mis. pelanggan menekan Cancel) padahal notifikasinya belum
+    // sampai. Tautan Snap lama sudah mati, jadi order ditutup dan pesanan baru
+    // dibuat agar pelanggan tidak terus dibawa ke halaman "transaksi dibatalkan".
+    if (existing?.payment_url) {
+      const live = await midtransTransactionStatus(existing.id)
+      const dead = !live.known
+        ? false
+        : !live.exists || (live.transactionStatus !== null && MIDTRANS_DEAD_STATUSES.includes(live.transactionStatus))
+      if (dead) {
+        await prisma.order.updateMany({
+          where: { id: existing.id, status: 'PENDING' },
+          data: { status: live.known && live.transactionStatus === 'expire' ? 'EXPIRED' : 'FAILED' },
+        })
+        existing = null
+      }
+    }
 
     const order =
       existing ??
