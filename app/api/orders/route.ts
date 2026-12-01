@@ -1,13 +1,26 @@
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireUserId } from '@/lib/auth'
+import { MIDTRANS_NOT_CONFIGURED, createSnapTransaction } from '@/lib/midtrans'
 
 /**
  * Buat order PENDING (PRD 7.4 langkah 3, TIER-05).
  * Order PENDING tidak memberi akses apa pun sampai pembayaran divalidasi.
  * Order PENDING yang sama dalam 24 jam dipakai ulang agar klik ganda tidak
  * membuat banyak transaksi.
+ *
+ * Setelah order tersimpan, transaksi Midtrans Snap dibuat dan tautan
+ * pembayarannya disimpan di order. Tanpa MIDTRANS_SERVER_KEY, order tetap
+ * tersimpan (agar admin bisa menandai lunas) dan respons 503 menjelaskan
+ * bahwa pembayaran online belum aktif.
  */
+
+function appBaseUrl(req: Request): string {
+  const configured = process.env.APP_URL?.trim() || process.env.NEXTAUTH_URL?.trim()
+  if (configured) return configured.replace(/\/+$/, '')
+  return new URL(req.url).origin
+}
+
 export async function POST(req: Request) {
   const auth = await requireUserId(req)
   if (!auth.ok) {
@@ -30,30 +43,64 @@ export async function POST(req: Request) {
       where: { user_id: auth.userId, plan_id: plan.id, status: 'PENDING', created_at: { gte: since } },
       orderBy: { created_at: 'desc' },
     })
-    if (existing) {
-      return NextResponse.json({ order: existing, reused: true })
+
+    const order =
+      existing ??
+      (await prisma.order.create({
+        data: {
+          user_id: auth.userId,
+          plan_id: plan.id,
+          amount: plan.price,
+          status: 'PENDING',
+        },
+      }))
+
+    if (!existing) {
+      await prisma.auditLog.create({
+        data: {
+          actor_id: auth.userId,
+          action: 'ORDER_CREATED',
+          entity_type: 'Order',
+          entity_id: order.id,
+          before_after: { plan: plan.code, amount: plan.price },
+        },
+      })
     }
 
-    const order = await prisma.order.create({
-      data: {
-        user_id: auth.userId,
-        plan_id: plan.id,
-        amount: plan.price,
-        status: 'PENDING',
-      },
-    })
+    let paymentUrl = order.payment_url
+    if (!paymentUrl) {
+      try {
+        const user = await prisma.user.findUnique({
+          where: { id: auth.userId },
+          select: { email: true, name: true },
+        })
+        const snap = await createSnapTransaction({
+          orderId: order.id,
+          amount: order.amount,
+          items: [{ id: plan.code, name: plan.name, price: order.amount, quantity: 1 }],
+          customer: { email: user?.email ?? '', name: user?.name ?? null },
+          finishUrl: `${appBaseUrl(req)}/pembayaran/selesai`,
+        })
+        paymentUrl = snap.redirect_url
+        await prisma.order.update({ where: { id: order.id }, data: { payment_url: paymentUrl } })
+      } catch (error) {
+        const code = error instanceof Error ? error.message : 'MIDTRANS_ERROR'
+        const message =
+          code === MIDTRANS_NOT_CONFIGURED
+            ? 'Pembayaran online belum aktif: MIDTRANS_SERVER_KEY belum diisi. Pesanan tersimpan dan admin dapat memverifikasi pembayaran secara manual.'
+            : 'Gagal membuat transaksi pembayaran. Pesanan tersimpan; coba lagi beberapa saat atau hubungi admin untuk verifikasi manual.'
+        return NextResponse.json(
+          { error: message, code, order: { ...order, payment_url: null }, reused: Boolean(existing), payment: null },
+          { status: 503 }
+        )
+      }
+    }
 
-    await prisma.auditLog.create({
-      data: {
-        actor_id: auth.userId,
-        action: 'ORDER_CREATED',
-        entity_type: 'Order',
-        entity_id: order.id,
-        before_after: { plan: plan.code, amount: plan.price },
-      },
+    return NextResponse.json({
+      order: { ...order, payment_url: paymentUrl },
+      reused: Boolean(existing),
+      payment: { redirect_url: paymentUrl },
     })
-
-    return NextResponse.json({ order })
   } catch (error) {
     console.error('Create order error:', error)
     return NextResponse.json({ error: 'Gagal membuat pesanan' }, { status: 500 })

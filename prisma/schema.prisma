@@ -282,6 +282,7 @@ model Order {
   amount            Int
   status            String   // PENDING, SUCCESS, FAILED, EXPIRED, REFUNDED
   gateway_order_id  String?  @unique // ID order dari payment gateway
+  payment_url       String?  @db.VarChar(512) // tautan pembayaran Midtrans Snap
   created_at        DateTime @default(now())
   updated_at        DateTime @updatedAt
 

@@ -19,6 +19,7 @@ interface Order {
   amount: number
   status: string
   created_at: string
+  payment_url?: string | null
   plan: { code: string; name: string } | null
   entitlements: Array<{ id: string; expires_at: string }>
 }
@@ -90,10 +91,16 @@ export default function PaketBerbayarPage() {
       })
       const data = await res.json()
       if (!res.ok) {
+        if (data.order) setActiveOrder(data.order)
         setError(data.error || 'Gagal membuat pesanan')
+        await loadAccount()
         return
       }
       setActiveOrder(data.order)
+      if (data.payment?.redirect_url) {
+        window.location.assign(data.payment.redirect_url as string)
+        return
+      }
       setMessage(
         data.reused
           ? 'Masih ada pesanan yang menunggu pembayaran; gunakan pesanan itu.'
@@ -235,11 +242,23 @@ export default function PaketBerbayarPage() {
             <p className="text-sm text-stone-600 mt-2">
               {activeOrder.status === 'SUCCESS'
                 ? 'Pembayaran terverifikasi. Akses berbayar sudah aktif.'
-                : 'Selesaikan pembayaran melalui gateway. Akses aktif otomatis setelah webhook pembayaran tervalidasi.'}
+                : activeOrder.payment_url
+                  ? 'Selesaikan pembayaran di halaman Midtrans. Akses aktif otomatis setelah notifikasi pembayaran tervalidasi.'
+                  : 'Pembayaran online belum tersedia. Hubungi admin untuk verifikasi manual setelah transfer.'}
             </p>
-            <button onClick={refresh} className="btn btn-outline mt-4 px-4 py-2 text-sm">
-              Periksa status
-            </button>
+            <div className="flex flex-wrap gap-3 mt-4">
+              {activeOrder.status === 'PENDING' && activeOrder.payment_url && (
+                <a
+                  href={activeOrder.payment_url}
+                  className="btn btn-primary px-4 py-2 text-sm"
+                >
+                  Lanjutkan pembayaran
+                </a>
+              )}
+              <button onClick={refresh} className="btn btn-outline px-4 py-2 text-sm">
+                Periksa status
+              </button>
+            </div>
           </section>
         )}
 
