@@ -92,26 +92,26 @@ export async function createSnapTransaction(params: {
 }
 
 /**
- * Status transaksi yang sudah tidak mungkin dibayar lagi. Tautan Snap-nya tidak
- * boleh dipakai ulang.
+ * Status transaksi yang sudah tidak mungkin dibayar lagi; tautan Snap-nya mati.
  */
-export const MIDTRANS_DEAD_STATUSES = ['cancel', 'deny', 'expire', 'failure']
+const DEAD_STATUSES = new Set(['cancel', 'deny', 'expire', 'failure'])
+
+export function isDeadTransactionStatus(status: string | null | undefined): boolean {
+  return status ? DEAD_STATUSES.has(status) : false
+}
 
 /**
- * Status transaksi yang sudah ada di Midtrans untuk order ini.
- * `known: false` berarti status tidak dapat dipastikan (kunci kosong, jaringan,
- * atau kunci ditolak); pemanggil sebaiknya memakai keputusan yang tidak
- * menghapus data.
+ * Status transaksi Midtrans untuk order ini, atau `null` bila tidak dapat
+ * dipastikan (kunci kosong/ditolak, jaringan, atau transaksi tidak ditemukan).
+ * Pemanggil tidak boleh mengubah data order saat hasilnya `null`: transaksinya
+ * bisa saja masih hidup dan sedang dibayar.
  */
-export async function midtransTransactionStatus(orderId: string): Promise<
-  | { known: true; exists: boolean; transactionStatus: string | null }
-  | { known: false }
-> {
+export async function midtransTransactionStatus(orderId: string): Promise<string | null> {
   let serverKey: string
   try {
     serverKey = readServerKey()
   } catch {
-    return { known: false }
+    return null
   }
 
   let res: Response
@@ -127,19 +127,18 @@ export async function midtransTransactionStatus(orderId: string): Promise<
     })
   } catch (error) {
     console.error('Status transaksi Midtrans tidak dapat dihubungi:', error)
-    return { known: false }
+    return null
   }
 
-  if (res.status === 404) {
-    return { known: true, exists: false, transactionStatus: null }
-  }
+  // 404 juga muncul saat kunci/lingkungan tidak cocok, bukan hanya saat
+  // transaksi tidak ada, jadi 404 tidak dianggap transaksi mati.
   if (!res.ok) {
-    console.error('Status transaksi Midtrans ditolak:', res.status, (await res.text()).slice(0, 200))
-    return { known: false }
+    console.error('Status transaksi Midtrans tidak dapat dipastikan:', res.status, (await res.text()).slice(0, 200))
+    return null
   }
 
   const data = (await res.json().catch(() => null)) as { transaction_status?: string } | null
-  return { known: true, exists: true, transactionStatus: data?.transaction_status ?? null }
+  return data?.transaction_status ?? null
 }
 
 export type MidtransNotification = {

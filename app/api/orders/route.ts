@@ -2,9 +2,9 @@ import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireUserId } from '@/lib/auth'
 import {
-  MIDTRANS_DEAD_STATUSES,
   MIDTRANS_NOT_CONFIGURED,
   createSnapTransaction,
+  isDeadTransactionStatus,
   midtransTransactionStatus,
 } from '@/lib/midtrans'
 
@@ -20,10 +20,64 @@ import {
  * bahwa pembayaran online belum aktif.
  */
 
+const ORDER_REUSE_MS = 24 * 60 * 60 * 1000
+
 function appBaseUrl(req: Request): string {
   const configured = process.env.APP_URL?.trim() || process.env.NEXTAUTH_URL?.trim()
   if (configured) return configured.replace(/\/+$/, '')
   return new URL(req.url).origin
+}
+
+/**
+ * Order PENDING yang boleh dipakai ulang untuk paket ini.
+ *
+ * Tautan Snap lama bisa sudah mati (mis. pelanggan menekan Cancel di Snap
+ * padahal notifikasinya belum sampai). Order ditutup hanya saat Midtrans
+ * memastikan transaksinya mati; bila statusnya tidak pasti, order dipakai
+ * ulang apa adanya agar transaksi yang masih bisa dibayar tidak ikut tertutup.
+ *
+ * Penutupan order lama dan pembuatan penggantinya dilakukan dalam satu
+ * transaksi yang dikunci pada perubahan status PENDING, sehingga dua klik
+ * bersamaan tidak menghasilkan dua order baru.
+ */
+async function reuseOrCreatePendingOrder(params: {
+  userId: string
+  plan: { id: string; price: number }
+}): Promise<{ order: { id: string; amount: number; payment_url: string | null }; created: boolean }> {
+  const openWhere = {
+    user_id: params.userId,
+    plan_id: params.plan.id,
+    status: 'PENDING' as const,
+    created_at: { gte: new Date(Date.now() - ORDER_REUSE_MS) },
+  }
+  const createOrder = { user_id: params.userId, plan_id: params.plan.id, amount: params.plan.price, status: 'PENDING' as const }
+
+  const existing = await prisma.order.findFirst({ where: openWhere, orderBy: { created_at: 'desc' } })
+  if (!existing) {
+    return { order: await prisma.order.create({ data: createOrder }), created: true }
+  }
+  if (!existing.payment_url) {
+    return { order: existing, created: false }
+  }
+
+  const status = await midtransTransactionStatus(existing.id)
+  if (!isDeadTransactionStatus(status)) {
+    return { order: existing, created: false }
+  }
+
+  const replacement = await prisma.$transaction(async (tx) => {
+    const closed = await tx.order.updateMany({
+      where: { id: existing.id, status: 'PENDING' },
+      data: { status: status === 'expire' ? 'EXPIRED' : 'FAILED' },
+    })
+    if (closed.count !== 1) return null
+    return tx.order.create({ data: createOrder })
+  })
+  if (replacement) return { order: replacement, created: true }
+
+  // Permintaan lain sudah menutup order ini sekaligus membuat penggantinya.
+  const raced = await prisma.order.findFirst({ where: openWhere, orderBy: { created_at: 'desc' } })
+  return { order: raced ?? existing, created: false }
 }
 
 export async function POST(req: Request) {
@@ -43,42 +97,12 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Paket tidak tersedia' }, { status: 404 })
     }
 
-    const since = new Date(Date.now() - 24 * 60 * 60 * 1000)
-    let existing = await prisma.order.findFirst({
-      where: { user_id: auth.userId, plan_id: plan.id, status: 'PENDING', created_at: { gte: since } },
-      orderBy: { created_at: 'desc' },
+    const { order, created } = await reuseOrCreatePendingOrder({
+      userId: auth.userId,
+      plan: { id: plan.id, price: plan.price },
     })
 
-    // Order PENDING bisa saja transaksinya sudah dibatalkan/kedaluwarsa di
-    // Midtrans (mis. pelanggan menekan Cancel) padahal notifikasinya belum
-    // sampai. Tautan Snap lama sudah mati, jadi order ditutup dan pesanan baru
-    // dibuat agar pelanggan tidak terus dibawa ke halaman "transaksi dibatalkan".
-    if (existing?.payment_url) {
-      const live = await midtransTransactionStatus(existing.id)
-      const dead = !live.known
-        ? false
-        : !live.exists || (live.transactionStatus !== null && MIDTRANS_DEAD_STATUSES.includes(live.transactionStatus))
-      if (dead) {
-        await prisma.order.updateMany({
-          where: { id: existing.id, status: 'PENDING' },
-          data: { status: live.known && live.transactionStatus === 'expire' ? 'EXPIRED' : 'FAILED' },
-        })
-        existing = null
-      }
-    }
-
-    const order =
-      existing ??
-      (await prisma.order.create({
-        data: {
-          user_id: auth.userId,
-          plan_id: plan.id,
-          amount: plan.price,
-          status: 'PENDING',
-        },
-      }))
-
-    if (!existing) {
+    if (created) {
       await prisma.auditLog.create({
         data: {
           actor_id: auth.userId,
@@ -113,7 +137,7 @@ export async function POST(req: Request) {
             ? 'Pembayaran online belum aktif: MIDTRANS_SERVER_KEY belum diisi. Pesanan tersimpan dan admin dapat memverifikasi pembayaran secara manual.'
             : 'Gagal membuat transaksi pembayaran. Pesanan tersimpan; coba lagi beberapa saat atau hubungi admin untuk verifikasi manual.'
         return NextResponse.json(
-          { error: message, code, order: { ...order, payment_url: null }, reused: Boolean(existing) },
+          { error: message, code, order: { ...order, payment_url: null }, reused: !created },
           { status: 503 }
         )
       }
@@ -121,7 +145,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       order: { ...order, payment_url: paymentUrl },
-      reused: Boolean(existing),
+      reused: !created,
     })
   } catch (error) {
     console.error('Create order error:', error)
