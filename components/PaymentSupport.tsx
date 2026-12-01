@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { MessageCircle } from 'lucide-react'
 
 /**
@@ -81,7 +82,11 @@ export function PaymentSupport() {
         </p>
         <p>
           Akses berbayar baru aktif setelah notifikasi pembayaran dari Midtrans tervalidasi di server. Halaman status
-          pembayaran hanya menampilkan status pesanan, bukan sumber aktivasi.
+          pembayaran hanya menampilkan status pesanan, bukan sumber aktivasi. Rincian lengkapnya ada di{' '}
+          <Link href="/syarat-ketentuan" className={linkClass}>
+            Syarat &amp; Ketentuan
+          </Link>
+          .
         </p>
       </div>
     </section>

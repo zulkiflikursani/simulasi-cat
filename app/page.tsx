@@ -194,7 +194,12 @@ export default function LandingPage() {
           <div>CAT CPNS — Simulasi Ujian CPNS</div>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>Bank soal tersimpan aman</span>
-            <span>Privasi terlindungi</span>
+            <Link
+              href="/syarat-ketentuan"
+              className="font-medium text-accent-700 underline decoration-accent-300 underline-offset-2 hover:text-accent-900"
+            >
+              Syarat &amp; Ketentuan
+            </Link>
             <AdminContact />
           </div>
         </div>
