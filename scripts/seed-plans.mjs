@@ -6,11 +6,11 @@ const prisma = new PrismaClient()
 
 const plan = await prisma.plan.upsert({
   where: { code: 'PAID-BASIC' },
-  update: {},
+  update: { price: 19900 },
   create: {
     code: 'PAID-BASIC',
     name: 'Paket Latihan Berbayar',
-    price: 49000,
+    price: 19900,
     validity_days: 30,
     attempt_quota: 5,
     status: 'ACTIVE',

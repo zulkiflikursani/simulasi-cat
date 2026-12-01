@@ -31,6 +31,26 @@ function remainingOf(granted: number, consumed: number, unlimited: boolean): num
   return Math.max(0, granted - consumed)
 }
 
+/**
+ * Akhir masa aktif untuk entitlement baru.
+ * Pembelian/perpanjangan bersifat kumulatif: bila masih ada entitlement aktif,
+ * masa berlakunya ditambahkan ke akhir entitlement terjauh, bukan mulai dari
+ * sekarang (sisa hari sebelumnya tidak hangus).
+ */
+async function cumulativeExpiry(
+  tx: Prisma.TransactionClient,
+  userId: string,
+  validityDays: number
+): Promise<Date> {
+  const now = new Date()
+  const latest = await tx.entitlement.aggregate({
+    where: { user_id: userId, status: 'ACTIVE', expires_at: { gt: now } },
+    _max: { expires_at: true },
+  })
+  const base = latest._max.expires_at ?? now
+  return new Date(base.getTime() + validityDays * 24 * 60 * 60 * 1000)
+}
+
 export async function listPaidQuotas(userId: string): Promise<PaidQuota[]> {
   const entitlements = await prisma.entitlement.findMany({
     where: { user_id: userId, status: 'ACTIVE', expires_at: { gt: new Date() } },
@@ -167,7 +187,7 @@ export async function activateOrder(params: {
     if (claimed.count !== 1) throw new Error('ORDER_ALREADY_PROCESSED')
 
     const startsAt = new Date()
-    const expiresAt = new Date(startsAt.getTime() + order.plan.validity_days * 24 * 60 * 60 * 1000)
+    const expiresAt = await cumulativeExpiry(tx, order.user_id, order.plan.validity_days)
     const granted = order.plan.attempt_quota ?? 0
 
     const entitlement = await tx.entitlement.create({
@@ -228,7 +248,7 @@ export async function grantEntitlementManual(params: {
     if (!plan) throw new Error('PLAN_NOT_FOUND')
 
     const startsAt = new Date()
-    const expiresAt = new Date(startsAt.getTime() + plan.validity_days * 24 * 60 * 60 * 1000)
+    const expiresAt = await cumulativeExpiry(tx, params.userId, plan.validity_days)
     const entitlement = await tx.entitlement.create({
       data: {
         user_id: params.userId,
