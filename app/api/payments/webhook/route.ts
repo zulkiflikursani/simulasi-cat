@@ -72,6 +72,22 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Payload bukan JSON' }, { status: 400 })
   }
 
+  // Jejak ringkas untuk diagnosis dashboard (tanpa nilai signature).
+  console.log('Notifikasi Midtrans masuk:', {
+    order_id: body.order_id ?? null,
+    transaction_status: body.transaction_status ?? null,
+    status_code: body.status_code ?? null,
+    gross_amount: body.gross_amount ?? null,
+    ada_signature: Boolean(body.signature_key),
+  })
+
+  // Tombol "Test notification URL" di dashboard Midtrans mengirim order_id
+  // dummy yang tidak pernah ada di database. Balas 2xx agar pengujian URL
+  // dianggap berhasil; tidak ada data yang diubah.
+  if (body.order_id?.startsWith('payment_notif_test')) {
+    return NextResponse.json({ received: true, test: true })
+  }
+
   try {
     if (!verifyMidtransSignature(body)) {
       return NextResponse.json({ error: 'Tanda tangan notifikasi tidak valid' }, { status: 401 })
@@ -87,7 +103,11 @@ export async function POST(req: Request) {
       select: { id: true, amount: true, status: true },
     })
     if (!order) {
-      return NextResponse.json({ error: 'Order tidak ditemukan' }, { status: 404 })
+      // Notifikasi sah untuk order yang tidak ada di database ini (mis. sisa
+      // transaksi lingkungan lain). Balas 2xx agar Midtrans tidak mengulang
+      // tanpa akhir, dan catat untuk pemeriksaan admin.
+      console.warn('Notifikasi untuk order tak dikenal:', orderId)
+      return NextResponse.json({ received: true, handled: false, reason: 'ORDER_NOT_FOUND' })
     }
 
     if (midtransAmount(body.gross_amount) !== order.amount) {
