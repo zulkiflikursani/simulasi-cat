@@ -277,6 +277,7 @@ export default function PaketBerbayarPage() {
                     <th className="pb-2 font-medium">Nominal</th>
                     <th className="pb-2 font-medium">Status</th>
                     <th className="pb-2 font-medium">Tanggal</th>
+                    <th className="pb-2 font-medium">Aksi</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -287,6 +288,18 @@ export default function PaketBerbayarPage() {
                       <td className="py-2 text-stone-600">{STATUS_LABEL[order.status] ?? order.status}</td>
                       <td className="py-2 text-stone-500 text-xs">
                         {new Date(order.created_at).toLocaleString('id-ID')}
+                      </td>
+                      <td className="py-2 text-xs">
+                        {order.status === 'PENDING' && order.payment_url ? (
+                          <a
+                            href={order.payment_url}
+                            className="font-medium text-accent-700 underline decoration-accent-300 underline-offset-2 hover:text-accent-900"
+                          >
+                            Lanjutkan pembayaran
+                          </a>
+                        ) : (
+                          <span className="text-stone-400">—</span>
+                        )}
                       </td>
                     </tr>
                   ))}
