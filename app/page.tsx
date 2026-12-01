@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import { AdminContact } from '@/components/PaymentSupport'
 import {
   ArrowRight,
   BookOpenCheck,
@@ -191,9 +192,10 @@ export default function LandingPage() {
       <footer className="border-t border-stone-200/70 bg-white py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-5 text-sm text-stone-500 sm:flex-row sm:items-center">
           <div>CAT CPNS — Simulasi Ujian CPNS</div>
-          <div className="flex flex-wrap gap-x-4 gap-y-1">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
             <span>Bank soal tersimpan aman</span>
             <span>Privasi terlindungi</span>
+            <AdminContact />
           </div>
         </div>
       </footer>

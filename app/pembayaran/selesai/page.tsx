@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { PaymentSupport } from '@/components/PaymentSupport'
 import PaymentStatus from './PaymentStatus'
 
 export const dynamic = 'force-dynamic'
@@ -26,11 +27,12 @@ export default async function PembayaranSelesaiPage({
         </div>
       </nav>
 
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-6">
         <PaymentStatus
           orderId={params.order_id ?? ''}
           reportedStatus={params.transaction_status ?? ''}
         />
+        <PaymentSupport />
       </div>
     </div>
   )
