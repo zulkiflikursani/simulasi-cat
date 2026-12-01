@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { PaymentSupport } from '@/components/PaymentSupport'
 import { authHeaders } from '@/lib/auth-client'
 
@@ -36,6 +36,29 @@ interface EntitlementRow {
 }
 
 const rupiah = new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 })
+
+/** Harga normal sebelum diskon, dicoret sebagai pembanding. Penjualan tetap memakai plan.price. */
+const LIST_PRICE = 49000
+
+function Perk({ children }: { children: ReactNode }) {
+  return (
+    <li className="flex items-start gap-2">
+      <svg className="mt-0.5 h-4 w-4 flex-none text-accent-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <path
+          fillRule="evenodd"
+          d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0Z"
+          clipRule="evenodd"
+        />
+      </svg>
+      <span>{children}</span>
+    </li>
+  )
+}
+
+function discountPercent(price: number): number {
+  if (price >= LIST_PRICE) return 0
+  return Math.round((1 - price / LIST_PRICE) * 100)
+}
 
 const STATUS_LABEL: Record<string, string> = {
   PENDING: 'Menunggu pembayaran',
@@ -200,30 +223,75 @@ export default function PaketBerbayarPage() {
           </section>
         )}
 
-        <section className="grid sm:grid-cols-2 gap-5">
+        <section className={plans.length > 1 ? 'grid gap-5 sm:grid-cols-2' : 'grid gap-5 max-w-md mx-auto'}>
           {plans.length === 0 ? (
             <p className="text-sm text-stone-600">Belum ada paket berbayar yang dijual.</p>
           ) : (
-            plans.map((plan) => (
-              <article key={plan.id} className="glass-panel p-6 flex flex-col">
-                <span className="badge badge-stone font-mono self-start">{plan.code}</span>
-                <h2 className="font-semibold text-stone-900 text-lg mt-3">{plan.name}</h2>
-                {plan.description && <p className="text-sm text-stone-600 mt-1">{plan.description}</p>}
-                <p className="text-2xl font-extrabold text-stone-900 mt-4">{rupiah.format(plan.price)}</p>
-                <ul className="text-sm text-stone-600 mt-3 mb-5 flex-grow space-y-1">
-                  <li>Berlaku {plan.validity_days} hari</li>
-                  <li>{plan.attempt_quota === null ? 'Attempt tak terbatas' : `${plan.attempt_quota} attempt`}</li>
-                  <li>Pembahasan lengkap semua jawaban</li>
-                </ul>
-                <button
-                  onClick={() => buy(plan)}
-                  disabled={authed === false || busyPlan !== null}
-                  className="btn btn-primary w-full py-3 text-sm font-semibold disabled:opacity-50"
+            plans.map((plan) => {
+              const discount = discountPercent(plan.price)
+              return (
+                <article
+                  key={plan.id}
+                  className="group relative flex flex-col overflow-hidden rounded-3xl border border-stone-200/80 bg-white shadow-panel transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-lift"
                 >
-                  {busyPlan === plan.id ? 'Membuat pesanan...' : 'Beli paket'}
-                </button>
-              </article>
-            ))
+                  <div className="relative overflow-hidden bg-gradient-to-br from-brand-500 via-brand-500 to-accent-500 px-6 pb-6 pt-6 text-white">
+                    <div
+                      className="pointer-events-none absolute -right-10 -top-14 h-36 w-36 rounded-full bg-white/15"
+                      aria-hidden="true"
+                    />
+                    <div className="relative flex flex-wrap items-center justify-between gap-2">
+                      <span className="inline-flex items-center rounded-full bg-white/20 px-3 py-1 text-xs font-semibold tracking-wide backdrop-blur">
+                        {plan.name}
+                      </span>
+                      {discount > 0 && (
+                        <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-brand-700 shadow-sm">
+                          Hemat {discount}%
+                        </span>
+                      )}
+                    </div>
+                    <div className="relative mt-5 flex flex-wrap items-end gap-x-2 gap-y-1">
+                      <p className="text-4xl font-extrabold leading-none tracking-tight">
+                        {rupiah.format(plan.price)}
+                      </p>
+                      {discount > 0 && (
+                        <s className="text-sm text-white/75">
+                          <span className="sr-only">Harga normal </span>
+                          {rupiah.format(LIST_PRICE)}
+                        </s>
+                      )}
+                    </div>
+                    <p className="relative mt-2 text-xs text-white/85">
+                      Sekali bayar · berlaku {plan.validity_days} hari
+                    </p>
+                  </div>
+
+                  <div className="flex flex-grow flex-col px-6 py-5">
+                    <p className="font-mono text-[11px] uppercase tracking-wider text-stone-400">{plan.code}</p>
+                    {plan.description && <p className="mt-1 text-sm text-stone-600">{plan.description}</p>}
+                    <ul className="mb-5 mt-4 flex-grow space-y-2.5 text-sm text-stone-700">
+                      <Perk>
+                        {plan.attempt_quota === null
+                          ? 'Attempt tak terbatas selama paket aktif'
+                          : `${plan.attempt_quota} attempt ujian penuh`}
+                      </Perk>
+                      <Perk>Seluruh soal paket, bukan hanya 10 soal gratis</Perk>
+                      <Perk>Pembahasan lengkap semua jawaban</Perk>
+                      <Perk>Skor per kategori setelah ujian</Perk>
+                    </ul>
+                    <button
+                      onClick={() => buy(plan)}
+                      disabled={authed === false || busyPlan !== null}
+                      className="btn btn-primary w-full py-3 text-sm font-semibold disabled:opacity-50"
+                    >
+                      {busyPlan === plan.id ? 'Membuat pesanan...' : 'Beli paket'}
+                    </button>
+                    <p className="mt-3 text-center text-xs text-stone-500">
+                      Akses aktif otomatis setelah pembayaran terverifikasi.
+                    </p>
+                  </div>
+                </article>
+              )
+            })
           )}
         </section>
 
