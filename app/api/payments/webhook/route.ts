@@ -5,6 +5,7 @@ import { activateOrder } from '@/lib/entitlement'
 import {
   MIDTRANS_NOT_CONFIGURED,
   midtransAmount,
+  orderStatusForMidtrans,
   verifyMidtransSignature,
   type MidtransNotification,
 } from '@/lib/midtrans'
@@ -16,26 +17,6 @@ import {
  *   yang sudah SUCCESS tidak diturunkan oleh notifikasi terlambat.
  * - Redirect pembayaran sukses tidak dipakai; hanya webhook tervalidasi.
  */
-
-const STATUS_MAP: Record<string, string> = {
-  settlement: 'SUCCESS',
-  expire: 'EXPIRED',
-  cancel: 'FAILED',
-  deny: 'FAILED',
-  failure: 'FAILED',
-}
-
-function orderStatusFor(notification: MidtransNotification): string | null {
-  const status = notification.transaction_status
-  if (status === 'pending') return 'PENDING'
-  if (status === 'capture') {
-    // Kartu kredit: capture baru dianggap lunas setelah fraud check menerima.
-    if (notification.fraud_status === 'accept') return 'SUCCESS'
-    if (notification.fraud_status === 'deny') return 'FAILED'
-    return 'PENDING'
-  }
-  return status ? (STATUS_MAP[status] ?? null) : null
-}
 
 /** Satu baris Payment per transaksi Midtrans; transaksi sama hanya diperbarui. */
 function recordPayment(
@@ -114,7 +95,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Nominal tidak cocok dengan order' }, { status: 409 })
     }
 
-    const targetStatus = orderStatusFor(body)
+    const targetStatus = orderStatusForMidtrans(body.transaction_status, body.fraud_status)
     if (!targetStatus) {
       // refund/partial_refund dan status lain belum mengubah akses; ditangani admin.
       return NextResponse.json({ received: true, handled: false, order_status: order.status })

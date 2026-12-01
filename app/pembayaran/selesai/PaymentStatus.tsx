@@ -49,40 +49,78 @@ export default function PaymentStatus({
   const [needLogin, setNeedLogin] = useState(false)
   const [checking, setChecking] = useState(true)
 
-  const check = useCallback(async () => {
-    if (!orderId) {
-      setChecking(false)
-      setMessage('Tidak ada pesanan yang diperiksa. Buka halaman ini dari tautan pembayaran Midtrans.')
-      return
-    }
-    if (!localStorage.getItem('cpns_token')) {
-      setChecking(false)
-      setNeedLogin(true)
-      setMessage('Masuk dengan akun yang sama untuk melihat status pesanan ini.')
-      return
-    }
-
-    setChecking(true)
-    try {
-      const res = await fetch('/api/orders', { headers: authHeaders() })
-      if (!res.ok) {
-        setMessage('Gagal memeriksa status pesanan. Coba lagi sebentar.')
-        return
+  /**
+   * `syncWithMidtrans` meminta server mengambil status langsung dari Midtrans.
+   * Parameter redirect hanya memicu pemeriksaan; aktivasi tetap diputuskan
+   * server setelah status Midtrans tervalidasi.
+   */
+  const check = useCallback(
+    async (syncWithMidtrans = false): Promise<string | null> => {
+      if (!orderId) {
+        setChecking(false)
+        setMessage('Tidak ada pesanan yang diperiksa. Buka halaman ini dari tautan pembayaran Midtrans.')
+        return null
       }
-      const data = await res.json()
-      const found = (data.orders ?? []).find((row: OrderRow) => row.id === orderId) ?? null
-      setOrder(found)
-      setMessage(found ? '' : 'Pesanan tidak ditemukan pada akun ini.')
-    } catch {
-      setMessage('Gagal terhubung ke server. Coba lagi sebentar.')
-    } finally {
-      setChecking(false)
-    }
-  }, [orderId])
+      if (!localStorage.getItem('cpns_token')) {
+        setChecking(false)
+        setNeedLogin(true)
+        setMessage('Masuk dengan akun yang sama untuk melihat status pesanan ini.')
+        return null
+      }
+
+      setChecking(true)
+      try {
+        if (syncWithMidtrans) {
+          await fetch('/api/payments/sync', {
+            method: 'POST',
+            headers: { ...authHeaders(), 'Content-Type': 'application/json' },
+            body: JSON.stringify({ order_id: orderId }),
+          }).catch(() => null)
+        }
+
+        const res = await fetch('/api/orders', { headers: authHeaders() })
+        if (!res.ok) {
+          setMessage('Gagal memeriksa status pesanan. Coba lagi sebentar.')
+          return null
+        }
+        const data = await res.json()
+        const found = (data.orders ?? []).find((row: OrderRow) => row.id === orderId) ?? null
+        setOrder(found)
+        setMessage(found ? '' : 'Pesanan tidak ditemukan pada akun ini.')
+        return found?.status ?? null
+      } catch {
+        setMessage('Gagal terhubung ke server. Coba lagi sebentar.')
+        return null
+      } finally {
+        setChecking(false)
+      }
+    },
+    [orderId]
+  )
+
+  // Midtrans melaporkan pembayaran selesai di redirect: periksa ulang ke server
+  // beberapa kali agar notifikasi webhook yang terlambat tetap tertangkap.
+  const reportedPaid = reportedStatus === 'settlement' || reportedStatus === 'capture'
 
   useEffect(() => {
-    void check()
-  }, [check])
+    let cancelled = false
+    let timer: ReturnType<typeof setTimeout> | undefined
+
+    const run = async (attempt: number) => {
+      const status = await check(attempt === 0 ? reportedPaid : true)
+      if (cancelled) return
+      if (reportedPaid && status === 'PENDING' && attempt < 3) {
+        timer = setTimeout(() => void run(attempt + 1), 4000)
+      }
+    }
+
+    void run(0)
+
+    return () => {
+      cancelled = true
+      if (timer) clearTimeout(timer)
+    }
+  }, [check, reportedPaid])
 
   const reported = REPORTED_LABEL[reportedStatus] ?? ''
 
@@ -134,13 +172,15 @@ export default function PaymentStatus({
           <p className="text-sm text-stone-600 mt-2">
             {order.status === 'SUCCESS'
               ? 'Pembayaran terverifikasi. Akses berbayar sudah aktif; buka paket untuk mulai latihan.'
-              : 'Jika Anda baru menyelesaikan pembayaran, status biasanya berubah dalam beberapa detik. Muat ulang status di bawah.'}
+              : reportedPaid
+                ? 'Server belum mencatat pelunasan pesanan ini. Tekan Periksa status untuk mengambil status terbaru langsung dari Midtrans.'
+                : 'Jika Anda baru menyelesaikan pembayaran, status biasanya berubah dalam beberapa detik. Muat ulang status di bawah.'}
           </p>
 
           <div className="flex flex-wrap gap-3 mt-4">
             <button
               type="button"
-              onClick={() => void check()}
+              onClick={() => void check(true)}
               disabled={checking}
               className="btn btn-outline px-4 py-2 text-sm disabled:opacity-50"
             >

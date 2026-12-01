@@ -7,8 +7,11 @@ import crypto from 'crypto'
  * manual admin tetap menjadi cadangan.
  */
 
-const SANDBOX_BASE = 'https://app.sandbox.midtrans.com'
-const PRODUCTION_BASE = 'https://app.midtrans.com'
+// Snap (pembuatan tautan bayar) dan Core API (cek status) memakai host berbeda.
+const SANDBOX_SNAP = 'https://app.sandbox.midtrans.com'
+const PRODUCTION_SNAP = 'https://app.midtrans.com'
+const SANDBOX_API = 'https://api.sandbox.midtrans.com'
+const PRODUCTION_API = 'https://api.midtrans.com'
 
 export const MIDTRANS_NOT_CONFIGURED = 'MIDTRANS_NOT_CONFIGURED'
 
@@ -18,8 +21,16 @@ function readServerKey(): string {
   return key
 }
 
-function midtransBaseUrl(): string {
-  return process.env.MIDTRANS_IS_PRODUCTION === 'true' ? PRODUCTION_BASE : SANDBOX_BASE
+function isProduction(): boolean {
+  return process.env.MIDTRANS_IS_PRODUCTION === 'true'
+}
+
+function snapBaseUrl(): string {
+  return isProduction() ? PRODUCTION_SNAP : SANDBOX_SNAP
+}
+
+function apiBaseUrl(): string {
+  return isProduction() ? PRODUCTION_API : SANDBOX_API
 }
 
 export type SnapItem = {
@@ -58,7 +69,7 @@ export async function createSnapTransaction(params: {
 
   let res: Response
   try {
-    res = await fetch(`${midtransBaseUrl()}/snap/v1/transactions`, {
+    res = await fetch(`${snapBaseUrl()}/snap/v1/transactions`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -106,7 +117,17 @@ export function isDeadTransactionStatus(status: string | null | undefined): bool
  * Pemanggil tidak boleh mengubah data order saat hasilnya `null`: transaksinya
  * bisa saja masih hidup dan sedang dibayar.
  */
-export async function midtransTransactionStatus(orderId: string): Promise<string | null> {
+export type MidtransTransactionDetail = {
+  transaction_status: string | null
+  fraud_status: string | null
+  gross_amount: string | null
+  status_code: string | null
+  transaction_id: string | null
+}
+
+export async function midtransTransactionDetail(
+  orderId: string
+): Promise<MidtransTransactionDetail | null> {
   let serverKey: string
   try {
     serverKey = readServerKey()
@@ -116,7 +137,7 @@ export async function midtransTransactionStatus(orderId: string): Promise<string
 
   let res: Response
   try {
-    res = await fetch(`${midtransBaseUrl()}/v2/${encodeURIComponent(orderId)}/status`, {
+    res = await fetch(`${apiBaseUrl()}/v2/${encodeURIComponent(orderId)}/status`, {
       method: 'GET',
       headers: {
         Accept: 'application/json',
@@ -137,8 +158,58 @@ export async function midtransTransactionStatus(orderId: string): Promise<string
     return null
   }
 
-  const data = (await res.json().catch(() => null)) as { transaction_status?: string } | null
-  return data?.transaction_status ?? null
+  const data = (await res.json().catch(() => null)) as Partial<MidtransTransactionDetail> | null
+  if (!data || typeof data.transaction_status !== 'string') return null
+
+  return {
+    transaction_status: data.transaction_status,
+    fraud_status: typeof data.fraud_status === 'string' ? data.fraud_status : null,
+    gross_amount: typeof data.gross_amount === 'string' ? data.gross_amount : null,
+    status_code: typeof data.status_code === 'string' ? data.status_code : null,
+    transaction_id: typeof data.transaction_id === 'string' ? data.transaction_id : null,
+  }
+}
+
+/**
+ * Status transaksi Midtrans untuk order ini, atau `null` bila tidak dapat
+ * dipastikan (kunci kosong/ditolak, jaringan, atau transaksi tidak ditemukan).
+ * Pemanggil tidak boleh mengubah data order saat hasilnya `null`: transaksinya
+ * bisa saja masih hidup dan sedang dibayar.
+ */
+export async function midtransTransactionStatus(orderId: string): Promise<string | null> {
+  const detail = await midtransTransactionDetail(orderId)
+  return detail?.transaction_status ?? null
+}
+
+export type MidtransOrderStatus = 'PENDING' | 'SUCCESS' | 'FAILED' | 'EXPIRED'
+
+/**
+ * Padanan status transaksi Midtrans ke status order. `null` berarti status
+ * belum mengubah akses (mis. refund) dan ditangani admin.
+ */
+export function orderStatusForMidtrans(
+  transactionStatus: string | null | undefined,
+  fraudStatus?: string | null
+): MidtransOrderStatus | null {
+  switch (transactionStatus) {
+    case 'settlement':
+      return 'SUCCESS'
+    case 'capture':
+      // Kartu kredit: capture baru lunas setelah fraud check menerima.
+      if (fraudStatus === 'accept') return 'SUCCESS'
+      if (fraudStatus === 'deny') return 'FAILED'
+      return 'PENDING'
+    case 'pending':
+      return 'PENDING'
+    case 'expire':
+      return 'EXPIRED'
+    case 'cancel':
+    case 'deny':
+    case 'failure':
+      return 'FAILED'
+    default:
+      return null
+  }
 }
 
 export type MidtransNotification = {
@@ -152,13 +223,19 @@ export type MidtransNotification = {
 }
 
 /**
- * Kunci untuk menghitung signature_key notifikasi.
- * Sejak 28 Oktober 2026 Midtrans memakai Signature Secret Key tersendiri
- * (Settings → Access Keys); merchant lama masih memakainya sama dengan Server
- * Key, jadi Server Key dipakai sebagai cadangan bila variabelnya kosong.
+ * Kunci yang mungkin dipakai Midtrans untuk menandatangani notifikasi.
+ * Sejak 28 Oktober 2026 tersedia Signature Secret Key tersendiri di
+ * Settings → Access Keys, sedangkan merchant lama masih memakai Server Key.
+ * Keduanya dicoba agar akun dengan salah satu pengaturan tetap tervalidasi;
+ * keduanya sama-sama rahasia server.
  */
-function signatureSecretKey(): string {
-  return process.env.MIDTRANS_SIGNATURE_KEY?.trim() || readServerKey()
+function signatureSecrets(): { key: string; source: string }[] {
+  const secrets: { key: string; source: string }[] = []
+  const signatureKey = process.env.MIDTRANS_SIGNATURE_KEY?.trim()
+  const serverKey = process.env.MIDTRANS_SERVER_KEY?.trim()
+  if (signatureKey) secrets.push({ key: signatureKey, source: 'signature_key' })
+  if (serverKey && serverKey !== signatureKey) secrets.push({ key: serverKey, source: 'server_key' })
+  return secrets
 }
 
 function safeEqual(a: string, b: string): boolean {
@@ -174,13 +251,19 @@ function safeEqual(a: string, b: string): boolean {
 export function verifyMidtransSignature(notification: MidtransNotification): boolean {
   const received = notification.signature_key
   if (!received || !notification.order_id) return false
-  const expected = crypto
-    .createHash('sha512')
-    .update(
-      `${notification.order_id}${notification.status_code ?? ''}${notification.gross_amount ?? ''}${signatureSecretKey()}`
-    )
-    .digest('hex')
-  return safeEqual(received, expected)
+
+  const secrets = signatureSecrets()
+  // Tanpa kunci sama sekali, biarkan pemanggil melaporkan webhook belum aktif.
+  if (secrets.length === 0) readServerKey()
+
+  const payload = `${notification.order_id}${notification.status_code ?? ''}${notification.gross_amount ?? ''}`
+  for (const secret of secrets) {
+    const expected = crypto.createHash('sha512').update(`${payload}${secret.key}`).digest('hex')
+    if (safeEqual(received, expected)) return true
+  }
+
+  console.error('Signature notifikasi Midtrans tidak cocok dengan kunci yang terpasang')
+  return false
 }
 
 /** "49000.00" → 49000; null bila bukan angka. */
