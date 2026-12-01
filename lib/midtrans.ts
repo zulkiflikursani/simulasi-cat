@@ -120,19 +120,36 @@ function sameSignature(received: string, expected: string): boolean {
 }
 
 /**
- * signature_key = SHA512(order_id + status_code + gross_amount + ServerKey).
+ * Kunci untuk memverifikasi signature_key notifikasi.
+ * Sejak 28 Oktober 2026 Midtrans memakai Signature Secret Key yang terpisah dari
+ * Server Key (Settings → Access Keys → Signature Secret Key). Boleh diisi lebih
+ * dari satu nilai dipisah koma agar rotasi kunci tetap menerima notifikasi lama.
+ * Bila belum diisi, jatuh ke MIDTRANS_SERVER_KEY (perilaku merchant lama, yang
+ * Signature Secret Key-nya masih sama dengan Server Key).
+ */
+function readSignatureKeys(): string[] {
+  const raw = process.env.MIDTRANS_SIGNATURE_KEY?.trim()
+  const keys = raw ? raw.split(',').map((key) => key.trim()).filter(Boolean) : []
+  if (keys.length > 0) return keys
+  return [readServerKey()]
+}
+
+/**
+ * signature_key = SHA512(order_id + status_code + gross_amount + SignatureSecretKey).
  * Nilai harus diambil apa adanya dari notifikasi (gross_amount mis. "49000.00").
  */
 export function verifyMidtransSignature(notification: MidtransNotification): boolean {
-  if (!notification.signature_key) return false
+  const received = notification.signature_key
+  if (!received) return false
   const raw = [
     notification.order_id ?? '',
     notification.status_code ?? '',
     notification.gross_amount ?? '',
-    readServerKey(),
   ].join('')
-  const expected = crypto.createHash('sha512').update(raw).digest('hex')
-  return sameSignature(notification.signature_key, expected)
+  return readSignatureKeys().some((key) => {
+    const expected = crypto.createHash('sha512').update(raw + key).digest('hex')
+    return sameSignature(received, expected)
+  })
 }
 
 /** "49000.00" → 49000; null bila bukan angka. */

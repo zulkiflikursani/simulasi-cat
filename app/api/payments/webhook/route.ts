@@ -12,7 +12,8 @@ import {
 
 /**
  * Webhook pembayaran (PRD §6.3, TIER-05/06, AC-10/AC-11).
- * - Midtrans: signature_key = SHA512(order_id + status_code + gross_amount + ServerKey).
+ * - Midtrans: signature_key = SHA512(order_id + status_code + gross_amount +
+ *   SignatureSecretKey) — lihat MIDTRANS_SIGNATURE_KEY di lib/midtrans.ts.
  * - Gateway lain: HMAC-SHA256 pada body mentah (x-webhook-signature).
  * - Idempoten: payload yang sama tidak menambah entitlement dua kali.
  * - Redirect pembayaran sukses tidak dipakai; hanya webhook tervalidasi.
