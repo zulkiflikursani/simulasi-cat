@@ -3,8 +3,8 @@ import crypto from 'crypto'
 /**
  * Klien Midtrans Snap (PRD §6.3).
  * Server-only: MIDTRANS_SERVER_KEY tidak boleh pernah sampai ke browser.
- * Selama kunci belum diisi, isMidtransConfigured() false dan pemanggil wajib
- * memberi pesan yang jelas; verifikasi manual admin tetap menjadi cadangan.
+ * Bila kunci belum diisi, pemanggil wajib memberi pesan yang jelas; verifikasi
+ * manual admin tetap menjadi cadangan.
  */
 
 const SANDBOX_BASE = 'https://app.sandbox.midtrans.com'
@@ -12,17 +12,13 @@ const PRODUCTION_BASE = 'https://app.midtrans.com'
 
 export const MIDTRANS_NOT_CONFIGURED = 'MIDTRANS_NOT_CONFIGURED'
 
-export function isMidtransConfigured(): boolean {
-  return Boolean(process.env.MIDTRANS_SERVER_KEY?.trim())
-}
-
 function readServerKey(): string {
   const key = process.env.MIDTRANS_SERVER_KEY?.trim()
   if (!key) throw new Error(MIDTRANS_NOT_CONFIGURED)
   return key
 }
 
-export function midtransBaseUrl(): string {
+function midtransBaseUrl(): string {
   return process.env.MIDTRANS_IS_PRODUCTION === 'true' ? PRODUCTION_BASE : SANDBOX_BASE
 }
 
@@ -33,13 +29,7 @@ export type SnapItem = {
   quantity: number
 }
 
-export type SnapTransaction = {
-  token: string
-  redirect_url: string
-}
-
 type SnapResponse = {
-  token?: string
   redirect_url?: string
   error_messages?: string[]
   status_message?: string
@@ -51,8 +41,7 @@ export async function createSnapTransaction(params: {
   items: SnapItem[]
   customer: { email: string; name?: string | null }
   finishUrl: string
-  expiresInHours?: number
-}): Promise<SnapTransaction> {
+}): Promise<{ redirect_url: string }> {
   const serverKey = readServerKey()
 
   const body = {
@@ -64,7 +53,7 @@ export async function createSnapTransaction(params: {
     },
     callbacks: { finish: params.finishUrl },
     // Selaras dengan jendela pemakaian ulang order PENDING di /api/orders.
-    expiry: { unit: 'hours', duration: params.expiresInHours ?? 24 },
+    expiry: { unit: 'hours', duration: 24 },
   }
 
   let res: Response
@@ -93,13 +82,13 @@ export async function createSnapTransaction(params: {
     // Biarkan data kosong; ditangani sebagai penolakan di bawah.
   }
 
-  if (!res.ok || !data.token || !data.redirect_url) {
+  if (!res.ok || !data.redirect_url) {
     const detail = data.error_messages?.join('; ') || data.status_message || text.slice(0, 200)
     console.error('Midtrans Snap menolak transaksi:', res.status, detail)
     throw new Error('MIDTRANS_REJECTED')
   }
 
-  return { token: data.token, redirect_url: data.redirect_url }
+  return { redirect_url: data.redirect_url }
 }
 
 export type MidtransNotification = {
@@ -112,26 +101,20 @@ export type MidtransNotification = {
   transaction_id?: string
 }
 
-function sameSignature(received: string, expected: string): boolean {
-  const left = Buffer.from(received.trim().toLowerCase(), 'utf8')
-  const right = Buffer.from(expected.trim().toLowerCase(), 'utf8')
-  if (left.length !== right.length) return false
-  return crypto.timingSafeEqual(left, right)
+/**
+ * Kunci untuk menghitung signature_key notifikasi.
+ * Sejak 28 Oktober 2026 Midtrans memakai Signature Secret Key tersendiri
+ * (Settings → Access Keys); merchant lama masih memakainya sama dengan Server
+ * Key, jadi Server Key dipakai sebagai cadangan bila variabelnya kosong.
+ */
+function signatureSecretKey(): string {
+  return process.env.MIDTRANS_SIGNATURE_KEY?.trim() || readServerKey()
 }
 
-/**
- * Kunci untuk memverifikasi signature_key notifikasi.
- * Sejak 28 Oktober 2026 Midtrans memakai Signature Secret Key yang terpisah dari
- * Server Key (Settings → Access Keys → Signature Secret Key). Boleh diisi lebih
- * dari satu nilai dipisah koma agar rotasi kunci tetap menerima notifikasi lama.
- * Bila belum diisi, jatuh ke MIDTRANS_SERVER_KEY (perilaku merchant lama, yang
- * Signature Secret Key-nya masih sama dengan Server Key).
- */
-function readSignatureKeys(): string[] {
-  const raw = process.env.MIDTRANS_SIGNATURE_KEY?.trim()
-  const keys = raw ? raw.split(',').map((key) => key.trim()).filter(Boolean) : []
-  if (keys.length > 0) return keys
-  return [readServerKey()]
+function safeEqual(a: string, b: string): boolean {
+  const left = Buffer.from(a, 'utf8')
+  const right = Buffer.from(b, 'utf8')
+  return left.length === right.length && crypto.timingSafeEqual(left, right)
 }
 
 /**
@@ -140,16 +123,14 @@ function readSignatureKeys(): string[] {
  */
 export function verifyMidtransSignature(notification: MidtransNotification): boolean {
   const received = notification.signature_key
-  if (!received) return false
-  const raw = [
-    notification.order_id ?? '',
-    notification.status_code ?? '',
-    notification.gross_amount ?? '',
-  ].join('')
-  return readSignatureKeys().some((key) => {
-    const expected = crypto.createHash('sha512').update(raw + key).digest('hex')
-    return sameSignature(received, expected)
-  })
+  if (!received || !notification.order_id) return false
+  const expected = crypto
+    .createHash('sha512')
+    .update(
+      `${notification.order_id}${notification.status_code ?? ''}${notification.gross_amount ?? ''}${signatureSecretKey()}`
+    )
+    .digest('hex')
+  return safeEqual(received, expected)
 }
 
 /** "49000.00" → 49000; null bila bukan angka. */

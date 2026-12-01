@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
+import { PaymentSupport } from '@/components/PaymentSupport'
 import { authHeaders } from '@/lib/auth-client'
 
 interface Plan {
@@ -97,8 +98,9 @@ export default function PaketBerbayarPage() {
         return
       }
       setActiveOrder(data.order)
-      if (data.payment?.redirect_url) {
-        window.location.assign(data.payment.redirect_url as string)
+      const paymentUrl: unknown = data.order?.payment_url
+      if (typeof paymentUrl === 'string' && paymentUrl) {
+        window.location.assign(paymentUrl)
         return
       }
       setMessage(
@@ -261,6 +263,8 @@ export default function PaketBerbayarPage() {
             </div>
           </section>
         )}
+
+        <PaymentSupport />
 
         {orders.length > 0 && (
           <section className="glass-panel p-6">

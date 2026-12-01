@@ -90,7 +90,7 @@ export async function POST(req: Request) {
             ? 'Pembayaran online belum aktif: MIDTRANS_SERVER_KEY belum diisi. Pesanan tersimpan dan admin dapat memverifikasi pembayaran secara manual.'
             : 'Gagal membuat transaksi pembayaran. Pesanan tersimpan; coba lagi beberapa saat atau hubungi admin untuk verifikasi manual.'
         return NextResponse.json(
-          { error: message, code, order: { ...order, payment_url: null }, reused: Boolean(existing), payment: null },
+          { error: message, code, order: { ...order, payment_url: null }, reused: Boolean(existing) },
           { status: 503 }
         )
       }
@@ -99,7 +99,6 @@ export async function POST(req: Request) {
     return NextResponse.json({
       order: { ...order, payment_url: paymentUrl },
       reused: Boolean(existing),
-      payment: { redirect_url: paymentUrl },
     })
   } catch (error) {
     console.error('Create order error:', error)
