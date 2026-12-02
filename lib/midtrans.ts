@@ -22,7 +22,8 @@ function readServerKey(): string {
 }
 
 function isProduction(): boolean {
-  return process.env.MIDTRANS_IS_PRODUCTION === 'true'
+  const value = process.env.MIDTRANS_IS_PRODUCTION?.trim().toLowerCase()
+  return value === 'true' || value === '1' || value === 'yes' || value === 'production'
 }
 
 function snapBaseUrl(): string {
@@ -31,6 +32,26 @@ function snapBaseUrl(): string {
 
 function apiBaseUrl(): string {
   return isProduction() ? PRODUCTION_API : SANDBOX_API
+}
+
+/**
+ * Apakah tautan Snap tersimpan dibuat untuk lingkungan Midtrans yang sekarang
+ * aktif. Setelah kunci dipindah sandbox → production, tautan lama tidak bisa
+ * diverifikasi maupun dibayar dengan kunci sekarang sehingga tidak boleh
+ * dipakai ulang.
+ */
+export function isSnapUrlForCurrentEnvironment(url: string | null): boolean {
+  if (!url) return false
+  try {
+    return new URL(url).hostname === new URL(snapBaseUrl()).hostname
+  } catch {
+    return false
+  }
+}
+
+/** Lingkungan Midtrans yang sedang aktif; aman untuk log dan tampilan admin. */
+export function midtransEnvironment(): 'production' | 'sandbox' {
+  return isProduction() ? 'production' : 'sandbox'
 }
 
 export type SnapItem = {
@@ -262,7 +283,12 @@ export function verifyMidtransSignature(notification: MidtransNotification): boo
     if (safeEqual(received, expected)) return true
   }
 
-  console.error('Signature notifikasi Midtrans tidak cocok dengan kunci yang terpasang')
+  console.error('Signature notifikasi Midtrans tidak cocok dengan kunci yang terpasang', {
+    production: isProduction(),
+    ada_signature_key: Boolean(process.env.MIDTRANS_SIGNATURE_KEY?.trim()),
+    ada_server_key: Boolean(process.env.MIDTRANS_SERVER_KEY?.trim()),
+    order_id: notification.order_id,
+  })
   return false
 }
 

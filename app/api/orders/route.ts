@@ -5,6 +5,7 @@ import {
   MIDTRANS_NOT_CONFIGURED,
   createSnapTransaction,
   isDeadTransactionStatus,
+  isSnapUrlForCurrentEnvironment,
   midtransTransactionStatus,
 } from '@/lib/midtrans'
 
@@ -36,6 +37,10 @@ function appBaseUrl(req: Request): string {
  * memastikan transaksinya mati; bila statusnya tidak pasti, order dipakai
  * ulang apa adanya agar transaksi yang masih bisa dibayar tidak ikut tertutup.
  *
+ * Pengecualian: tautan yang dibuat untuk lingkungan Midtrans lain (sandbox →
+ * production) selalu ditutup, karena Midtrans tidak bisa memverifikasi maupun
+ * membayarnya dengan kunci yang sekarang.
+ *
  * Penutupan order lama dan pembuatan penggantinya dilakukan dalam satu
  * transaksi yang dikunci pada perubahan status PENDING, sehingga dua klik
  * bersamaan tidak menghasilkan dua order baru.
@@ -60,15 +65,21 @@ async function reuseOrCreatePendingOrder(params: {
     return { order: existing, created: false }
   }
 
-  const status = await midtransTransactionStatus(existing.id)
-  if (!isDeadTransactionStatus(status)) {
-    return { order: existing, created: false }
+  let closeStatus: 'EXPIRED' | 'FAILED'
+  if (!isSnapUrlForCurrentEnvironment(existing.payment_url)) {
+    closeStatus = 'EXPIRED'
+  } else {
+    const status = await midtransTransactionStatus(existing.id)
+    if (!isDeadTransactionStatus(status)) {
+      return { order: existing, created: false }
+    }
+    closeStatus = status === 'expire' ? 'EXPIRED' : 'FAILED'
   }
 
   const replacement = await prisma.$transaction(async (tx) => {
     const closed = await tx.order.updateMany({
       where: { id: existing.id, status: 'PENDING' },
-      data: { status: status === 'expire' ? 'EXPIRED' : 'FAILED' },
+      data: { status: closeStatus },
     })
     if (closed.count !== 1) return null
     return tx.order.create({ data: createOrder })

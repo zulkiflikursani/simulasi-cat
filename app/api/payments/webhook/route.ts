@@ -5,6 +5,8 @@ import { activateOrder } from '@/lib/entitlement'
 import {
   MIDTRANS_NOT_CONFIGURED,
   midtransAmount,
+  midtransEnvironment,
+  midtransTransactionDetail,
   orderStatusForMidtrans,
   verifyMidtransSignature,
   type MidtransNotification,
@@ -12,7 +14,9 @@ import {
 
 /**
  * Webhook notifikasi Midtrans (PRD §6.3, TIER-05/06, AC-10/AC-11).
- * - Hanya notifikasi ber-signature_key valid yang diproses.
+ * - Notifikasi diproses setelah statusnya tervalidasi: lewat signature_key,
+ *   atau (bila kunci signature di dashboard berbeda dengan yang terpasang)
+ *   lewat pembacaan ulang Core API dengan Server Key.
  * - Idempoten: notifikasi berulang tidak membuat entitlement kedua, dan order
  *   yang sudah SUCCESS tidak diturunkan oleh notifikasi terlambat.
  * - Redirect pembayaran sukses tidak dipakai; hanya webhook tervalidasi.
@@ -70,13 +74,48 @@ export async function POST(req: Request) {
   }
 
   try {
-    if (!verifyMidtransSignature(body)) {
-      return NextResponse.json({ error: 'Tanda tangan notifikasi tidak valid' }, { status: 401 })
+    const orderId = body.order_id
+    if (!orderId) {
+      return NextResponse.json({ error: 'order_id wajib diisi' }, { status: 400 })
     }
 
-    const orderId = body.order_id
-    if (!orderId || !body.transaction_status) {
-      return NextResponse.json({ error: 'order_id dan transaction_status wajib diisi' }, { status: 400 })
+    // Nilai yang dipakai selalu yang sudah tervalidasi. Bila signature tidak
+    // cocok dengan kunci terpasang, status dibaca ulang dari Core API memakai
+    // Server Key: isi notifikasi tidak dipercaya, jawaban Midtrans yang dipakai.
+    let verified: {
+      transaction_status: string | null
+      fraud_status: string | null
+      gross_amount: string | null
+      transaction_id: string | null
+    } = {
+      transaction_status: body.transaction_status ?? null,
+      fraud_status: body.fraud_status ?? null,
+      gross_amount: body.gross_amount ?? null,
+      transaction_id: body.transaction_id ?? null,
+    }
+
+    if (!verifyMidtransSignature(body)) {
+      const detail = await midtransTransactionDetail(orderId)
+      if (!detail) {
+        console.error('Notifikasi Midtrans tidak dapat diverifikasi:', {
+          order_id: orderId,
+          environment: midtransEnvironment(),
+        })
+        // Balas 2xx: isi notifikasi tidak dipercaya dan tidak ada data diubah.
+        // Midtrans berhenti mengulang, dan notifikasi dari lingkungan lain
+        // tidak memicu peringatan berulang.
+        return NextResponse.json({ received: true, verified: false, reason: 'UNVERIFIED' })
+      }
+      verified = detail
+      console.log('Notifikasi Midtrans diverifikasi lewat Core API:', {
+        order_id: orderId,
+        transaction_status: detail.transaction_status,
+        environment: midtransEnvironment(),
+      })
+    }
+
+    if (!verified.transaction_status) {
+      return NextResponse.json({ error: 'transaction_status tidak tersedia' }, { status: 400 })
     }
 
     const order = await prisma.order.findUnique({
@@ -91,18 +130,18 @@ export async function POST(req: Request) {
       return NextResponse.json({ received: true, handled: false, reason: 'ORDER_NOT_FOUND' })
     }
 
-    if (midtransAmount(body.gross_amount) !== order.amount) {
+    if (midtransAmount(verified.gross_amount ?? undefined) !== order.amount) {
       return NextResponse.json({ error: 'Nominal tidak cocok dengan order' }, { status: 409 })
     }
 
-    const targetStatus = orderStatusForMidtrans(body.transaction_status, body.fraud_status)
+    const targetStatus = orderStatusForMidtrans(verified.transaction_status, verified.fraud_status)
     if (!targetStatus) {
       // refund/partial_refund dan status lain belum mengubah akses; ditangani admin.
       return NextResponse.json({ received: true, handled: false, order_status: order.status })
     }
 
     const payloadHash = crypto.createHash('sha256').update(rawBody).digest('hex')
-    const payment = await recordPayment(order.id, body.transaction_id, targetStatus, payloadHash)
+    const payment = await recordPayment(order.id, verified.transaction_id ?? undefined, targetStatus, payloadHash)
 
     if (targetStatus === 'SUCCESS') {
       try {
