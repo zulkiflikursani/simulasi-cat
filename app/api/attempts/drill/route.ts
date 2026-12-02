@@ -3,13 +3,15 @@ import { prisma } from '@/lib/prisma'
 import { resolveUserId } from '@/lib/auth'
 import { ensureDeviceForRequest } from '@/lib/device'
 import { finalizeAttempt } from '@/lib/exam'
-import { listPaidQuotas } from '@/lib/entitlement'
+import { reservePaidAttempt } from '@/lib/entitlement'
 
 /**
  * Latihan 10 soal untuk satu subtopik, dipicu dari panel kelemahan di halaman hasil.
  *
- * - Hanya peserta dengan entitlement berbayar aktif yang boleh berlatih; kuota
- *   attempt TIDAK dikonsumsi karena latihan ini bukan tryout penuh.
+ * - Hanya peserta dengan entitlement berbayar aktif yang boleh berlatih. Setiap
+ *   latihan baru memotong 1 kuota attempt, sama seperti tryout berbayar, supaya
+ *   tombol ini tidak bisa dipakai berulang tanpa batas. Attempt yang dilanjutkan
+ *   tidak memotong kuota lagi.
  * - Soal diambil dari bank aktif pada subtopik yang sama, bukan dari paket asal.
  * - Attempt yang masih berjalan dilanjutkan, bukan dibuat baru.
  * - Attempt baru memakai paket asal sebagai konteks aturan skor dan `.source = PAID`
@@ -85,21 +87,6 @@ export async function POST(req: Request) {
       )
     }
 
-    const quotas = await listPaidQuotas(userId)
-    const usable = quotas.find((quota) => quota.remaining === null || quota.remaining > 0)
-    if (!usable) {
-      const noEntitlement = quotas.length === 0
-      return NextResponse.json(
-        {
-          error: noEntitlement
-            ? 'Latihan per subtopik tersedia pada paket berbayar. Beli paket terlebih dahulu.'
-            : 'Kuota latihan paket Anda sudah habis. Perpanjang paket untuk melanjutkan.',
-          code: noEntitlement ? 'NO_ENTITLEMENT' : 'QUOTA_EXHAUSTED',
-        },
-        { status: 403 }
-      )
-    }
-
     const running = await prisma.attempt.findFirst({
       where: { user_id: userId, status: 'STARTED' },
       orderBy: { started_at: 'desc' },
@@ -142,28 +129,55 @@ export async function POST(req: Request) {
     const now = new Date()
     const endsAt = new Date(now.getTime() + versionIds.length * DRILL_SECONDS_PER_QUESTION * 1000)
 
-    const attempt = await prisma.$transaction(async (tx) => {
-      const created = await tx.attempt.create({
-        data: {
-          user_id: userId,
-          entitlement_id: usable.entitlement_id,
-          package_version_id: source.package_version_id,
-          source: 'PAID',
-          status: 'STARTED',
-          question_count: versionIds.length,
-          started_at: now,
-          ends_at: endsAt,
-        },
+    // Pemotongan 1 kuota dan pembuatan attempt terjadi dalam satu transaksi:
+    // bila pembuatan attempt gagal, kuota tidak ikut terpakai.
+    let paidFailure: 'NO_ENTITLEMENT' | 'QUOTA_EXHAUSTED' | 'EXPIRED' | null = null
+    const attempt = await prisma
+      .$transaction(async (tx) => {
+        const reservation = await reservePaidAttempt(tx, userId)
+        if (!reservation.ok) {
+          paidFailure = reservation.reason
+          throw new Error('PAID_NOT_AVAILABLE')
+        }
+
+        const created = await tx.attempt.create({
+          data: {
+            user_id: userId,
+            entitlement_id: reservation.entitlementId,
+            package_version_id: source.package_version_id,
+            source: 'PAID',
+            status: 'STARTED',
+            question_count: versionIds.length,
+            started_at: now,
+            ends_at: endsAt,
+          },
+        })
+        await tx.attemptQuestion.createMany({
+          data: versionIds.map((questionVersionId, index) => ({
+            attempt_id: created.id,
+            question_version_id: questionVersionId,
+            position: index + 1,
+          })),
+        })
+        return created
       })
-      await tx.attemptQuestion.createMany({
-        data: versionIds.map((questionVersionId, index) => ({
-          attempt_id: created.id,
-          question_version_id: questionVersionId,
-          position: index + 1,
-        })),
+      .catch((error: unknown) => {
+        if (paidFailure) return null
+        throw error
       })
-      return created
-    })
+
+    if (!attempt) {
+      const messages: Record<string, string> = {
+        NO_ENTITLEMENT: 'Latihan per subtopik tersedia pada paket berbayar. Beli paket terlebih dahulu.',
+        QUOTA_EXHAUSTED: 'Kuota attempt paket Anda sudah habis. Perpanjang paket untuk melanjutkan latihan.',
+        EXPIRED: 'Masa berlaku paket Anda sudah habis. Perpanjang paket untuk melanjutkan latihan.',
+      }
+      const reason = paidFailure ?? 'NO_ENTITLEMENT'
+      return NextResponse.json(
+        { error: messages[reason], code: `PAID_${reason}` },
+        { status: 403 }
+      )
+    }
 
     return NextResponse.json({
       attempt: {

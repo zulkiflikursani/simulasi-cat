@@ -372,7 +372,8 @@ export default function ResultPage({ params }: { params: Promise<{ id: string }>
                   Kelemahan utama
                 </h2>
                 <p className="mt-1 text-[11px] leading-relaxed text-stone-500">
-                  Subtopik dengan ketepatan terendah pada ujian ini.
+                  Subtopik dengan ketepatan terendah pada ujian ini. Setiap latihan memakai 1
+                  kuota attempt paket Anda.
                 </p>
 
                 <ul className="mt-3 space-y-3">
