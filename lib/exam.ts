@@ -63,10 +63,24 @@ export async function finalizeAttempt(
   let incorrectCount = 0
   let unansweredCount = 0
   const byCategory: Record<string, { score: number; correct: number; incorrect: number; unanswered: number }> = {}
+  // Agregasi per subtopik dipakai halaman hasil untuk menunjuk kelemahan dan
+  // menawarkan latihan soal pada subtopik tersebut.
+  const bySubtopic: Record<
+    string,
+    {
+      score: number
+      correct: number
+      incorrect: number
+      unanswered: number
+      category: string
+      question_type: string
+    }
+  > = {}
 
   const items = attempt.attempt_questions.map((aq) => {
     const category = aq.question_version.question?.category ?? 'UNKNOWN'
     const qtype = aq.question_version.question?.question_type ?? 'SINGLE_CHOICE'
+    const subtopic = aq.question_version.question?.subtopic_code ?? null
     const isTkp = qtype === 'TKP'
     const correctOption = aq.question_version.options.find((o) => o.is_correct)
     const chosen = aq.answer
@@ -74,26 +88,41 @@ export async function finalizeAttempt(
       : undefined
 
     const bucket = (byCategory[category] ??= { score: 0, correct: 0, incorrect: 0, unanswered: 0 })
+    const subBucket = subtopic
+      ? (bySubtopic[subtopic] ??= {
+          score: 0,
+          correct: 0,
+          incorrect: 0,
+          unanswered: 0,
+          category,
+          question_type: qtype,
+        })
+      : null
 
     let isCorrect: boolean | null = null
     let earned = 0
     if (!aq.answer) {
       unansweredCount++
       bucket.unanswered++
+      if (subBucket) subBucket.unanswered++
     } else if (isTkp) {
       earned = chosen?.score ?? 0
       bucket.score += earned
+      if (subBucket) subBucket.score += earned
     } else {
       isCorrect = aq.answer.option_label === correctOption?.label
       earned = isCorrect ? scCorrect : scWrong
       if (isCorrect) {
         correctCount++
         bucket.correct++
+        if (subBucket) subBucket.correct++
       } else {
         incorrectCount++
         bucket.incorrect++
+        if (subBucket) subBucket.incorrect++
       }
       bucket.score += earned
+      if (subBucket) subBucket.score += earned
     }
     totalScore += earned
 
@@ -101,6 +130,7 @@ export async function finalizeAttempt(
       question_id: aq.question_version_id,
       position: aq.position,
       category,
+      subtopic,
       question_type: qtype,
       user_answer: aq.answer?.option_label ?? null,
       correct_answer: correctOption?.label ?? null,
@@ -110,7 +140,7 @@ export async function finalizeAttempt(
   })
 
   const status: FinishedStatus = opts.auto ? 'AUTO_SUBMITTED' : 'SUBMITTED'
-  const breakdown = { items, by_category: byCategory }
+  const breakdown = { items, by_category: byCategory, by_subtopic: bySubtopic }
 
   try {
     const created = await prisma.$transaction(async (tx) => {

@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { use, useEffect, useState } from 'react'
 import { ArrowLeft, CheckCircle2, XCircle } from 'lucide-react'
-import { authHeaders } from '@/lib/auth-client'
+import { authHeaders, sessionHeaders } from '@/lib/auth-client'
 import { evaluatePassingGrade } from '@/lib/passing-grade'
 import { questionImageAlt, questionImageSrc } from '@/lib/question-image'
 import { OptionMedia } from '@/components/OptionMedia'
@@ -48,12 +48,24 @@ interface CategoryBreakdown {
   unanswered: number
 }
 
+interface SubtopicBreakdown {
+  score: number
+  correct: number
+  incorrect: number
+  unanswered: number
+  category: string
+  question_type: string
+}
+
 interface AttemptResult {
   total_score: number
   correct_count: number
   incorrect_count: number
   unanswered_count: number
-  breakdown_json?: { by_category?: Record<string, CategoryBreakdown> } | null
+  breakdown_json?: {
+    by_category?: Record<string, CategoryBreakdown>
+    by_subtopic?: Record<string, SubtopicBreakdown>
+  } | null
 }
 
 interface Attempt {
@@ -62,7 +74,12 @@ interface Attempt {
   source: string
   question_count: number
   results: AttemptResult | null
-  package: { code: string; title: string; scoring_config: Record<string, unknown> | null } | null
+  package: {
+    code: string
+    title: string
+    scoring_config: Record<string, unknown> | null
+    question_count: number
+  } | null
   attempt_questions: AttemptQuestion[]
 }
 
@@ -82,10 +99,81 @@ const STATE_CHIP: Record<AnswerState, string> = {
   scored: 'bg-accent-50 text-accent-700 border-accent-200',
 }
 
+/**
+ * Kelemahan per subtopik. Memakai agregasi server (`breakdown_json.by_subtopic`);
+ * hasil lama yang belum punya agregasi dihitung ulang dari soal yang ditampilkan.
+ */
+function subtopicStats(
+  breakdown: AttemptResult['breakdown_json'] | undefined,
+  questions: AttemptQuestion[]
+): Array<SubtopicBreakdown & { code: string }> {
+  const stored = breakdown?.by_subtopic
+  if (stored && Object.keys(stored).length > 0) {
+    return Object.entries(stored).map(([code, stat]) => ({ code, ...stat }))
+  }
+
+  const map = new Map<string, SubtopicBreakdown & { code: string }>()
+  for (const aq of questions) {
+    const info = aq.question_version?.question
+    const code = info?.subtopic_code
+    if (!code) continue
+    const stat =
+      map.get(code) ??
+      ({
+        code,
+        category: info?.category ?? 'UNKNOWN',
+        question_type: info?.question_type ?? 'SINGLE_CHOICE',
+        score: 0,
+        correct: 0,
+        incorrect: 0,
+        unanswered: 0,
+      } as SubtopicBreakdown & { code: string })
+
+    const options = aq.question_version?.options ?? []
+    const chosen = options.find((option) => option.label === aq.answer?.option_label)
+    if (!aq.answer) {
+      stat.unanswered++
+    } else if (stat.question_type === 'TKP') {
+      stat.score += typeof chosen?.score === 'number' ? chosen.score : 0
+    } else if (chosen?.is_correct) {
+      stat.correct++
+    } else {
+      stat.incorrect++
+    }
+    map.set(code, stat)
+  }
+  return [...map.values()]
+}
+
 export default function ResultPage({ params }: { params: Promise<{ id: string }> }) {
   const { id: attemptId } = use(params)
   const [attempt, setAttempt] = useState<Attempt | null>(null)
   const [loading, setLoading] = useState(true)
+  const [drilling, setDrilling] = useState<string | null>(null)
+  const [drillError, setDrillError] = useState('')
+
+  const startDrill = async (subtopicCode: string) => {
+    if (!attemptId) return
+    setDrilling(subtopicCode)
+    setDrillError('')
+    try {
+      const res = await fetch('/api/attempts/drill', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', ...sessionHeaders() },
+        body: JSON.stringify({ attempt_id: attemptId, subtopic_code: subtopicCode }),
+      })
+      const data = await res.json().catch(() => null)
+      if (!res.ok || !data?.attempt?.id) {
+        setDrillError(data?.error || 'Gagal memulai latihan. Coba lagi.')
+        return
+      }
+      window.location.href = `/ujian/${data.attempt.id}`
+    } catch {
+      setDrillError('Gagal terhubung ke server. Coba lagi.')
+    } finally {
+      setDrilling(null)
+    }
+  }
 
   useEffect(() => {
     if (!attemptId) {
@@ -135,8 +223,29 @@ export default function ResultPage({ params }: { params: Promise<{ id: string }>
   // FREE-09/FREE-11: Free hanya kunci jawaban; Berbayar mendapat penjelasan semua jawaban
   const isPaid = attempt.source === 'PAID'
   // Ambang batas SKD per kategori diatur per paket (Package.scoring_config.passing_grade).
-  const passing = evaluatePassingGrade(result?.breakdown_json, attempt.package?.scoring_config)
+  // Ambang batas hanya bermakna pada ujian penuh; latihan 10 soal (dan attempt
+  // Free) tidak dinilai dengan ambang paket 50 soal.
+  const isFullRun = attempt.question_count === (attempt.package?.question_count ?? attempt.question_count)
+  const passing = isFullRun
+    ? evaluatePassingGrade(result?.breakdown_json, attempt.package?.scoring_config)
+    : null
   const evaluated = passing?.categories.filter((c) => c.evaluated) ?? []
+
+  // Urutkan dari ketepatan terendah; TKP dinilai dari poin (maks 5 per soal).
+  const weaknesses = subtopicStats(result?.breakdown_json, attempt.attempt_questions)
+    .map((stat) => {
+      const total = stat.correct + stat.incorrect + stat.unanswered
+      const ratio =
+        total === 0
+          ? 1
+          : stat.question_type === 'TKP'
+            ? Math.min(1, stat.score / (total * 5))
+            : stat.correct / total
+      return { ...stat, total, ratio }
+    })
+    .filter((stat) => stat.total > 0 && stat.ratio < 1)
+    .sort((a, b) => a.ratio - b.ratio)
+    .slice(0, 3)
 
   const grade = (() => {
     if (accuracy >= 80) return { label: 'Sangat baik', chip: 'bg-emerald-50 text-emerald-700' }
@@ -254,6 +363,59 @@ export default function ResultPage({ params }: { params: Promise<{ id: string }>
                   {passing.partial ? 'Kategori tanpa soal pada ujian ini tidak dinilai. ' : ''}
                   Skor memakai aturan paket ini, bukan komposisi resmi SKD 30/35/45 soal.
                 </p>
+              </section>
+            )}
+
+            {weaknesses.length > 0 && (
+              <section className="rounded-2xl border border-stone-200 bg-white p-5 shadow-stat">
+                <h2 className="text-[11px] font-bold uppercase tracking-[0.14em] text-stone-500">
+                  Kelemahan utama
+                </h2>
+                <p className="mt-1 text-[11px] leading-relaxed text-stone-500">
+                  Subtopik dengan ketepatan terendah pada ujian ini.
+                </p>
+
+                <ul className="mt-3 space-y-3">
+                  {weaknesses.map((stat) => (
+                    <li key={stat.code} className="rounded-xl bg-stone-50 px-3 py-2.5">
+                      <div className="flex items-baseline justify-between gap-2 text-xs font-semibold">
+                        <span className="break-all text-stone-700">{stat.code}</span>
+                        <span className="shrink-0 text-stone-500">{Math.round(stat.ratio * 100)}%</span>
+                      </div>
+                      <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-stone-200">
+                        <div
+                          className="h-full rounded-full bg-brand-500"
+                          style={{ width: `${Math.round(stat.ratio * 100)}%` }}
+                        />
+                      </div>
+                      <p className="mt-1 text-[11px] text-stone-500">
+                        {stat.question_type === 'TKP'
+                          ? `Poin ${stat.score} dari ${stat.total * 5}`
+                          : `Benar ${stat.correct} dari ${stat.total} soal`}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => void startDrill(stat.code)}
+                        disabled={drilling !== null}
+                        className="btn btn-outline mt-2 w-full px-3 py-1.5 text-xs disabled:cursor-not-allowed disabled:opacity-50"
+                      >
+                        {drilling === stat.code ? 'Menyiapkan latihan...' : 'Latih 10 soal'}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+
+                {drillError && (
+                  <p
+                    role="alert"
+                    className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800"
+                  >
+                    {drillError}{' '}
+                    <Link href="/paket" className="font-semibold underline">
+                      Lihat paket
+                    </Link>
+                  </p>
+                )}
               </section>
             )}
 
