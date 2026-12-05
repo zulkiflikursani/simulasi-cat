@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { ArrowRight, CheckCircle2, CreditCard, History, Layers, Sparkles, Ticket, XCircle } from 'lucide-react'
 import { sessionHeaders } from '@/lib/auth-client'
+import { formatRentang, ringkasDariDaftar } from '@/lib/ringkasan-paket'
 import {
   NATIONAL_SKD_PASSING_GRADE,
   SKD_CATEGORIES,
@@ -158,6 +159,8 @@ export default function DashboardPage() {
   const quotaGranted = quota?.granted ?? 0
   const quotaPercent = quotaGranted > 0 ? Math.round((quotaRemaining / quotaGranted) * 100) : 0
   const finishedCount = attempts.filter((a) => FINISHED_STATUSES.has(a.status)).length
+  // Ikuti katalog aktif: jangan menyebut jumlah soal yang belum tersedia.
+  const labelSoal = formatRentang(ringkasDariDaftar(packages).soal)
 
   const paidValue = (() => {
     if (loading) return '...'
@@ -231,7 +234,8 @@ export default function DashboardPage() {
             <br className="hidden sm:block" /> Siap taklukkan SKD hari ini?
           </h1>
           <p className="mt-3 max-w-xl text-sm text-stone-500 sm:text-base">
-            Kelola kuota, ikuti simulasi SKD 110 soal, dan pantau perkembangan skor Anda dalam satu tempat.
+            Kelola kuota, ikuti simulasi SKD{labelSoal ? ` ${labelSoal} soal` : ''}, dan pantau
+            perkembangan skor Anda dalam satu tempat.
           </p>
         </header>
 

@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { AdminContact } from '@/components/PaymentSupport'
+import { prisma } from '@/lib/prisma'
+import { formatRentang, ringkasDariDaftar, type RingkasanPaket } from '@/lib/ringkasan-paket'
 import {
   ArrowRight,
   BookOpenCheck,
@@ -12,7 +14,7 @@ import {
   Timer,
 } from 'lucide-react'
 
-const stats = [
+const statsDasar = [
   {
     value: '1.000+',
     label: 'Soal Bank',
@@ -25,13 +27,11 @@ const stats = [
     icon: Target,
     tile: 'bg-rose-50 text-rose-500',
   },
-  {
-    value: '110',
-    label: 'Soal per Simulasi SKD',
-    icon: Timer,
-    tile: 'bg-brand-50 text-brand-500',
-  },
 ]
+
+// Halaman publik ini membaca katalog paket setiap permintaan agar angka soal
+// selalu sama dengan yang benar-benar bisa dikerjakan peserta.
+export const dynamic = 'force-dynamic'
 
 const categories = [
   {
@@ -54,7 +54,30 @@ const categories = [
   },
 ]
 
-export default function LandingPage() {
+export default async function LandingPage() {
+  let ringkasan: RingkasanPaket = { jumlah_paket: 0, soal: null, menit: null }
+  try {
+    const paket = await prisma.package.findMany({
+      where: { status: 'ACTIVE' },
+      select: { question_count: true, duration_seconds: true },
+    })
+    ringkasan = ringkasDariDaftar(paket)
+  } catch (error) {
+    console.error('Gagal membaca ringkasan paket:', error)
+  }
+
+  const labelSoal = formatRentang(ringkasan.soal)
+  const labelMenit = formatRentang(ringkasan.menit)
+  const stats = [
+    ...statsDasar,
+    {
+      value: labelSoal ?? '—',
+      label: 'Soal per Simulasi SKD',
+      icon: Timer,
+      tile: 'bg-brand-50 text-brand-500',
+    },
+  ]
+
   return (
     <div className="min-h-screen bg-white">
       <header className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-3 px-5">
@@ -106,8 +129,10 @@ export default function LandingPage() {
 
             <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-stone-600 sm:text-base">
               Bank soal 1.000+ item (TWK, TIU, TKP) dengan distribusi kognitif L2–L4 sesuai
-              spesifikasi CAT-CPNS. Simulasi SKD 110 soal (TWK 30 · TIU 35 · TKP 45) dalam 100
-              menit, dengan pembahasan lengkap setelah selesai.
+              spesifikasi CAT-CPNS.{' '}
+              {labelSoal && labelMenit
+                ? `Simulasi SKD ${labelSoal} soal dalam ${labelMenit} menit, dengan pembahasan lengkap setelah selesai.`
+                : 'Simulasi SKD dengan pembahasan lengkap setelah selesai.'}
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
