@@ -225,7 +225,7 @@ export default function DashboardPage() {
             <br className="hidden sm:block" /> Siap taklukkan SKD hari ini?
           </h1>
           <p className="mt-3 max-w-xl text-sm text-stone-500 sm:text-base">
-            Kelola kuota, ikuti simulasi 50 soal, dan pantau perkembangan skor Anda dalam satu tempat.
+            Kelola kuota, ikuti simulasi SKD 110 soal, dan pantau perkembangan skor Anda dalam satu tempat.
           </p>
         </header>
 
@@ -380,7 +380,7 @@ export default function DashboardPage() {
               <p className="mt-2 text-sm text-stone-600">
                 {quotaRemaining > 0
                   ? 'Gunakan satu attempt untuk mengukur posisi awal Anda, lalu bandingkan hasilnya di riwayat.'
-                  : 'Setiap paket berisi 50 soal TWK, TIU, dan TKP dengan pembahasan lengkap.'}
+                  : 'Setiap paket mengikuti komposisi SKD dengan pembahasan lengkap.'}
               </p>
               <div className="mt-5">
                 <div className="mb-2 flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.14em] text-stone-500">
@@ -416,7 +416,7 @@ export default function DashboardPage() {
               <h2 className="text-xl font-black tracking-tight text-stone-900 sm:text-2xl">
                 Paket Simulasi Tersedia
               </h2>
-              <p className="mt-1 text-sm text-stone-500">Pilih paket, kerjakan 50 soal, lihat pembahasan.</p>
+              <p className="mt-1 text-sm text-stone-500">Pilih paket, kerjakan soalnya, lihat pembahasan.</p>
             </div>
             <Link
               href="/ujian/mulai"

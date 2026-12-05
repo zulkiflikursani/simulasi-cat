@@ -26,8 +26,8 @@ const stats = [
     tile: 'bg-rose-50 text-rose-500',
   },
   {
-    value: '50',
-    label: 'Soal per Simulasi',
+    value: '110',
+    label: 'Soal per Simulasi SKD',
     icon: Timer,
     tile: 'bg-brand-50 text-brand-500',
   },
@@ -106,8 +106,8 @@ export default function LandingPage() {
 
             <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-stone-600 sm:text-base">
               Bank soal 1.000+ item (TWK, TIU, TKP) dengan distribusi kognitif L2–L4 sesuai
-              spesifikasi CAT-CPNS. Simulasi paket ujian 50 soal, waktu terbatas, dan pembahasan
-              lengkap setelah selesai.
+              spesifikasi CAT-CPNS. Simulasi SKD 110 soal (TWK 30 · TIU 35 · TKP 45) dalam 100
+              menit, dengan pembahasan lengkap setelah selesai.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
