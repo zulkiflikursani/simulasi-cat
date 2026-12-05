@@ -277,6 +277,7 @@ export default function PaketBerbayarPage() {
                       <Perk>Seluruh soal paket, bukan hanya 10 soal gratis</Perk>
                       <Perk>Pembahasan lengkap semua jawaban</Perk>
                       <Perk>Skor per kategori setelah ujian</Perk>
+                      <Perk>Modul belajar per materi, dibaca di aplikasi tanpa unduhan</Perk>
                     </ul>
                     <button
                       onClick={() => buy(plan)}

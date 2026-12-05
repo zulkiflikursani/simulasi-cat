@@ -199,6 +199,12 @@ export default function DashboardPage() {
           </Link>
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             <Link
+              href="/materi"
+              className="hidden whitespace-nowrap text-sm font-semibold text-brand-700 hover:text-brand-900 sm:block"
+            >
+              Modul Belajar
+            </Link>
+            <Link
               href="/paket"
               className="hidden whitespace-nowrap text-sm font-semibold text-brand-700 hover:text-brand-900 sm:block"
             >
