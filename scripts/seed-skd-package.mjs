@@ -11,12 +11,45 @@
  * sama) dilewati.
  *
  * Jalankan:
- *   node --env-file=.env scripts/seed-skd-package.mjs [--dry-run]
+ *   node --env-file=.env scripts/seed-skd-package.mjs --dry-run
+ *   node --env-file=.env scripts/seed-skd-package.mjs --confirm
+ *
+ * Tanpa --confirm skrip hanya menampilkan rencana dan tidak menulis apa pun.
  */
 import { PrismaClient } from '@prisma/client'
 
 const prisma = new PrismaClient()
 const DRY_RUN = process.argv.includes('--dry-run')
+const CONFIRM = process.argv.includes('--confirm')
+
+/**
+ * Alamat database tujuan tanpa kredensial: hanya host, port, dan nama database.
+ * User dan password tidak pernah ikut dicetak supaya aman masuk log.
+ */
+function targetDatabase() {
+  const url = process.env.DATABASE_URL
+  if (!url) return 'DATABASE_URL tidak diset'
+  try {
+    const parsed = new URL(url)
+    const nama = parsed.pathname.replace(/^\//, '') || '(tanpa nama database)'
+    return `${parsed.hostname}:${parsed.port || '(port default)'}/${nama}`
+  } catch {
+    return 'DATABASE_URL tidak bisa diurai (periksa formatnya)'
+  }
+}
+
+/** Daftar soal yang statusnya ikut berubah DRAFT → ACTIVE bila seed dijalankan. */
+function cetakPromosi(chosen) {
+  const draft = chosen.filter((item) => item.question.status !== 'ACTIVE')
+  if (draft.length === 0) {
+    console.log('Promosi DRAFT → ACTIVE: tidak ada (semua soal sudah ACTIVE).')
+    return
+  }
+  console.log(`Promosi DRAFT → ACTIVE (${draft.length} soal):`)
+  for (const { category, question } of draft) {
+    console.log(`  - ${category} ${question.external_id}`)
+  }
+}
 
 const PACKAGE = {
   code: 'SKD-110-T01',
@@ -78,6 +111,8 @@ async function pickQuestions() {
 }
 
 async function main() {
+  console.log(`Target database: ${targetDatabase()}`)
+
   const chosen = await pickQuestions()
 
   const summary = COMPOSITION.map(({ category }) => {
@@ -87,8 +122,18 @@ async function main() {
   })
   console.log(`Komposisi: ${summary.join(' · ')} · durasi ${PACKAGE.duration_seconds / 60} menit`)
 
+  cetakPromosi(chosen)
+
   if (DRY_RUN) {
     console.log('Dry run: tidak ada perubahan database.')
+    return
+  }
+
+  if (!CONFIRM) {
+    console.log(
+      'Belum ada perubahan database. Periksa target dan daftar di atas, lalu jalankan ulang dengan --confirm.'
+    )
+    process.exitCode = 1
     return
   }
 
@@ -129,7 +174,7 @@ async function main() {
   })
 
   console.log(
-    `Selesai. Paket ${PACKAGE.code} ${existing ? 'diperbarui' : 'dibuat'} dengan ${chosen.length} soal.`
+    `Selesai pada ${targetDatabase()}. Paket ${PACKAGE.code} ${existing ? 'diperbarui' : 'dibuat'} dengan ${chosen.length} soal.`
   )
 }
 
